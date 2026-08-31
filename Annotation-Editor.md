@@ -20,6 +20,45 @@ Only one editor window can be open at a time. Opening a new capture in the edito
 
 ---
 
+## Multi-Tab Editor
+
+### Overview
+The editor supports multiple documents in tabs within the same window. Open several captures or projects simultaneously and switch between them instantly.
+
+### Opening Tabs
+- **New capture** — When the active document is blank, it replaces it. Otherwise, it opens in a new tab.
+- **Open file** — Opens in a new tab if a document is already active.
+- **Blank canvas** — Creates a new blank document in a tab.
+- **Project files** — Opens .csnp projects in separate tabs.
+
+### Tab Strip
+- Appears automatically when more than one document is open.
+- Located in the horizontal ruler row to save vertical space.
+- Shows document name (or "Untitled" for unsaved documents).
+- **Dirty indicator** — A colored dot appears on tabs with unsaved changes.
+- **Close button** — Each tab has a close button (×).
+- **Scroll** — Mouse wheel scrolls through tabs when many are open.
+
+### Tab Limit
+- **Soft limit:** 8 tabs. A warning appears when exceeding this limit.
+- Closing tabs beyond the limit returns to normal operation.
+
+### Tab Navigation
+| Action | Description |
+|---|---|
+| **Click tab** | Switch to that document |
+| **Close button** | Close the tab (prompts to save if dirty) |
+| **Mouse wheel** | Scroll tab strip when many tabs are open |
+| **Ctrl + W** | Close active document |
+
+### Behavior
+- **Single document** — Tab strip is hidden, only the canvas is visible.
+- **Multiple documents** — Tab strip appears above the canvas.
+- **Session restore** — Open tabs are remembered between sessions.
+- **Save prompt** — Closing a dirty tab prompts to save changes.
+
+---
+
 ## Drawing Tools
 
 ### Navigation Tools
@@ -148,6 +187,16 @@ Text style settings persist between annotations:
 - 8 resize handles: 4 corners + 4 edges
 - Center knob for move-only items
 
+### Shape Rotation
+Selected shapes display a **rotation handle** (circular arrow) above the bounding box:
+- Drag to rotate the shape freely
+- **Shift** snaps rotation to 15° increments
+- Rotation cursor appears when hovering the handle
+
+### Auto-Selection
+- **New shapes** are automatically selected after drawing
+- **Undo/Redo** restores the previous selection state
+
 ### Marquee Selection
 Click-drag on empty space for rubber-band rectangle selection.
 
@@ -232,14 +281,17 @@ Removes horizontal or vertical strips from the image:
 - Dark overlay on strip to remove
 - Cyan border and size badge
 - Confirmed/abandoned like Crop
+- Accessible from the editor palette (transform tools)
 
 ---
 
 ## Canvas Resize
 
 ### Resize Handles
-8 amber handles floating outside image edge:
-- Default: extend/trim canvas (anchor opposite edge)
+8 cyan handles floating outside image edge:
+- **Edge handles** (4): Extend/trim canvas in one direction
+- **Corner handles** (4): Resize canvas in two directions simultaneously
+- **Default:** extend/trim canvas (anchor opposite edge)
 - `ResizeHandlesScaleContent`: scale content instead
 - **Shift** at corner: toggle aspect ratio keep/break
 
@@ -458,7 +510,7 @@ When the editor opens with a blank canvas:
 | **Ctrl + S** | Save project |
 | **Ctrl + Shift + S** | Save as... |
 | **Ctrl + Shift + U** | Share/upload |
-| **Ctrl + W** | Close document |
+| **Ctrl + W** | Close document / tab |
 
 ### Edit Operations
 | Shortcut | Action |
