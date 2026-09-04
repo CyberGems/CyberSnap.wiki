@@ -1,6 +1,6 @@
 # System Tray
 
-CyberSnap runs in the background with a system tray icon that provides quick access to all features without opening the main window.
+CyberSnap has no main window — it lives in the system tray and provides quick access to all features from there.
 
 ---
 
@@ -8,15 +8,19 @@ CyberSnap runs in the background with a system tray icon that provides quick acc
 
 The tray icon shows:
 - CyberSnap logo
-- Context menu on right-click
-- Tooltip with version info
+- Tile-grid menu on right-click (capture, record, tools, Editor, Gallery, Settings, Achievements, About, Exit)
+- Tooltip: *"CyberSnap - Left-click to activate / Right-click for menu"* (version shown in the menu header)
+
+Left-click starts an area capture — or stops the current recording while one is in progress.
 
 ### Icon States
 | State | Appearance |
 |---|---|
 | **Running** | Normal icon |
-| **Capturing** | Animated/busy indicator |
-| **Recording** | Blinking tray LED while capturing/recording |
+| **Recording** | Blinking LED: alternates between a red-dot overlay icon and the normal icon every ~500 ms |
+| **Recording paused** | Steady red-dot overlay icon (no blinking) |
+
+> Note: still-image capture shows **no** tray animation — the icon only changes state for screen recording.
 
 ---
 
@@ -63,35 +67,21 @@ Right-click the tray icon to access the full feature set:
 ### General
 | Menu Item | Action |
 |---|---|
+| **Editor** | Open the annotation editor |
 | **Gallery** | Open history gallery |
 | **Settings** | Open settings window |
+| **Achievements** | Open achievements window |
 | **About** | Show about dialog |
 | **Exit** | Close CyberSnap |
 
----
-
-## Customizing the Context Menu
-
-You can configure which items appear in the context menu:
-1. Go to Settings → System Tray
-2. Toggle individual menu items on/off
-3. Changes apply immediately
-
----
-
-## Minimize to Tray
-
-CyberSnap can minimize to the system tray instead of the taskbar:
-- **Minimize to tray** — Clicking minimize sends to tray
-- **Close to tray** — Clicking close sends to tray (app keeps running)
-- **Show tray icon** — Always show/hide tray icon
+> Note: the tray menu is fixed — there is currently no setting to show/hide individual menu items.
 
 ---
 
 ## Starting with Windows
 
 CyberSnap can automatically launch when you sign in to Windows:
-1. Go to Settings → General
+1. Go to Settings → General → Startup
 2. Enable **Start with Windows**
 3. CyberSnap adds itself to Windows startup
 
@@ -103,6 +93,5 @@ This creates a startup entry in the Windows Registry (`HKCU\Software\Microsoft\W
 
 To fully close CyberSnap:
 - Right-click tray icon → **Exit**
-- Or: Settings → General → **Exit**
 
-> ⚠️ Closing CyberSnap disables all hotkeys, the capture widget, and auto-capture features. Use "Close to tray" to keep the app running.
+> ⚠️ There is no "minimize/close to tray" — CyberSnap has no main window to minimize; it already lives in the tray. Exiting disables all hotkeys, the capture widget, and auto-capture features.
