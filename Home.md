@@ -40,7 +40,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 - [Annotation Editor](Annotation-Editor) — Edit and annotate screenshots
 - [Screen Recording](Screen-Recording) — Record to MP4 or GIF with trimming
 - [OCR & Translation](OCR-&-Translation) — Extract and translate text from images
-- [Gallery & History](Gallery-&-History) — Browse, search, and manage captures
+- [Gallery](Gallery) — Browse, search, and manage captures
 - [Upload & Share](Upload-&-Share) — Upload to 7 destinations
 
 ### Tools

@@ -1,8 +1,6 @@
-# Gallery & History
+# Gallery
 
-> **About the name:** the window itself is called the **Gallery** (tray tile, widget, and menus all say *Gallery*), while **History** is the underlying store (`history.db`). This page keeps the combined title because the in-app Help menus link to `Gallery-&-History` — renaming it would break those links.
-
-The Gallery is the searchable home for everything CyberSnap keeps: screenshots, **MP4 recordings, GIF recordings**, OCR results, barcode scans, and picked colors.
+The **Gallery** window (*Galería de capturas* in Spanish) is the searchable home for everything CyberSnap keeps: screenshots, **MP4 recordings, GIF recordings**, OCR results, barcode scans, and picked colors. Underneath it sits the History store (`history.db`).
 
 ---
 
@@ -37,7 +35,7 @@ A dropdown switches between views:
 ### Search Bar and Auto-Pruning
 - The title-bar burger menu toggles the **Search bar** and the **Auto-Pruning** controls on/off
 - Image search offers **Name / OCR / Exact** chips plus a **Refresh index** button with progress
-- The same burger menu holds a **Help** submenu → *Wiki: Gallery & History...*, website, update check, About
+- The same burger menu holds a **Help** submenu → *Wiki: Gallery...*, website, update check, About
 
 ---
 

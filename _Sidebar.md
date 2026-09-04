@@ -7,7 +7,7 @@
 - [Annotation Editor](Annotation-Editor)
 - [Screen Recording](Screen-Recording)
 - [OCR & Translation](OCR-&-Translation)
-- [Gallery & History](Gallery-&-History)
+- [Gallery](Gallery)
 - [Upload & Share](Upload-&-Share)
 - [Standalone Tools](Standalone-Tools)
 - [Settings](Settings)
