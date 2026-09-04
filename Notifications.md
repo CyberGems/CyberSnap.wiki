@@ -2,6 +2,8 @@
 
 CyberSnap uses toast notifications to keep you informed about events and actions without interrupting your workflow. Notifications appear as non-intrusive popups on your screen.
 
+All toast and sound options live in **Settings → Notifications tab** (toast behavior) and **Settings → Sounds tab** (per-event sounds).
+
 ---
 
 ## Notification Types
@@ -34,31 +36,40 @@ CyberSnap uses toast notifications to keep you informed about events and actions
 
 ---
 
-## Notification Settings
+## Notification Settings (Notifications Tab)
 
 ### General
 | Setting | Description |
 |---|---|
-| **Enable notifications** | Master toggle for all notifications |
-| **System notifications** | Brief text-only status messages |
+| **Enable notifications** | Master toggle for all toasts (`NotificationsEnabled`) |
+| **System notifications** | Sub-toggle for brief text-only status messages (only applies when the master toggle is on) |
+| **Celebrations** | Show achievement celebration toasts |
 
-### Appearance
+### Placement
 | Setting | Description |
 |---|---|
-| **Position** | Screen corner for notifications |
-| **Duration** | How long notifications stay visible (1–30 seconds) |
-| **Fade animation** | Fade in/out effect duration |
-| **Maximum on screen** | Limit simultaneous notifications |
-| **Show thumbnail** | Include image preview in notifications |
+| **Position** | Screen corner/edge: TopLeft, TopRight (default is **TopCenter**), BottomLeft, BottomRight, BottomCenter, Left, Right |
+| **Monitor** | **Auto/Follow** (default, `-1`) or a fixed monitor index |
 
-### Behavior
+### Timing
 | Setting | Description |
 |---|---|
-| **Click action** | What happens when clicking the notification body |
-| **Auto-dismiss** | Automatically hide after duration |
-| **Persistent mode** | Require manual dismissal |
-| **Sound** | Play sound with notifications |
-| **Action buttons** | Show action buttons on notifications |
+| **Capture-toast duration** | How long capture toasts stay visible (default **2.5 s**) |
+| **System-toast duration** | How long system toasts stay visible (default **4.0 s**) |
+| **Fade-out** | Fade-out animation length (default **1.0 s**) |
+
+### Click Behavior
+| Setting | Options |
+|---|---|
+| **Preview click action** | What left-clicking the toast preview body does: Open in editor (default), Open in default viewer, Copy to clipboard, Save, Open in Gallery, Close |
+
+---
+
+## Toast Action Buttons
+
+Toasts show contextual action buttons depending on their kind (capture toasts: Save, Copy, Edit, Share, History/Gallery, Delete, Pin, Close; system toasts: a subset).
+
+> Note: the old **button-layout designer** (presets Minimal / Standard / Full / None and per-button slot positioning) was **removed from Settings** — the stubs are still no-ops in code (`SettingsWindow.Toast.cs`). Toasts honor the stored layout, but there is currently no UI to change presets or button positions.
 
 ---
 
@@ -73,7 +84,7 @@ Quiet hours suppresses non-error notifications during a configurable time window
 - Test notification buttons bypass quiet hours
 
 ### Configuration
-1. Go to Settings → Notifications
+1. Go to Settings → Notifications tab
 2. Enable **Quiet hours**
 3. Set **From** time (start of quiet window)
 4. Set **To** time (end of quiet window)
@@ -101,73 +112,18 @@ The following bypass quiet hours:
 
 ---
 
-## Notification Position
+## Sounds (Sounds Tab)
 
-Choose where notifications appear on screen:
+Each event has its own card with:
 
-| Position | Description |
-|---|---|
-| **Top-right** | Default position, below taskbar |
-| **Top-left** | Top-left corner of primary monitor |
-| **Bottom-right** | Above taskbar (Windows default) |
-| **Bottom-left** | Bottom-left corner |
-| **Center** | Center of the screen |
+- **Enable toggle** — mute/unmute that event (dimmed card when muted)
+- **Play button** — preview the current sound
+- **Browse** — pick a custom audio file (`MP3`/`WAV`, defaults to `.mp3`); the card then shows the file name instead of *Built-in*, and the new sound plays immediately as confirmation
+- **Reset** — drop the custom file and return to the *Built-in* sound
+- **Master switch** — "all sounds on"; turning every event off flips it off automatically
+- **Reset all** — clears every custom file and unmutes everything
 
-For multi-monitor setups, notifications appear on the primary monitor by default, or you can specify a target monitor.
+### Events With Sounds
+Startup, Capture, Color picker, OCR Text, QR / Barcode scan, Recording start, Recording stop, Upload / Share, Achievement, System notification, Capture preview, Error.
 
----
-
-## Action Buttons
-
-Notifications can include configurable action buttons for quick responses:
-
-### Available Buttons
-| Button | Action |
-|---|---|
-| **Save** | Save capture to configured folder |
-| **Copy** | Copy image to clipboard |
-| **Edit** | Open capture in annotation editor |
-| **Share** | Upload to default provider |
-| **History** | Open capture in gallery |
-| **Delete** | Delete the capture file |
-| **Pin** | Pin preview to prevent auto-dismiss |
-| **Close** | Dismiss the notification |
-
-### Button Layouts
-| Preset | Description |
-|---|---|
-| **Minimal** | Essential buttons only |
-| **Standard** | Common actions |
-| **Full** | All available buttons |
-| **None** | No overlay buttons — relies on body click action |
-
-### Button Positioning
-Each button can be assigned to one of 8 positions around the notification:
-- Top-left, top-inner-left, top-inner-right, top-right
-- Bottom-left, bottom-inner-left, bottom-inner-right, bottom-right
-
----
-
-## Notification History
-
-CyberSnap maintains a notification history:
-- Access via the Gallery or system tray
-- View past notifications you may have missed
-- Clear history or configure retention
-
----
-
-## Custom Sounds
-
-Assign custom sounds to notification events:
-
-| Event | Default Sound |
-|---|---|
-| **Capture** | Camera shutter |
-| **Upload success** | Confirmation chime |
-| **Upload failure** | Error tone |
-| **OCR complete** | Processing complete |
-| **Achievement** | Celebration fanfare |
-| **Update available** | Gentle reminder |
-
-Replace defaults with your own MP3 files in the sounds folder. See [Configuration Files](Configuration-Files) for details.
+Built-in sounds ship inside the app (`Assets/Sounds/`); custom files are referenced by path in settings — there is no fixed-filename sounds folder to drop files into.

@@ -151,15 +151,19 @@ All capture and tool actions are bound to configurable global hotkeys. CyberSnap
 
 ---
 
-### Notifications
+### Notifications (Notifications Tab)
 
 | Setting | Description |
 |---|---|
-| **Master toggle** | Enable/disable all notifications |
-| **Position** | Screen corner for toasts |
-| **Duration** | How long toasts stay visible |
-| **Fade animation** | Fade in/out effect |
-| **Button layout** | Action buttons on toasts |
+| **Master toggle** | Enable/disable all toasts |
+| **System notifications** | Brief text-only status messages (needs master on) |
+| **Celebrations** | Achievement celebration toasts |
+| **Position** | Toast corner/edge (default TopCenter) |
+| **Monitor** | Auto/Follow or a fixed monitor |
+| **Capture / system duration** | How long each toast kind stays visible (2.5 s / 4.0 s) |
+| **Fade-out** | Fade-out animation length (1.0 s) |
+| **Preview click action** | Left-click on toast preview body (editor, viewer, copy, save, Gallery, close) |
+| **Quiet hours** | Mute non-error toasts on a schedule (22:00–07:00 default) |
 
 ---
 
@@ -167,11 +171,11 @@ All capture and tool actions are bound to configurable global hotkeys. CyberSnap
 
 | Setting | Description |
 |---|---|
-| **Master volume** | Global sound toggle |
-| **Per-event sounds** | Customize sounds for each event |
-| **Custom sounds** | Override with your own MP3 files |
+| **Master switch** | All-sounds-on toggle (flips off automatically when every event is muted) |
+| **Per-event cards** | Mute toggle, play preview, browse for a custom `MP3`/`WAV`, reset to *Built-in* |
+| **Reset all** | Clear every custom file and unmute everything |
 
-Supported events: capture, upload success, upload failure, OCR complete, achievement unlocked.
+Events: Startup, Capture, Color picker, OCR Text, QR / Barcode scan, Recording start, Recording stop, Upload / Share, Achievement, System notification, Capture preview, Error.
 
 ---
 

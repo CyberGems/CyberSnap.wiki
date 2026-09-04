@@ -17,7 +17,8 @@ CyberSnap stores all configuration, history, and data in local files. This docum
 | **Recordings** | `%USERPROFILE%\Videos\CyberSnap\` |
 | **Logs** | `%LOCALAPPDATA%\CyberSnap\logs\` |
 | **Cache** | `%LOCALAPPDATA\CyberSnap\cache\` |
-| **Custom sounds** | `%LOCALAPPDATA%\CyberSnap\sounds\` |
+
+> Note: there is no sounds folder — custom sounds are ordinary audio files anywhere on disk, referenced by path from Settings → Sounds tab.
 
 ### Portable Mode Locations
 
@@ -32,7 +33,6 @@ In portable mode (when `portable.txt` exists alongside the executable), all data
 | **Recordings** | `.\Data\Recordings\` |
 | **Logs** | `.\Data\logs\` |
 | **Cache** | `.\Data\cache\` |
-| **Custom sounds** | `.\Data\sounds\` |
 
 ---
 
@@ -115,22 +115,17 @@ Recording_YYYYMMDD_HHmmss.gif
 
 ## Custom Sounds
 
-CyberSnap allows overriding default sounds with your own MP3 files.
+CyberSnap plays a built-in sound per event (`Assets/Sounds/` inside the app). To override any event:
 
-### Sound Files
-Place MP3 files in the sounds folder with these names:
-| File | Event |
-|---|---|
-| `capture.mp3` | Capture taken |
-| `upload_success.mp3` | Upload completed |
-| `upload_fail.mp3` | Upload failed |
-| `ocr_complete.mp3` | OCR finished |
-| `achievement.mp3` | Achievement unlocked |
+1. Go to Settings → Sounds tab
+2. Click **Browse** on the event card and pick an `MP3`/`WAV` file
+3. The card shows the file name (instead of *Built-in*) and plays it once as confirmation
+4. Use **Reset** to return to the built-in sound, or **Reset all** to clear every override
 
-### Requirements
-- Format: MP3
-- Recommended: Under 5 seconds
-- Sample rate: 44.1 kHz
+Custom choices are stored as file paths in settings — there is no fixed-filename folder to drop files into.
+
+### Events With Sounds
+Startup, Capture, Color picker, OCR Text, QR / Barcode scan, Recording start, Recording stop, Upload / Share, Achievement, System notification, Capture preview, Error.
 
 ---
 

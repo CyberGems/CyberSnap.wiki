@@ -271,6 +271,6 @@ Closing the window `×` with a single tab discards its pending actions; with mul
 |---|---|---|
 | **Show capture preview** | Settings → Capture | Enable/disable the preview dialog |
 | **Preview timeout** | Settings → Capture | Auto-close duration (Off, 5, 10, 20, 30s) |
-| **Auto-pin previews** | Settings → Notifications | Automatically pin previews |
-| **Preview click action** | Settings → Notifications | Action when clicking preview body |
-| **Toast button layout** | Settings → Notifications | Which action buttons appear on toast |
+| **Auto-pin previews** | Settings → Notifications tab | Automatically pin previews |
+| **Preview click action** | Settings → Notifications tab | Action when left-clicking the toast preview body (editor, viewer, copy, save, Gallery, close) |
+| **Toast buttons** | — | Toasts show contextual action buttons; the old layout designer was removed from Settings, so presets/positions are no longer configurable |
