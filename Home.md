@@ -10,15 +10,16 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 
 | Feature | Description |
 |---|---|
-| **Capture** | Area, window, full screen, scroll capture, and floating widget |
-| **Annotation** | Rich editor with shapes, text, rulers, colors, frames |
-| **Recording** | MP4 and GIF screen recording with built-in trimming |
-| **OCR** | Multilingual text extraction via Tesseract |
+| **Capture** | Area, window, full screen, scroll capture, floating widget, quick-start guide |
+| **Annotation** | Multi-tab editor with shapes, text, rotation, Cut Out, rulers, colors, frames |
+| **Recording** | MP4 and GIF recording with draggable full/mini bar, pause, live size meter, trimming at actual size |
+| **Preview** | Multi-tab capture preview with per-tab zoom, context menus, and single-tab auto-close |
+| **OCR** | Multilingual text extraction via Tesseract, with scan animation |
 | **Translation** | Integrated translation for OCR-extracted text |
 | **Gallery** | Local history with full-text search across OCR content |
 | **Upload** | 7 destinations: FTP, SFTP, S3, ImgBB, Imgur, Webhook, CyberSnap Share |
-| **Tools** | Color Picker, Ruler, Barcode/QR Scanner |
-| **Customization** | 29 languages, 4 themes, configurable hotkeys, system tray |
+| **Tools** | Color Picker, Ruler, Barcode/QR Scanner with result window |
+| **Integration** | Tray pin tip, contextual Help submenus in every window, 29 languages, 4 themes, hotkeys, system tray |
 
 ---
 

@@ -95,6 +95,8 @@ After decoding, you can:
 - **Search** — Search the decoded text on the web
 - **Save** — Save the result to history
 
+Results open in the standalone **QR Result window**, with a scan-line animation during decoding.
+
 ---
 
 ## Tool Settings

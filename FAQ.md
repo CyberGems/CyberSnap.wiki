@@ -137,6 +137,21 @@ The default CyberSnap Share server is provided by CyberGems. For self-hosting, s
 - The widget may be behind other always-on-top windows
 - Verify the widget is docked to the correct monitor edge
 
+### I don't see the tray icon
+- Windows hides new icons behind the overflow (`^`). Drag CyberSnap onto the taskbar, or use the first-run tip's **Open Windows Settings** button
+- Anytime: **Settings → General → Startup → Keep CyberSnap visible in the tray** opens Taskbar settings and auto-opens *"Select which icons appear on the taskbar"*
+- Search `pintrayicon` in Settings search to jump straight to the row
+
+### Why do new captures stack instead of replacing the preview?
+- Since v1.13 the preview holds up to 15 captures as tabs. Switch with click or `Ctrl+Tab`, close one with `Ctrl+W`, right-click for Close / Close all / Reopen last closed tab
+- The auto-close countdown only runs with a single tab
+
+### Why don't Space/Enter reach my app while recording?
+- While recording, Space/Enter are routed to the recording bar (pause/stop) so you don't accidentally click buttons in the app being recorded
+
+### Where is Help when I need it?
+- Every window menu (Settings, Gallery, Editor, Preview, Video Trimmer, OCR result, Capture Widget) has a **Help** submenu with the contextual wiki page, the CyberGems website, update check, and About
+
 ### High CPU usage during recording
 - Reduce the recording quality or frame rate
 - Use a smaller recording region

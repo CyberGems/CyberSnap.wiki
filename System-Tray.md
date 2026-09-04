@@ -16,7 +16,20 @@ The tray icon shows:
 |---|---|
 | **Running** | Normal icon |
 | **Capturing** | Animated/busy indicator |
-| **Recording** | Recording indicator |
+| **Recording** | Blinking tray LED while capturing/recording |
+
+---
+
+## First-Run Pin Tip
+
+Windows hides new tray icons behind the overflow (`^`), so CyberSnap shows a one-time tip near the taskbar on first run:
+
+- Title: **"Keep CyberSnap visible in the tray"**
+- Body explains how to drag the icon onto the taskbar or pin it in Windows Settings
+- **Open Windows Settings** button opens `ms-settings:taskbar` and auto-opens the nested *"Select which icons appear on the taskbar"* list (works in English and Spanish; avoids the legacy Control Panel applet hosted by explorer.exe)
+- **Don't show again** is checked by default; `Esc` or **Got it** dismisses and remembers `HasSeenTrayPinTip`
+
+You can reopen the same action anytime from **Settings → General → Startup → Keep CyberSnap visible in the tray** (search `pintrayicon` in Settings search jumps to it).
 
 ---
 

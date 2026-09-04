@@ -28,6 +28,7 @@ After recognition, the OCR Result window displays:
 - Confidence score for the recognition
 - Detected language
 - Options to copy, translate, or search
+- A scan-line animation while processing (the selection stays visible; slower OCR runs add no extra delay)
 
 ---
 

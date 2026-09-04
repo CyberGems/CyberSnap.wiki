@@ -16,7 +16,7 @@ The editor is a borderless window with custom chrome, hosting a canvas control w
 - Command line: `CyberSnap.exe --editor`
 
 ### Single Instance
-Only one editor window can be open at a time. Opening a new capture in the editor prompts to save changes before replacing the content.
+Only one editor window can be open at a time. New captures, files, and blank canvases open as **tabs** in that window (see Multi-Tab Editor below); closing a dirty tab prompts to save.
 
 ---
 
@@ -56,6 +56,18 @@ The editor supports multiple documents in tabs within the same window. Open seve
 - **Multiple documents** — Tab strip appears above the canvas.
 - **Session restore** — Open tabs are remembered between sessions.
 - **Save prompt** — Closing a dirty tab prompts to save changes.
+- **Double-click empty tab-bar space** — Starts a new blank canvas.
+
+### Tab Right-Click Menus
+Right-click any editor tab (or the tab bar) for:
+
+| Item | Description |
+|---|---|
+| **Close / Close document (Ctrl+W)** | Close that tab (prompts when dirty) |
+| **Close all** | Close every tab |
+| **Reopen last closed tab** | Restore the most recently closed document |
+| **Copy location / Copy full name** | Copy saved folder / full path (saved documents only) |
+| **Open in folder** | Show the saved file in Explorer |
 
 ---
 
@@ -64,8 +76,8 @@ The editor supports multiple documents in tabs within the same window. Open seve
 ### Navigation Tools
 | Tool | Description |
 |---|---|
-| **Pan** | Drag to pan the canvas |
-| **Move (Pick)** | Select, move, and resize annotations |
+| **Pan** | Drag to pan the canvas. Also sets the active color/stroke for the next shape. New captures open in Pan; manual `--editor` opens stay on Pick |
+| **Move (Pick)** | Select, move, and resize annotations. Also sets the active color/stroke |
 | **Eraser** | Click annotations to delete them |
 
 ### Drawing Tools
@@ -251,9 +263,20 @@ Loupe lens showing magnified detail:
 - 360×384px popup, positioned near tool button
 
 ### Emoji Placement
-- Mouse wheel adjusts size (16–128px range)
+- Mouse wheel adjusts size (16–128px range); `[` `]` also resize
 - Ghost preview at 60% opacity follows cursor
 - Placed at click position with scaled bitmap size
+- Remembers the last glyph: reselecting Emoji restores it and reopens the drawer; click the canvas to stamp and close, or the tool button again to tuck the picker away
+
+---
+
+## Quick-Start Guide
+
+The `?` button in the toolbar (and the burger/title-bar **Help** submenu → *Wiki: Annotation Editor...*) opens a tutorial bubble:
+
+- Refreshed layout with readable icons; closes when focus leaves the editor, on `Esc`, or when choosing an action chip
+- Drawing tools always arm a palette color (cyan by default) so the first shape is never a shadow-only stroke
+- Action banners fade/slide faster and dismiss on hover; rotate/flip show their own banners
 
 ---
 

@@ -25,7 +25,7 @@ Captures the currently focused window automatically. CyberSnap detects window bo
 Captures the entire virtual desktop (all monitors in a multi-monitor setup).
 
 ### Scroll Capture
-Automatically scrolls a window or page and stitches multiple captures into a single tall image. Ideal for:
+Automatically scrolls a window or page and stitches multiple captures into a single tall image. The engine was optimized for speed with a direct preview handoff. Ideal for:
 - Long web pages
 - Documents
 - Chat conversations
@@ -80,9 +80,21 @@ Automatically detects and highlights windows, controls, and UI elements under yo
 
 ---
 
+## Quick-Start Guide
+
+On first area capture, a speech-bubble guide anchored to the toolbar logo explains the basics:
+
+- Auto-shows once (remembered via `HasSeenQuickStartGuide`); click the toolbar logo anytime to reopen it
+- Dismisses on `Esc`, starting a drag, switching tools, or clicking away
+- The capture widget and the annotation editor each have their own matching bubble (the editor bubble also closes when focus leaves the editor)
+
+The capture widget menu, OCR/barcode scan overlays (with a scan-line animation), and every title-bar menu also include a **Help** submenu linking straight to the relevant wiki page.
+
+---
+
 ## After Capture
 
-After a capture completes, CyberSnap can show a [Capture Preview](Capture-Preview) dialog with zoom, actions, and auto-close countdown. See the [Capture Preview](Capture-Preview) page for full details.
+After a capture completes, CyberSnap can show a [Capture Preview](Capture-Preview) dialog with zoom, actions, tabs, and auto-close countdown. New captures stack as tabs in the open preview instead of replacing it. See the [Capture Preview](Capture-Preview) page for full details.
 
 You can also configure immediate actions:
 

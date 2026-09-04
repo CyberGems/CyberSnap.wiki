@@ -9,12 +9,15 @@ CyberSnap provides extensive configuration options accessible through the Settin
 ### General
 | Setting | Description |
 |---|---|
-| **Language** | UI language (29 options) |
+| **Language** | UI language (29 options, English + Spanish fully completed; Spanish is the secondary locale reference) |
 | **Theme** | Light, Dark, System, Grayscale |
 | **UI scale** | Interface scaling (1.0x – 1.4x) |
 | **Start with Windows** | Auto-launch at sign-in |
+| **Keep CyberSnap visible in the tray** | Action button: opens Windows Taskbar settings and auto-opens *"Select which icons appear on the taskbar"* so you can pin the icon out of the overflow (`^`) |
 | **Check for updates** | Automatic update checking |
 | **Show setup wizard** | Re-run the first-run wizard |
+
+> Tip: every Settings title-bar/burger menu has a **Help** submenu — *Wiki: Settings...*, CyberGems website, *Check for Updates...*, *About CyberSnap...*. The Gallery, Editor, Capture Preview, Video Trimmer, OCR result, and Capture Widget menus have matching contextual wiki links.
 
 ---
 

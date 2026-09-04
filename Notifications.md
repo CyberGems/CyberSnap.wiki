@@ -20,7 +20,7 @@ CyberSnap uses toast notifications to keep you informed about events and actions
 | Event | Content | Actions |
 |---|---|---|
 | **Update available** | Version number and changelog link | Download, Dismiss, Later |
-| **Achievement unlocked** | Achievement name and description | View achievements |
+| **Achievement unlocked** | Achievement name and description (celebrations queue so they follow the current toast instead of replacing it) | View achievements |
 | **Hotkey conflict** | Conflicting hotkey and application | Resolve, Ignore |
 | **Storage limit reached** | Current usage and limit | Open settings, Clear history |
 

@@ -12,7 +12,7 @@ After a capture completes, the preview dialog shows:
 - Manual action buttons (Save, Copy, Edit, etc.)
 - Auto-close countdown with pin option
 
-The preview is **non-modal**, meaning it doesn't block the rest of the application. You can take another capture while the preview is open — the old preview is replaced by the new one.
+The preview is **non-modal**, meaning it doesn't block the rest of the application. You can take another capture while the preview is open — the new capture is appended as a tab in the same window, and the dialog hides briefly during the capture and restores afterwards.
 
 ---
 
@@ -202,6 +202,11 @@ The bottom button changes based on context:
 | **Ctrl+E** | Open in editor |
 | **Ctrl+O** | Open in viewer |
 | **Ctrl+P** | Print |
+| **Ctrl+W** | Discard active tab / close |
+| **Ctrl+Tab** | Next tab |
+| **Ctrl+Shift+Tab** | Previous tab |
+
+> Tip: every window title-bar menu now has a **Help** submenu with a direct link to this page (*Wiki: Capture Preview...*), plus the CyberGems website, update check, and About.
 
 ---
 
@@ -224,12 +229,39 @@ The preview manages deferred actions that execute after close:
 
 ---
 
-## Single Instance Behavior
+## Multi-Tab Previews
 
-Only one preview dialog can be open at a time:
-- Pressing a capture hotkey while preview is open replaces it with the new capture
-- The old preview's pending actions are discarded
-- Widget captures also replace the active preview
+Only one preview dialog can be open at a time, but it can hold **multiple captures as tabs**:
+
+- New captures (hotkeys, widget, repeat-area) are appended as tabs in the existing window
+- The tab strip appears under the title bar when more than one capture is open
+- Each tab keeps its own zoom, pan, scale, and pending actions
+- A soft limit of **15 tabs** shows a one-time warning: *"Several captures are open. Close some tabs if the preview feels slow."*
+
+### Tab Navigation
+| Action | Effect |
+|---|---|
+| **Click tab** | Switch to that capture (view state is preserved per tab) |
+| **Ctrl + Tab / Ctrl + Shift + Tab** | Next / previous tab |
+| **Ctrl + W** | Discard the active tab (closes the window when it was the only tab) |
+
+### Tab Context Menus
+Right-click a tab, or right-click the empty tab-bar area, to open the capture menu:
+
+| Item | Description |
+|---|---|
+| **Close** | Discard that tab without committing its pending actions |
+| **Close all** | Commit pending actions for every tab and close (asks for confirmation, with *Don't show again*) |
+| **Reopen last closed tab** | Restore the most recently discarded tab (when available) |
+| **Copy location / Copy full name** | Copy the saved folder / full file path (only when that capture was saved to disk) |
+| **Open in folder** | Show the saved file in Explorer |
+
+Closing the window `×` with a single tab discards its pending actions; with multiple tabs it asks for confirmation and then commits pending actions for each one.
+
+### Auto-Close With Tabs
+- The auto-close countdown runs **only with a single tab**
+- Opening a second tab stops the countdown and hides the countdown ring
+- Closing back down to one tab restarts the countdown
 
 ---
 

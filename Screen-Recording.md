@@ -24,14 +24,35 @@ Records directly to animated GIF format. Ideal for:
 
 ## Starting a Recording
 
-1. Trigger recording via hotkey (MP4 or GIF, separate hotkeys)
+1. Trigger recording via hotkey (MP4 or GIF, separate hotkeys), tray menu, or widget
 2. Select the recording region on screen
-3. A recording overlay appears with:
-   - Elapsed time counter
-   - Pause/resume button
-   - Stop button
-   - File size estimate
-4. Click **Stop** when finished
+3. A floating **recording bar** appears next to the region with two phases:
+   - **Ready** — Start, FPS selector, trimmer toggle, Cancel
+   - **Recording** — Pause/Resume, Stop, Cancel, elapsed time
+4. Click **Start**, then **Stop** when finished. Pause works for both MP4 and GIF.
+
+---
+
+## Recording Bar
+
+### Full Bar and Mini Bar
+- **Full bar** (~580×58 dip): elapsed time, pause/resume, stop, FPS menu, trimmer toggle, output size + free-disk meter, Cancel
+- **Mini bar** (36 px tall): collapses via the chevron to a compact transport (pause/stop) anchored to the chevron position
+- The **format badge doubles as the recording indicator** (orange for GIF, cyber accent for MP4) with a restrained pulse animation
+
+### Behavior
+- **Draggable** — drag the bar anywhere; once you move it, auto-anchoring to the capture region stops
+- **Auto-hide while aiming** — the bar hides while you drag/resize the recording region so it never covers the selection
+- **Live meters** — elapsed time plus output size and free disk space, refreshed at 1 Hz; warns below ~200 MB free
+- **FPS menu** — switch frame rate from the bar (MP4: 15/24/30/60; GIF: 10/15/24/30)
+- **Send to trimmer toggle** — choose on the bar whether the finished recording opens the Video Trimmer
+- **Settings shortcut** — open Video & GIF settings directly from the overlay
+- **Tray LED** — the tray icon blinks while capturing/recording
+
+### Keyboard During Recording
+- **Space / Enter are intercepted** while recording so they hit the bar (pause/stop) instead of the window underneath
+- This prevents accidentally triggering buttons in the app you are recording
+- Clicking the bar restores normal Space/Enter handling for that interaction
 
 ---
 
@@ -66,12 +87,21 @@ Records directly to animated GIF format. Ideal for:
 
 ## Video Trimmer
 
-After recording, the built-in **Video Trimmer** opens automatically. You can:
+After recording (when the trimmer toggle is on), the built-in **Video Trimmer** opens automatically. You can:
 
 - **Preview** the recording with playback controls
 - **Set start/end points** to trim unwanted sections
 - **Scrub** through the timeline
 - **Save trimmed** version or discard trim
+
+### Preview Size and Zoom
+- Previews load at **actual size (1:1)** — small videos stay pixel-exact instead of being stretched
+- Oversized videos are contained on first layout so the whole frame is visible; the Fit toggle can still enlarge
+- A **hover zoom bar** fades in over the preview (zoom out / zoom in / fit-toggle / percentage):
+  - Range 10–800%, 1.2× per click or wheel notch
+  - Click the percentage for actual size (100%), the fit button toggles Fit ↔ Original
+  - `Ctrl + Plus / Minus / 0 / 1` work the same; drag to pan when zoomed
+- Preview volume and export-mute preference are remembered between sessions
 
 ### Trimmer Controls
 | Control | Action |
@@ -104,3 +134,5 @@ After trimming (or skipping trim):
 3. **Plan your recording** — use the trimmer to remove setup/teardown
 4. **MP4 for long recordings** — smaller file sizes than GIF
 5. **GIF for short clips** — under 15 seconds for manageable file sizes
+
+> Tip: the trimmer, OCR result, preview, Gallery, Settings, Editor, and widget menus all have a **Help** submenu with a direct link to this page (*Wiki: Screen Recording...*).
