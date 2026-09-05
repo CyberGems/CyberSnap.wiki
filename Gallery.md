@@ -115,10 +115,9 @@ Configure how long captures are retained (the Gallery's auto-pruning controls mi
 
 ## Data Storage
 
-All history data is stored locally in a SQLite database:
-- **Location:** `%LOCALAPPDATA%\CyberSnap\history.db`
-- **Images:** Stored in the configured captures folder (`%USERPROFILE%\Pictures\CyberSnap\`)
-- **Recordings:** Stored in the configured videos folder (`%USERPROFILE%\Videos\CyberSnap\`)
-- **Index:** Full-text search index for fast queries
+All gallery data is stored locally (always under roaming AppData — there is no portable layout):
+- **Store:** `%APPDATA%\CyberSnap\gallery\gallery.db` (+ JSON indexes, thumbnail caches)
+- **Images/recordings:** the configured captures folder (`%USERPROFILE%\Pictures\CyberSnap\`, with `Videos\` / `GIFs\` subfolders)
+- **Search index:** full-text index for fast queries
 
-No data is sent to external servers unless you explicitly upload a capture.
+No data is sent to external servers unless you explicitly upload a capture. Details: [Configuration Files](Configuration-Files).

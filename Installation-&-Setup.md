@@ -8,143 +8,95 @@ This guide covers installing CyberSnap, first-run configuration, and keeping it 
 
 | Requirement | Minimum |
 |---|---|
-| **OS** | Windows 10 (build 19041) or later |
+| **OS** | Windows 10 (build 19041) or later, including Windows 11 |
 | **Architecture** | x64, x86, or ARM64 |
-| **Runtime** | .NET 9 (included in installer) |
-| **Disk space** | ~100 MB |
-| **RAM** | 2 GB |
+| **Runtime** | None to install — the app ships self-contained |
+| **Disk space** | ~100 MB plus your captures |
 
 ---
 
 ## Installation Methods
 
 ### Installer (Recommended)
-1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberSnap/releases/latest)
-2. Run the `.exe` installer
-3. Follow the setup wizard:
+1. Download `CyberSnap-Setup-{version}.exe` from [Releases](https://github.com/CyberGems/CyberSnap/releases/latest)
+2. Run it (**Administrator rights required**) and follow the modern-style wizard:
    - Accept the license agreement
-   - Choose installation directory
-   - Select shortcuts (desktop, start menu)
-   - Choose file associations (`.csnp`)
-   - Enable auto-start (optional)
-4. Click **Install**
-5. Launch CyberSnap when complete
+   - Choose the installation directory (`{autopf}\CyberSnap` by default)
+   - Optional tasks: **Run at startup**, desktop shortcut, **CyberSnap Editor** desktop shortcut (`--editor`)
+   - Start Menu entries (CyberSnap + CyberSnap Editor) are always created
+3. Launch CyberSnap when complete
 
 ### What the Installer Does
 - Copies program files to the installation directory
-- Registers `.csnp` file association
-- Creates Start Menu shortcuts
-- Creates Desktop shortcut (optional)
-- Adds auto-start registry entry (optional)
-- Installs Visual C++ redistributable if needed
+- Registers the `.csnp` file association (`CyberSnap.Project` → `"<exe>" "%1"`, icon from the exe)
+- Creates Start Menu shortcuts (CyberSnap, CyberSnap Editor)
+- Creates desktop shortcuts (only if tasked)
+- Adds the startup shortcut (only if tasked; the in-app toggle uses the `HKCU\...\Run` registry value instead)
+- Registers an uninstall entry (`"<exe>" --uninstall`)
 
-### winget (Windows Package Manager)
+### Portable ZIP (No Installer)
+Releases also ship a portable ZIP:
+1. Download and extract it anywhere
+2. Run `CyberSnap.exe` directly
 
-```powershell
-winget install CyberGems.CyberSnap
-```
-
-### Portable Mode
-CyberSnap can run in portable mode:
-1. Download the portable zip from releases
-2. Extract to any folder
-3. Create an empty file named `portable.txt` in the same folder as `CyberSnap.exe`
-4. All settings and data are stored in the application folder
+> There is **no portable mode**: settings, gallery data, and logs always live in `%APPDATA%\CyberSnap`, even for the ZIP build. The ZIP simply skips shortcuts, file associations, and startup registration.
 
 ---
 
 ## Setup Wizard
 
-On first launch, the Setup Wizard guides you through initial configuration:
+On first launch (or anytime via Settings → General → System → Setup wizard), a 5-step stepper walks you through:
 
-### Step 1: Language
-Choose your preferred UI language (29 options available)
+1. **Appearance** — Language and visual theme
+2. **Capture** — Behavior and overlays
+3. **Saving** — After-capture steps and files
+4. **Hotkeys** — Your shortcuts (only Area Capture is pre-bound)
+5. **Ready** — Review and finish
 
-### Step 2: Theme
-Select a theme:
-- **System** — Follow Windows light/dark mode
-- **Light** — Always light
-- **Dark** — Always dark
-- **Grayscale** — Reduced color palette
-
-### Step 3: Hotkeys
-Configure default hotkeys for:
-- Area capture
-- Full screen
-- Active window
-- OCR
-- Recording
-
-### Step 4: Auto-Start
-Choose whether CyberSnap launches at Windows sign-in
-
-### Step 5: Default Capture Settings
-- Image format (PNG/JPEG)
-- After-capture action
-- Default upload provider (optional)
-
-### Step 6: Completion
-Review your settings and finish setup. CyberSnap is ready to use.
+Re-running the wizard never wipes settings made outside of it.
 
 ---
 
 ## Auto-Update
 
-CyberSnap includes a built-in auto-update feature:
+CyberSnap checks the GitHub releases feed for a newer version:
 
-### How It Works
-1. CyberSnap periodically checks for new releases (configurable interval)
+1. A periodic check runs while the app is open (toggle: `AutoCheckForUpdates`, on by default)
 2. When an update is available, a toast notification appears
-3. Click **Download** to get the update
-4. The installer launches when download completes
-5. CyberSnap restarts with the new version
+3. Click **Download** to fetch the installer asset with progress
+4. The installer launches and CyberSnap exits so it can be replaced
 
-### Update Settings
-| Setting | Description |
-|---|---|
-| **Check for updates** | Enable/disable automatic checking |
-| **Check interval** | How often to check (daily, weekly, monthly) |
-| **Include pre-releases** | Include beta/preview versions |
-| **Auto-download** | Download without prompting |
+> There are no channel (pre-release), interval, or auto-download options — just the on/off toggle.
 
 ### Manual Update
-1. Go to Settings → General → **Check for Updates**
-2. Or: Download the latest installer from releases and run it
+- About window → **Check for Updates...** (also reachable from every Help submenu)
+- Or download the latest installer/ZIP from releases and run it over the existing install
 
 ---
 
 ## Auto-Start Configuration
 
-CyberSnap can automatically launch when you sign in to Windows.
-
 ### Enable/Disable
-- **Settings** → General → **Start with Windows**
+- **Settings → General → System → Launch on startup** (on by default)
 - Or: Windows Settings → Apps → Startup → Toggle CyberSnap
 
 ### How It Works
-CyberSnap adds a startup entry in:
+The in-app toggle writes:
 ```
-HKCU\Software\Microsoft\Windows\CurrentVersion\Run
+HKCU\Software\Microsoft\Windows\CurrentVersion\Run  →  "CyberSnap" = "<exe path>"
 ```
-
-This runs CyberSnap minimized to the system tray.
+This runs CyberSnap straight into the system tray. (The installer's *Run at startup* task instead drops a shortcut in the user Startup folder.)
 
 ---
 
 ## File Associations
 
-CyberSnap registers the `.csnp` file association during installation:
-- Double-click `.csnp` files to open in CyberSnap editor
-- Right-click images → **Open with CyberSnap**
+The installer registers only **`.csnp`** (CyberSnap projects): double-click opens the file in the editor.
 
-### Supported File Types for Opening
-| Type | Extension |
-|---|---|
-| PNG | `.png` |
-| JPEG | `.jpg`, `.jpeg` |
-| Bitmap | `.bmp` |
-| GIF | `.gif` |
-| CyberSnap | `.csnp` |
+Image files get no shell integration. To edit an outside image:
+- Drag and drop it onto the editor, or
+- Run `CyberSnap.exe --editor "path\to\image.png"`, or
+- Open the bare editor (`CyberSnap.exe --editor`) and use Open / Paste / New canvas
 
 ---
 
@@ -152,19 +104,15 @@ CyberSnap registers the `.csnp` file association during installation:
 
 ### Standard Uninstall
 1. Windows Settings → Apps → Installed Apps
-2. Find CyberSnap → Click **Uninstall**
-3. Follow the uninstaller prompts
+2. Find CyberSnap → **Uninstall**, or run `CyberSnap.exe --uninstall`
 
 ### What Gets Removed
-- Program files
-- Start Menu shortcuts
-- Desktop shortcuts
-- File associations
-- Auto-start entry
+- Program files (scheduled for deletion after exit)
+- Start Menu and desktop shortcuts
+- `.csnp` file association keys
+- Uninstall registry entry
+- `HKCU\...\Run` startup value
 
 ### What Is Kept
-- Settings and configuration files (in `%LOCALAPPDATA%\CyberSnap`)
-- History database
-- Custom sounds and themes
-
-> ⚠️ To remove all data, manually delete `%LOCALAPPDATA%\CyberSnap` after uninstalling.
+- `%APPDATA%\CyberSnap` — settings, gallery data, logs (delete it manually for a full wipe; the app recreates defaults on next launch)
+- Your captures/recordings folder (`%USERPROFILE%\Pictures\CyberSnap` by default)
