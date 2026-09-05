@@ -107,12 +107,9 @@ Configure how long captures are retained (the Gallery's auto-pruning controls mi
 | **1 day** | Auto-delete captures older than 1 day |
 | **7 days** | Auto-delete captures older than 7 days |
 | **30 days** | Auto-delete captures older than 30 days |
-| **90 days** | Auto-delete captures older than 90 days |
+| **3 months** | Auto-delete captures older than 90 days |
 
-### Storage Limits
-- Set a maximum number of captures to retain
-- Configure maximum total storage size
-- Option to auto-cleanup when limits are reached
+> There are no maximum-count or maximum-size caps — retention period is the only automatic cleanup (mirrors Settings → Gallery tab).
 
 ---
 

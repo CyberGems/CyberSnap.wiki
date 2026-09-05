@@ -44,7 +44,7 @@ Records directly to animated GIF format. Ideal for:
 - **Draggable** — drag the bar anywhere; once you move it, auto-anchoring to the capture region stops
 - **Auto-hide while aiming** — the bar hides while you drag/resize the recording region so it never covers the selection
 - **Live meters** — elapsed time plus output size and free disk space, refreshed at 1 Hz; warns below ~200 MB free
-- **FPS menu** — switch frame rate from the bar (MP4: 15/24/30/60; GIF: 10/15/24/30)
+- **FPS menu** — switch frame rate from the bar (MP4: 15/24/30/60; GIF: 15/30)
 - **Send to trimmer toggle** — choose on the bar whether the finished recording opens the Video Trimmer
 - **Settings shortcut** — open Video & GIF settings directly from the overlay
 - **Tray LED** — the tray icon blinks while capturing/recording
@@ -71,7 +71,7 @@ Records directly to animated GIF format. Ideal for:
 | Setting | Options |
 |---|---|
 | **Quality** | Original, 1080p, 720p, 480p |
-| **Frame rate** | 10, 15, 24, 30 FPS |
+| **Frame rate** | 15, 30 FPS |
 | **Capture cursor** | Show/hide mouse cursor |
 | **Color palette** | Auto-optimized per recording |
 

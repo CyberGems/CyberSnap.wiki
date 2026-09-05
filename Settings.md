@@ -1,157 +1,134 @@
 # Settings
 
-CyberSnap provides extensive configuration options accessible through the Settings window. Settings are organized into categories for easy navigation.
+CyberSnap's Settings window has **12 tabs**: General, Capture, Video & GIF, OCR, Notifications, Sounds, Hotkeys, Widget, Editor, Gallery, Uploads, and Backup & Data. There is **no** Appearance tab (theme/scale/language live under General → Interface) and **no** Achievements section (celebrations are a toggle in the Notifications tab; achievements themselves open in their own window).
+
+Every title-bar/burger menu also carries a **Help** submenu with the contextual wiki page.
 
 ---
 
-## Settings Categories
+## General
 
-### General
+### Interface
+| Setting | Options / Default |
+|---|---|
+| **Language** | Auto (system language) + installed translations; default `auto` |
+| **App theme** | CyberSnap signature dark (default), Dark Grayscale, Light, System (follows Windows) |
+| **UI scale** | 90% (1.0), 100% (1.1, default), 110% (1.2), 120% (1.3), 130% (1.4) |
+| **Show instruction banners** | On by default |
+| **Animated effects** | On by default |
+| **Confirm before exit** | On by default |
+
+### Saving
 | Setting | Description |
 |---|---|
-| **Language** | UI language (29 options, English + Spanish fully completed; Spanish is the secondary locale reference) |
-| **Theme** | Light, Dark, System, Grayscale |
-| **UI scale** | Interface scaling (1.0x – 1.4x) |
-| **Start with Windows** | Auto-launch at sign-in |
-| **Keep CyberSnap visible in the tray** | Action button: opens Windows Taskbar settings and auto-opens *"Select which icons appear on the taskbar"* so you can pin the icon out of the overflow (`^`) |
-| **Check for updates** | Automatic update checking |
-| **Show setup wizard** | Re-run the first-run wizard |
+| **Save folder** | Picker; defaults to `%Pictures%\CyberSnap` (separate toggles for images, MP4, GIF) |
+| **Create monthly subfolders** | `yyyy-MM` folders; on by default |
+| **File name pattern** | Presets + Custom with tokens (`{year} {month} {day} {hour} {min} {sec} {w} {h} {aspect} {rand}`…), live preview, reset `↺` |
+| **Ask for file name every time** | Off by default |
 
-> Tip: every Settings title-bar/burger menu has a **Help** submenu — *Wiki: Settings...*, CyberGems website, *Check for Updates...*, *About CyberSnap...*. The Gallery, Editor, Capture Preview, Video Trimmer, OCR result, and Capture Widget menus have matching contextual wiki links.
-
----
-
-### Hotkeys
-
-All capture and tool actions are bound to configurable global hotkeys. CyberSnap includes conflict detection to warn if a hotkey is already in use.
-
-| Action | Description |
+### Standalone Ruler
+| Setting | Default |
 |---|---|
-| **Capture area** | Start area selection |
-| **Repeat last area** | Re-capture previous region |
-| **Active window** | Capture focused window |
-| **Full screen** | Capture entire desktop |
-| **Scroll capture** | Start scroll capture |
-| **Record MP4** | Start MP4 recording |
-| **Record GIF** | Start GIF recording |
-| **OCR** | Start OCR capture |
-| **Color picker** | Activate color picker |
-| **Barcode scan** | Start barcode scanner |
-| **Ruler** | Activate on-screen ruler |
-| **Gallery** | Open history gallery |
+| **Capture all screens** | Off = only occupied screens on multi-monitor |
+| **Enable context menu** | On = right-click shows menu; off = right-click exits |
 
-**Hotkey configuration:**
-- Modifier keys: Ctrl, Alt, Shift, Win
-- Virtual key: Any standard key
-- Conflict detection: Warns on duplicate bindings
-
----
-
-### Capture
-
+### System
 | Setting | Description |
 |---|---|
-| **Default capture mode** | Mode used for generic capture trigger |
-| **Capture delay** | Delay before capture (0–10 seconds) |
-| **Include cursor** | Show mouse cursor in captures |
-| **Crosshair guides** | Show alignment crosshairs |
-| **Magnifier** | Show capture magnifier |
-| **Window detection** | Smart window/element detection |
-| **Image format** | PNG, JPEG, or BMP |
-| **JPEG quality** | Compression level (1–100) |
-| **Max long edge** | Auto-resize if exceeded |
+| **Launch on startup** | On by default (HKCU `...\Run`) |
+| **Keep CyberSnap visible in the tray** | Action button: opens Windows Taskbar settings and auto-opens *"Select which icons appear on the taskbar"* (search `pintrayicon` to jump here) |
+| **Setup wizard** | Re-runs the first-launch walkthrough |
 
 ---
+
+## Hotkeys
+
+Four assignment groups with click-to-assign (`Press keys…`), per-row clear (`×`), **Reset all**, and a PrtSc banner (how to unbind the Snipping Tool, opens `ms-settings:easeofaccess-keyboard`):
+
+- **Capture & Global** — Area Capture, From Center, Fullscreen, Active window, Scrolling Capture, Repeat last area, Screen Recorder MP4, Screen Recorder GIF, plus the four standalone tools (OCR, Color Picker, QR & Barcodes, Ruler)
+- **Capture Toolbar** — annotation tools and utilities used inside the overlay (single-key defaults: `F1`–`F12`, `1`, `2`, `O/C/Q/R`)
+- **Annotations Editor** — Pan (`Space`), Pick, tools, Crop (`3`), Cut Out (`4`), and view shortcuts (zoom `7/8/9/0`)
+
+> Only **Area Capture** (`Alt+Shift+A`) is bound on a fresh install; everything else is unbound until you assign it (Reset restores `O/C/Q/R` overlay defaults). Modifierless keys are blocked except `PrintScreen`; conflicts show a toast.
+
+---
+
+## Capture
 
 ### After Capture
-
 | Setting | Description |
 |---|---|
-| **Action** | Copy, preview, open editor, open viewer, auto-share, none |
-| **Auto-open editor** | Launch editor after capture |
-| **Auto-share** | Upload to default provider |
-| **Preview timeout** | Duration for floating preview |
+| **When finished** | Outcome-step editor (`+` add / `×` remove): editor, viewer, copy, save, auto-share |
+| **Capture preview auto-close** | Don't close, 5 / 10 / 20 (default) / 30 s |
+
+### Selection
+| Setting | Default |
+|---|---|
+| **Default capture method** | Drag-to-select rectangle (alternatives: From Center, Freeform) |
+| **Center aspect ratio** | Free, Square, 16:9, 4:3, 3:2, 9:16 (visible for Center mode) |
+| **Show cursor / crosshairs / magnifier / selection size** | Cursor off, crosshairs off, magnifier on, size on |
+| **Overlay across all monitors** | On |
+| **Annotation shadow** | On |
+
+### Capture Behavior
+| Setting | Options |
+|---|---|
+| **Window detection** | Smart window/element detection |
+| **Capture delay** | None, 3 s, 5 s, 10 s |
+| **Toolbar dock** | Top, Bottom (default), Left, Right |
+| **Don't auto-copy screenshots / QR results** | Screenshot exclusion off; QR exclusion on (global auto-copy master stays on) |
+
+### Image Output
+| Setting | Options |
+|---|---|
+| **Default format** | PNG (default), JPG, BMP |
+| **JPG quality** | 100 / 90 / 85 (default) / 75 / 60 presets |
+| **Max image size** | Original (default), 2160 / 1440 / 1080 / 720 / 480 long edge |
+
+### Scrolling Capture
+| Setting | Options |
+|---|---|
+| **Mode** | Manual / Autoscroll (default) |
 
 ---
 
-### Recording
+## Video & GIF
 
-| Setting | Description |
+Independent MP4 and GIF defaults (also switchable live from the recording bar):
+
+| MP4 Setting | Default |
 |---|---|
-| **Format** | MP4 or GIF |
-| **Quality** | Original, 1080p, 720p, 480p |
-| **Frame rate** | 15, 24, 30, 60 FPS |
-| **Capture cursor** | Show cursor in recordings |
-| **Highlight clicks** | Visual click indicator |
-| **Audio source** | None, desktop, microphone, both |
+| **Quality** | Max resolution selector |
+| **Video FPS** | 15 / 24 / **30** / 60 |
+| **Show cursor** | Toggle |
+| **Open trimmer after video** | Toggle (mirrors the bar's trimmer switch) |
+| **Auto-copy video** | Toggle |
+| **Microphone / desktop audio** | Separate toggles |
+
+| GIF Setting | Default |
+|---|---|
+| **GIF FPS** | **15** / 30 only |
+| **Show cursor in GIF** | Toggle |
+| **Open trimmer after GIF** | Toggle |
+| **Auto-copy GIF** | Toggle |
 
 ---
 
-### Editor
+## OCR
 
 | Setting | Description |
 |---|---|
-| **Auto-open after capture** | Launch editor automatically |
-| **Fit to window** | Auto-zoom to fit canvas |
-| **Pan lock** | Lock objects in pan mode |
-| **Show rulers** | Display canvas rulers |
-| **Show coordinates** | Display cursor position |
-| **Show hints** | Show tooltips |
-| **Undo limit** | History depth (1–200) |
-| **Default export format** | PNG, JPEG, or BMP |
+| **OCR language** | Auto-detect (default) or manual; type to filter the list |
+| **Auto-copy OCR text** | Copy results automatically |
+| **Pin result window** | Pin the OCR Result window by default |
+| **Translate from / to** | Default translation languages; type to filter |
+| **Translation engine** | Runtime/model selector with Google API key field and console link |
+
+Full workflow lives on the [OCR & Translation](OCR-&-Translation) page.
 
 ---
 
-### Upload
-
-| Setting | Description |
-|---|---|
-| **Default provider** | Quick-share destination |
-| **Image format** | PNG or JPEG for upload |
-| **JPEG quality** | Upload compression (1–100) |
-| **Resize before upload** | Max dimensions |
-| **Timeout** | Upload timeout |
-| **Retry attempts** | Retries on failure |
-| **Post-upload action** | Copy URL, open browser, notify |
-
----
-
-### History
-
-| Setting | Description |
-|---|---|
-| **Save captures** | Enable/disable history |
-| **Retention period** | Never, 1, 7, 30, 90 days |
-| **Max captures** | Limit total number |
-| **Max storage** | Limit total disk usage |
-| **Search sources** | OCR, barcodes, filenames, tags |
-| **Click action** | Default action on click |
-
----
-
-### Appearance
-
-| Setting | Description |
-|---|---|
-| **Theme** | Light, Dark, System, Grayscale |
-| **UI scale** | 1.0x – 1.4x |
-| **Language** | 29 language options |
-
----
-
-### Widget
-
-| Setting | Description |
-|---|---|
-| **Show widget** | Display floating capture widget |
-| **Always on top** | Widget stays above other windows |
-| **Dock edge** | Top, bottom, left, right |
-| **Monitor** | Target display |
-| **Hover delay** | Delay before showing menu |
-
----
-
-### Notifications (Notifications Tab)
+## Notifications (Notifications Tab)
 
 | Setting | Description |
 |---|---|
@@ -165,9 +142,11 @@ All capture and tool actions are bound to configurable global hotkeys. CyberSnap
 | **Preview click action** | Left-click on toast preview body (editor, viewer, copy, save, Gallery, close) |
 | **Quiet hours** | Mute non-error toasts on a schedule (22:00–07:00 default) |
 
+Details: [Notifications](Notifications). (The old toast button-layout designer was removed; presets/positions are no longer configurable.)
+
 ---
 
-### Sounds
+## Sounds (Sounds Tab)
 
 | Setting | Description |
 |---|---|
@@ -179,35 +158,88 @@ Events: Startup, Capture, Color picker, OCR Text, QR / Barcode scan, Recording s
 
 ---
 
-### Achievements
+## Widget
 
+Single **Floating Widget** card:
+
+| Setting | Default |
+|---|---|
+| **Show edge capture widget** | On (hover/click peeking widget; toggling rebuilds it) |
+| **Always on top** | On |
+| **Capture cursor** | Mirrors Capture → Show cursor |
+| **Widget edge** | Top (Top / Bottom / Left / Right) |
+| **Edge hover delay** | 0 / 100 / **250** / 500 / 1000 ms |
+| **Widget monitor** | Automatic |
+| **Reset position** | Button; centered default (rows dim while the widget is hidden) |
+
+---
+
+## Editor
+
+### Appearance (canvas only)
+Auto-fit on open (off), canvas outline (on), instruction banners (on), welcome banner (on), status-bar hints (on), coordinates (on), tooltips (on), rulers (on), auto-crop controls (on), resize handles (on), handles-scale-content (off = extend/trim), Pan-mode object lock (on).
+
+### Performance
+| Setting | Options |
+|---|---|
+| **Undo history limit** | 1 / 10 / 25 / 50 / **100** / 150 / 200 |
+
+### Export
+| Setting | Options |
+|---|---|
+| **Preferred export format** | PNG (default) / JPEG / PDF |
+
+### Dialogs
 | Setting | Description |
 |---|---|
-| **Enable achievements** | Track milestones and streaks |
-| **Show celebration** | Display achievement notifications |
-| **View achievements** | Open achievement gallery |
+| **Reset suppressed dialogs** | Button; restores resize/paste/transform-flatten confirmations, third-party upload, preview close-all, and recording-settings-exit prompts |
 
 ---
 
-## Importing and Exporting Settings
+## Gallery (History Tab)
 
-Settings can be exported to a file for backup or transfer:
-1. Go to Settings → General
-2. Click **Export Settings**
-3. Choose a save location
+The tab itself is labeled **Gallery** in the UI.
 
-To import:
-1. Go to Settings → General
-2. Click **Import Settings**
-3. Select the settings file
+### Storage & Retention
+| Setting | Default |
+|---|---|
+| **Save captures to Gallery** | On |
+| **Save standalone tools to Gallery** | On (Color Picker, OCR, QR/Barcode results) |
+| **Auto-delete old captures** | Never (1 day / 7 days / 30 days / 3 months) |
+
+> There are no maximum-count or maximum-size caps — only the retention period above.
+
+### Interaction
+| Setting | Options |
+|---|---|
+| **Thumbnail click action** | Open in editor (default) / Copy to clipboard / Open in default viewer (videos open the trimmer) |
+
+### Search
+| Setting | Description |
+|---|---|
+| **Show image search bar** | On |
+| **Auto-index images** | Off |
+| **Image search index** | **Reset index** button (confirm → background OCR-text rebuild + Gallery refresh) |
 
 ---
 
-## Resetting Settings
+## Uploads
 
-To restore all settings to defaults:
-1. Go to Settings → General
-2. Click **Reset to Defaults**
-3. Confirm the reset
+Five sub-tabs: **General** (default provider, PNG/JPEG format, open-URL-after-upload), **CyberSnap** Share (server URL, optional personal API key), **ImgBB** (optional key), **Imgur** (Client-ID-gated), **Custom destination** (FTP/SFTP/S3/Webhook: protocol, host, port, username, password, remote directory, public URL base, webhook URL).
 
-> ⚠️ This cannot be undone. Export your settings first if you want to keep them.
+Each provider card has a **Test upload** button. Details: [Upload & Share](Upload-&-Share).
+
+---
+
+## Backup & Data
+
+Single **Data & Storage** card:
+
+| Action | Behavior |
+|---|---|
+| **Open Folder** | Opens the data dir in Explorer (settings, achievements, cache) |
+| **Export** | Saves `CyberSnap-settings.json` **with API keys redacted** (settings + achievements) |
+| **Import** | Loads a `*.json` export, replaces settings, rolls back on failure |
+| **Reset** (red) | Triple confirmation, then restores factory defaults (hotkeys, uploads, preferences all lost) |
+
+Scoped resets live where they belong: Editor → Dialogs, Gallery → Search index, Hotkeys → Reset all, Sounds → Reset all, General → file-name `↺`.
