@@ -1,6 +1,6 @@
 # Upload & Share
 
-CyberSnap supports uploading captures to **7 destinations**. All upload credentials are encrypted locally with AES-GCM encryption.
+CyberSnap uploads captures to **4 provider families** (FTP, SFTP, S3-compatible, and Webhook share one *Custom destination* slot; ImgBB, Imgur, and CyberSnap Share have their own). User secrets are DPAPI-encrypted inside `settings.json` (see [Configuration Files](Configuration-Files)).
 
 ---
 
@@ -8,131 +8,133 @@ CyberSnap supports uploading captures to **7 destinations**. All upload credenti
 
 | Provider | Protocol | Best For |
 |---|---|---|
-| **FTP** | FTP/FTPS | Self-hosted servers, web hosting |
-| **SFTP** | SSH File Transfer | Secure server uploads |
-| **S3-compatible** | S3 API | AWS S3, MinIO, Wasabi, Backblaze B2 |
-| **ImgBB** | REST API | Free image hosting |
-| **Imgur** | REST API | Community sharing, albums |
-| **Webhook** | HTTP POST | Custom integrations, automation |
-| **CyberSnap Share** | Proprietary | Built-in sharing with 48h TTL |
+| **FTP** | FTP/FTPS (custom slot) | Self-hosted servers, web hosting |
+| **SFTP** | SSH File Transfer (custom slot) | Secure server uploads |
+| **S3-compatible** | S3 API (custom slot) | AWS S3, MinIO, Wasabi, Backblaze B2 |
+| **ImgBB** | REST API | Free image hosting (works out of the box with the shared key) |
+| **Imgur** | REST API | Community sharing — only listed once you supply your own Client-ID |
+| **Webhook** | HTTP POST (custom slot) | Custom integrations, automation |
+| **CyberSnap Share** | Proprietary | Built-in temporary links (default provider, 48h TTL) |
+
+Only **one** custom destination exists at a time — pick its protocol and fill that protocol's fields.
 
 ---
 
 ## Configuring Providers
 
-### FTP
-| Setting | Description |
-|---|---|
-| **Server address** | FTP server hostname or IP |
-| **Port** | Server port (default: 21) |
-| **Username** | FTP username |
-| **Password** | FTP password (encrypted) |
-| **Remote directory** | Target folder on server |
-| **Passive mode** | Enable for firewall/NAT compatibility |
-| **FTPS** | Enable TLS/SSL encryption |
+All provider tabs live under Settings → Uploads and carry a **Test upload** button.
 
-### SFTP
-| Setting | Description |
+### FTP (Custom → FTP)
+| Setting | Default |
 |---|---|
-| **Server address** | SFTP server hostname or IP |
-| **Port** | Server port (default: 22) |
-| **Username** | SSH username |
-| **Password** | SSH password (encrypted) |
-| **Private key** | Optional SSH key authentication |
-| **Remote directory** | Target folder on server |
+| **Server host / port** | Host required; port blank = protocol default (21) |
+| **Username / password** | Password DPAPI-encrypted |
+| **Remote directory** | Target folder (auto-created) |
+| **Public URL base** | Prefix for the resulting share link |
+| **Unique suffix on collision** | Off (overwrite on by default) |
+| **Use TLS** | On |
+| **Passive mode** | On (firewall/NAT friendly) |
+| **Allow insecure certificate** | Off |
 
-### S3-Compatible
+### SFTP (Custom → SFTP, the default protocol)
+Same host / port (22) / username / password / remote directory / public URL base / collision suffix as FTP, plus:
 | Setting | Description |
 |---|---|
-| **Endpoint** | S3 endpoint URL |
-| **Bucket** | Target bucket name |
-| **Region** | AWS region or custom |
-| **Access key** | S3 access key ID |
-| **Secret key** | S3 secret access key (encrypted) |
-| **Path prefix** | Optional folder prefix |
-| **Custom domain** | CDN or custom domain for URLs |
+| **Private key file** | Optional key-file path (passphrase below) |
+| **Private key passphrase** | DPAPI-encrypted |
+| **Trusted host key (SHA256)** | Pinned on first connect; **Reset** button to re-pin |
+
+### S3-Compatible (Custom → S3)
+| Setting | Description |
+|---|---|
+| **Endpoint / Region / Bucket** | Target location (any S3-compatible host) |
+| **Access key / Secret key** | DPAPI-encrypted (a session token field also exists in settings) |
+| **Key prefix** | Optional folder prefix |
+| **Force path style** | For MinIO-style hosts |
+| **Make public** | Set public ACL (retried without ACL when the bucket forbids it) |
+| **Public URL base** | Shared custom-destination field for the resulting link |
+
+> There is no CDN/custom-domain field — the public URL base above is what shapes the link.
 
 ### ImgBB
 | Setting | Description |
 |---|---|
-| **API key** | Your ImgBB API key |
-| **Expiration** | Auto-delete after (60s, 60m, 1d, or never) |
+| **Use my own API key** | Off = shared out-of-the-box key (subject to shared quotas) |
+| **API key** | Your ImgBB key, DPAPI-encrypted |
+
+> There is no expiration option — uploads persist per ImgBB's own policy.
 
 ### Imgur
 | Setting | Description |
 |---|---|
-| **Client ID** | Your Imgur API client ID |
-| **Album** | Optional album ID |
+| **Use my own Client-ID** | Off = Imgur hidden from Share options entirely |
+| **Client-ID** | Your Imgur application ID, DPAPI-encrypted |
 
-### Webhook
+> There is no album option.
+
+### Webhook (Custom → Webhook)
 | Setting | Description |
 |---|---|
-| **Endpoint URL** | HTTP/HTTPS endpoint |
-| **Method** | POST or PUT |
-| **Headers** | Custom HTTP headers |
-| **Body template** | JSON template for request body |
-| **File field name** | Form field name for the image |
+| **Endpoint URL** | Full `https://` endpoint (POST only) |
+| **Bearer token** | Optional; DPAPI-encrypted |
+| **Body mode** | `multipart/form-data` with image field, or `application/json` with base64 payload |
+| **File field name** | Form field name (default `image`) |
+
+> There is no PUT choice, no custom headers, and no body template — just the two body modes above.
 
 ### CyberSnap Share
 | Setting | Description |
 |---|---|
-| **API key** | Your CyberSnap Share API key |
-| **Custom server** | Self-hosted CyberSnap Share URL |
+| **Share server URL** | Empty = official `cybersnap.cybergems.org` host |
+| **Use my own Share API key** | Off = shared out-of-the-box key |
+| **API key** | Optional personal key, DPAPI-encrypted |
 
 ---
 
-## Upload Settings
+## Upload Settings (General Sub-Tab)
 
-### General
-| Setting | Description |
+| Setting | Default |
 |---|---|
-| **Default provider** | Provider used for auto-share and quick upload |
+| **Default provider** | CyberSnap Share |
 | **Image format** | PNG or JPEG for upload |
-| **JPEG quality** | Compression level for JPEG uploads (1–100) |
-| **Resize before upload** | Max width/height for uploaded images |
-| **Timeout** | Upload timeout in seconds |
-| **Retry attempts** | Number of retries on failure |
+| **JPEG quality** | 90 |
+| **Open link after upload** | Off |
 
-### Post-Upload Actions
-| Action | Description |
-|---|---|
-| **Copy URL to clipboard** | Automatically copy the share URL |
-| **Open in browser** | Open the URL in your default browser |
-| **Show notification** | Display a toast with the URL |
-| **Shorten URL** | Use URL shortener if available |
+> There are no resize-before-upload, timeout, or retry-count settings. Hard limits still apply: **10 MB** max payload (*"Image is too large — try JPEG"*), **3 s** minimum between uploads, **50 uploads/day** on shared keys, 120 s HTTP timeout.
+
+### Post-Upload Behavior
+- Share URL copied to clipboard automatically
+- Toast notification with the URL (and an **Open in browser** option when the toggle above is on)
+- URL recorded on the history entry
+- First upload to a **third-party** host shows a confirmation dialog (suppressible via *Don't show again*; reset in Settings → Editor → Dialogs)
 
 ---
 
 ## Credential Security
 
-All upload credentials are stored in an encrypted vault:
-- **Encryption:** AES-256-GCM
-- **Storage:** Local encrypted file
-- **Master key:** Derived from machine-specific entropy
-- **No cloud sync:** Credentials never leave your machine
+- **Your secrets** live DPAPI-encrypted (`CurrentUser` scope + app entropy) inside `settings.json` — they only decrypt for the same Windows user on the same machine, and exports redact them.
+- **Built-in shared keys** (ImgBB / Share fallbacks) are AES-GCM ciphertexts embedded in the app.
+- Logs redact secrets automatically.
 
 ---
 
 ## Sharing Workflow
 
 1. Capture or open an image in the editor
-2. Click **Share** (or use auto-share)
-3. Select the provider (or use default)
-4. Upload progress shown in notification area
-5. On success:
-   - URL copied to clipboard
-   - Toast notification with options
-   - URL added to history entry
+2. Click **Share** (or use auto-share) and pick a provider (or the default)
+3. Third-party hosts confirm once (see above)
+4. Upload progress shows in the notification area
+5. On success: URL on clipboard, toast with options, URL on the history entry
 
 ---
 
 ## CyberSnap Share Server
 
-For self-hosting, CyberSnap includes a PHP-based share server:
+For self-hosting, CyberSnap includes a PHP-based share server (`services/cybersnap-share`):
 
-- **TTL:** 48 hours (configurable)
+- **TTL:** 48 hours (`ttl_hours`, 24 or 48)
+- **Rate limit:** 80/day example config
 - **API key authentication**
-- **Automatic cleanup** via hourly cron
-- **LiteSpeed/cPanel compatible**
+- **Automatic cleanup** via hourly cron (`cleanup.php`)
 
 See the [CyberSnap Share README](https://github.com/CyberGems/CyberSnap/tree/main/services/cybersnap-share) for deployment instructions.
