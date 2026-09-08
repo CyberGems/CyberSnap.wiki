@@ -41,6 +41,17 @@ Releases also ship a portable ZIP:
 
 > There is **no portable mode**: settings, gallery data, and logs always live in `%APPDATA%\CyberSnap`, even for the ZIP build. The ZIP simply skips shortcuts, file associations, and startup registration.
 
+### Windows SmartScreen
+
+Windows may show a SmartScreen warning the first time you run the CyberSnap installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
+
+To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
+> This warning can also appear on the **Administrator** launch required by the installer — the bypass steps are the same.
+
 ---
 
 ## Setup Wizard
