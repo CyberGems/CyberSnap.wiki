@@ -39,9 +39,9 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 - [Capture Preview](Capture-Preview) — Preview dialog with zoom, actions, auto-close
 - [Annotation Editor](Annotation-Editor) — Edit and annotate screenshots
 - [Screen Recording](Screen-Recording) — Record to MP4 or GIF with trimming
-- [OCR & Translation](OCR-&-Translation) — Extract and translate text from images
+- [OCR & Translation](OCR-and-Translation) — Extract and translate text from images
 - [Gallery](Gallery) — Browse, search, and manage captures
-- [Upload & Share](Upload-&-Share) — Upload to 7 destinations
+- [Upload & Share](Upload-and-Share) — Upload to 7 destinations
 
 ### Tools
 - [Standalone Tools](Standalone-Tools) — Color Picker, Ruler, Barcode/QR Scanner
@@ -50,7 +50,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 - [Settings](Settings) — All configurable options
 - [System Tray](System-Tray) — Tray icon and context menu
 - [Notifications](Notifications) — Toast notifications and alerts
-- [Installation & Setup](Installation-&-Setup) — Install, auto-start, updates
+- [Installation & Setup](Installation-and-Setup) — Install, auto-start, updates
 - [Configuration Files](Configuration-Files) — File locations and data storage
 
 ### Reference

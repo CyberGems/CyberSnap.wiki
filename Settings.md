@@ -124,7 +124,7 @@ Independent MP4 and GIF defaults (also switchable live from the recording bar):
 | **Translate from / to** | Default translation languages; type to filter |
 | **Translation engine** | Runtime/model selector with Google API key field and console link |
 
-Full workflow lives on the [OCR & Translation](OCR-&-Translation) page.
+Full workflow lives on the [OCR & Translation](OCR-and-Translation) page.
 
 ---
 
@@ -227,7 +227,7 @@ The tab itself is labeled **Gallery** in the UI.
 
 Five sub-tabs: **General** (default provider, PNG/JPEG format, open-URL-after-upload), **CyberSnap** Share (server URL, optional personal API key), **ImgBB** (optional key), **Imgur** (Client-ID-gated), **Custom destination** (FTP/SFTP/S3/Webhook: protocol, host, port, username, password, remote directory, public URL base, webhook URL).
 
-Each provider card has a **Test upload** button. Details: [Upload & Share](Upload-&-Share).
+Each provider card has a **Test upload** button. Details: [Upload & Share](Upload-and-Share).
 
 ---
 

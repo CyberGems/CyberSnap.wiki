@@ -91,7 +91,7 @@ Results open in the standalone **QR Result window**, with a scan-line animation 
 
 ## OCR (Standalone)
 
-Extracts text from any screen region without taking a screenshot first. Full documentation lives on the [OCR & Translation](OCR-&-Translation) page.
+Extracts text from any screen region without taking a screenshot first. Full documentation lives on the [OCR & Translation](OCR-and-Translation) page.
 
 ### How to Use
 1. Trigger OCR (via its standalone hotkey, tray, widget, or capture overlay)
@@ -101,7 +101,7 @@ Extracts text from any screen region without taking a screenshot first. Full doc
 
 ### Notes
 - The overlay context menu has an auto-copy toggle; global defaults live under `OcrAutoCopyToClipboard` / `AutoCopyExcludeOcr`
-- OCR language auto-follows your Windows display language (`OcrLanguageTag = auto`), or set it manually — see [OCR & Translation](OCR-&-Translation)
+- OCR language auto-follows your Windows display language (`OcrLanguageTag = auto`), or set it manually — see [OCR & Translation](OCR-and-Translation)
 
 ---
 
