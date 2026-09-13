@@ -32,7 +32,7 @@ The application itself requires approximately 100 MB. Capture history and images
 
 ### How do I capture a specific window?
 1. Trigger area capture
-2. Hover over the target window — it will be highlighted
+2. Hover over the target window; it will be highlighted
 3. Click to capture just that window
 4. Or use the dedicated **Active Window** hotkey
 
@@ -103,10 +103,10 @@ Yes. All credentials are encrypted with AES-256-GCM and stored locally. They nev
 
 ### Why did my upload fail?
 Common reasons:
-- Invalid credentials — Check username, password, or API key
-- Network issues — Check your internet connection
-- File too large — Some providers have size limits
-- Server timeout — Increase the timeout in settings
+- Invalid credentials: Check username, password, or API key
+- Network issues: Check your internet connection
+- File too large: Some providers have size limits
+- Server timeout: Increase the timeout in settings
 
 ### Can I use CyberSnap Share without my own server?
 The default CyberSnap Share server is provided by CyberGems. For self-hosting, see the [CyberSnap Share documentation](https://github.com/CyberGems/CyberSnap/tree/main/services/cybersnap-share).
@@ -116,7 +116,7 @@ The default CyberSnap Share server is provided by CyberGems. For self-hosting, s
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### Hotkeys don't work
 - Check if the hotkey conflicts with another application

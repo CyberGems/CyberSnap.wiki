@@ -95,7 +95,7 @@ After recording (when the trimmer toggle is on), the built-in **Video Trimmer** 
 - **Save trimmed** version or discard trim
 
 ### Preview Size and Zoom
-- Previews load at **actual size (1:1)** — small videos stay pixel-exact instead of being stretched
+- Previews load at **actual size (1:1)**, small videos stay pixel-exact instead of being stretched
 - Oversized videos are contained on first layout so the whole frame is visible; the Fit toggle can still enlarge
 - A **hover zoom bar** fades in over the preview (zoom out / zoom in / fit-toggle / percentage):
   - Range 10–800%, 1.2× per click or wheel notch

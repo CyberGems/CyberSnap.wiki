@@ -16,7 +16,7 @@ CyberSnap uploads captures to **4 provider families** (FTP, SFTP, S3-compatible,
 | **Webhook** | HTTP POST (custom slot) | Custom integrations, automation |
 | **CyberSnap Share** | Proprietary | Built-in temporary links (default provider, 48h TTL) |
 
-Only **one** custom destination exists at a time — pick its protocol and fill that protocol's fields.
+Only **one** custom destination exists at a time; pick its protocol and fill that protocol's fields.
 
 ---
 
@@ -54,7 +54,7 @@ Same host / port (22) / username / password / remote directory / public URL base
 | **Make public** | Set public ACL (retried without ACL when the bucket forbids it) |
 | **Public URL base** | Shared custom-destination field for the resulting link |
 
-> There is no CDN/custom-domain field — the public URL base above is what shapes the link.
+> There is no CDN/custom-domain field; the public URL base above is what shapes the link.
 
 ### ImgBB
 | Setting | Description |
@@ -62,7 +62,7 @@ Same host / port (22) / username / password / remote directory / public URL base
 | **Use my own API key** | Off = shared out-of-the-box key (subject to shared quotas) |
 | **API key** | Your ImgBB key, DPAPI-encrypted |
 
-> There is no expiration option — uploads persist per ImgBB's own policy.
+> There is no expiration option; uploads persist per ImgBB's own policy.
 
 ### Imgur
 | Setting | Description |
@@ -80,7 +80,7 @@ Same host / port (22) / username / password / remote directory / public URL base
 | **Body mode** | `multipart/form-data` with image field, or `application/json` with base64 payload |
 | **File field name** | Form field name (default `image`) |
 
-> There is no PUT choice, no custom headers, and no body template — just the two body modes above.
+> There is no PUT choice, no custom headers, and no body template; just the two body modes above.
 
 ### CyberSnap Share
 | Setting | Description |
@@ -100,7 +100,7 @@ Same host / port (22) / username / password / remote directory / public URL base
 | **JPEG quality** | 90 |
 | **Open link after upload** | Off |
 
-> There are no resize-before-upload, timeout, or retry-count settings. Hard limits still apply: **10 MB** max payload (*"Image is too large — try JPEG"*), **3 s** minimum between uploads, **50 uploads/day** on shared keys, 120 s HTTP timeout.
+> There are no resize-before-upload, timeout, or retry-count settings. Hard limits still apply: **10 MB** max payload (*"Image is too large, try JPEG"*), **3 s** minimum between uploads, **50 uploads/day** on shared keys, 120 s HTTP timeout.
 
 ### Post-Upload Behavior
 - Share URL copied to clipboard automatically

@@ -1,6 +1,6 @@
 # Configuration Files
 
-CyberSnap stores all configuration, gallery data, and diagnostics in local files. This document describes the real locations — verified against the implementation.
+CyberSnap stores all configuration, gallery data, and diagnostics in local files. This document describes the real locations, verified against the implementation.
 
 > **Single storage root:** everything lives under **`%APPDATA%\CyberSnap`** (roaming AppData), whether the app runs installed, from the portable ZIP, or from a dev build. There is **no portable mode** and no `portable.txt` / `.\Data` layout.
 
@@ -35,7 +35,7 @@ Exporting from Settings → Backup & Data writes `CyberSnap-settings.json` **wit
 
 ## Gallery Store
 
-**Files:** `gallery\gallery.db` + JSON indexes (not SQLite — there is no `history.db` and no `captures`/`ocr_results`/`barcodes` tables).
+**Files:** `gallery\gallery.db` + JSON indexes (not SQLite: there is no `history.db` and no `captures`/`ocr_results`/`barcodes` tables).
 
 Contains:
 - Capture metadata (date, source, dimensions, file path) for images, GIFs, and videos
@@ -94,7 +94,7 @@ To restore:
 2. Replace the folder with your backup
 3. Launch CyberSnap
 
-(Or use Settings → Backup & Data → Export/Import for settings + achievements only — exports redact API keys.)
+(Or use Settings → Backup & Data → Export/Import for settings + achievements only, exports redact API keys.)
 
 ---
 

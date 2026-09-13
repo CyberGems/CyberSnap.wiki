@@ -1,6 +1,6 @@
 # Standalone Tools
 
-CyberSnap includes four standalone tools that work independently of the capture workflow: **Color Picker**, **Ruler**, **Barcode / QR Scanner**, and **OCR**. Each one has its own global hotkey slot (unbound by default — assign it in Settings → Hotkeys), a tile in the tray menu and the Capture Widget, and can also be invoked from the capture-overlay toolbar, which hands the session off to the standalone tool.
+CyberSnap includes four standalone tools that work independently of the capture workflow: **Color Picker**, **Ruler**, **Barcode / QR Scanner**, and **OCR**. Each one has its own global hotkey slot (unbound by default, assign it in Settings → Hotkeys), a tile in the tray menu and the Capture Widget, and can also be invoked from the capture-overlay toolbar, which hands the session off to the standalone tool.
 
 All four run as fullscreen overlays: an instruction banner explains the gesture, and **right-click or `Esc`** closes the tool.
 
@@ -56,7 +56,7 @@ Decodes barcodes and QR codes from your screen.
 
 ### How to Use (Standalone)
 1. Trigger the Scanner (via hotkey, tray, widget, or capture overlay)
-2. A dimmed screenshot overlay appears — drag a rectangle around the code
+2. A dimmed screenshot overlay appears; drag a rectangle around the code
 3. CyberSnap decodes the content in the background with a scan-line animation
 4. The result opens in the standalone **QR Result window**
 
@@ -95,13 +95,13 @@ Extracts text from any screen region without taking a screenshot first. Full doc
 
 ### How to Use
 1. Trigger OCR (via its standalone hotkey, tray, widget, or capture overlay)
-2. A dimmed screenshot overlay appears — drag a rectangle around the text (smart window detection can suggest the region)
+2. A dimmed screenshot overlay appears; drag a rectangle around the text (smart window detection can suggest the region)
 3. Tesseract extracts the text in the background with a scan-line animation; the selection stays visible while processing
 4. The result opens in the **OCR Result window**: editable text, confidence score, detected language, and copy / translate / search actions
 
 ### Notes
 - The overlay context menu has an auto-copy toggle; global defaults live under `OcrAutoCopyToClipboard` / `AutoCopyExcludeOcr`
-- OCR language auto-follows your Windows display language (`OcrLanguageTag = auto`), or set it manually — see [OCR & Translation](OCR-and-Translation)
+- OCR language auto-follows your Windows display language (`OcrLanguageTag = auto`), or set it manually, see [OCR & Translation](OCR-and-Translation)
 
 ---
 

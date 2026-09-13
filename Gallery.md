@@ -41,7 +41,7 @@ A dropdown switches between views:
 
 ## Videos & GIFs
 
-Recordings are first-class citizens in the Gallery — the old page simply forgot them.
+Recordings are first-class citizens in the Gallery; the old page simply forgot them.
 
 - Empty state reads *"No videos or GIFs yet — Recordings and GIF captures will appear here."*
 - **Default click** on a video/GIF opens it in the **Video & GIF Trimmer** (configurable via the same click-action setting as images)
@@ -109,13 +109,13 @@ Configure how long captures are retained (the Gallery's auto-pruning controls mi
 | **30 days** | Auto-delete captures older than 30 days |
 | **3 months** | Auto-delete captures older than 90 days |
 
-> There are no maximum-count or maximum-size caps — retention period is the only automatic cleanup (mirrors Settings → Gallery tab).
+> There are no maximum-count or maximum-size caps; retention period is the only automatic cleanup (mirrors Settings → Gallery tab).
 
 ---
 
 ## Data Storage
 
-All gallery data is stored locally (always under roaming AppData — there is no portable layout):
+All gallery data is stored locally (always under roaming AppData: there is no portable layout):
 - **Store:** `%APPDATA%\CyberSnap\gallery\gallery.db` (+ JSON indexes, thumbnail caches)
 - **Images/recordings:** the configured captures folder (`%USERPROFILE%\Pictures\CyberSnap\`, with `Videos\` / `GIFs\` subfolders)
 - **Search index:** full-text index for fast queries

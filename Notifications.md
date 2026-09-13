@@ -69,7 +69,7 @@ All toast and sound options live in **Settings → Notifications tab** (toast be
 
 Toasts show contextual action buttons depending on their kind (capture toasts: Save, Copy, Edit, Share, History/Gallery, Delete, Pin, Close; system toasts: a subset).
 
-> Note: the old **button-layout designer** (presets Minimal / Standard / Full / None and per-button slot positioning) was **removed from Settings** — the stubs are still no-ops in code (`SettingsWindow.Toast.cs`). Toasts honor the stored layout, but there is currently no UI to change presets or button positions.
+> Note: the old **button-layout designer** (presets Minimal / Standard / Full / None and per-button slot positioning) was **removed from Settings**, the stubs are still no-ops in code (`SettingsWindow.Toast.cs`). Toasts honor the stored layout, but there is currently no UI to change presets or button positions.
 
 ---
 
@@ -126,4 +126,4 @@ Each event has its own card with:
 ### Events With Sounds
 Startup, Capture, Color picker, OCR Text, QR / Barcode scan, Recording start, Recording stop, Upload / Share, Achievement, System notification, Capture preview, Error.
 
-Built-in sounds ship inside the app (`Assets/Sounds/`); custom files are referenced by path in settings — there is no fixed-filename sounds folder to drop files into.
+Built-in sounds ship inside the app (`Assets/Sounds/`); custom files are referenced by path in settings: there is no fixed-filename sounds folder to drop files into.

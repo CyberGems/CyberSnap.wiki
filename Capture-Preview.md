@@ -12,7 +12,7 @@ After a capture completes, the preview dialog shows:
 - Manual action buttons (Save, Copy, Edit, etc.)
 - Auto-close countdown with pin option
 
-The preview is **non-modal**, meaning it doesn't block the rest of the application. You can take another capture while the preview is open — the new capture is appended as a tab in the same window, and the dialog hides briefly during the capture and restores afterwards.
+The preview is **non-modal**, meaning it doesn't block the rest of the application. You can take another capture while the preview is open, the new capture is appended as a tab in the same window, and the dialog hides briefly during the capture and restores afterwards.
 
 ---
 

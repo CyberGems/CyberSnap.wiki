@@ -43,14 +43,14 @@ Releases also ship a portable ZIP:
 
 ### Windows SmartScreen
 
-Windows may show a SmartScreen warning the first time you run the CyberSnap installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
+Windows may show a SmartScreen warning the first time you run the CyberSnap installer; this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
 
 To continue:
 
 1. Click **More info**.
 2. Click **Run anyway**.
 
-> This warning can also appear on the **Administrator** launch required by the installer — the bypass steps are the same.
+> This warning can also appear on the **Administrator** launch required by the installer; the bypass steps are the same.
 
 ---
 
@@ -77,7 +77,7 @@ CyberSnap checks the GitHub releases feed for a newer version:
 3. Click **Download** to fetch the installer asset with progress
 4. The installer launches and CyberSnap exits so it can be replaced
 
-> There are no channel (pre-release), interval, or auto-download options — just the on/off toggle.
+> There are no channel (pre-release), interval, or auto-download options, just the on/off toggle.
 
 ### Manual Update
 - About window → **Check for Updates...** (also reachable from every Help submenu)

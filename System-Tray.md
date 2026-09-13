@@ -1,6 +1,6 @@
 # System Tray
 
-CyberSnap has no main window — it lives in the system tray and provides quick access to all features from there.
+CyberSnap has no main window, it lives in the system tray and provides quick access to all features from there.
 
 ---
 
@@ -11,7 +11,7 @@ The tray icon shows:
 - Tile-grid menu on right-click (capture, record, tools, Editor, Gallery, Settings, Achievements, About, Exit)
 - Tooltip: *"CyberSnap - Left-click to activate / Right-click for menu"* (version shown in the menu header)
 
-Left-click starts an area capture — or stops the current recording while one is in progress.
+Left-click starts an area capture, or stops the current recording while one is in progress.
 
 ### Icon States
 | State | Appearance |
@@ -20,7 +20,7 @@ Left-click starts an area capture — or stops the current recording while one i
 | **Recording** | Blinking LED: alternates between a red-dot overlay icon and the normal icon every ~500 ms |
 | **Recording paused** | Steady red-dot overlay icon (no blinking) |
 
-> Note: still-image capture shows **no** tray animation — the icon only changes state for screen recording.
+> Note: still-image capture shows **no** tray animation; the icon only changes state for screen recording.
 
 ---
 
@@ -74,7 +74,7 @@ Right-click the tray icon to access the full feature set:
 | **About** | Show about dialog |
 | **Exit** | Close CyberSnap |
 
-> Note: the tray menu is fixed — there is currently no setting to show/hide individual menu items.
+> Note: the tray menu is fixed: there is currently no setting to show/hide individual menu items.
 
 ---
 
@@ -94,4 +94,4 @@ This creates a startup entry in the Windows Registry (`HKCU\Software\Microsoft\W
 To fully close CyberSnap:
 - Right-click tray icon → **Exit**
 
-> ⚠️ There is no "minimize/close to tray" — CyberSnap has no main window to minimize; it already lives in the tray. Exiting disables all hotkeys, the capture widget, and auto-capture features.
+> ⚠️ There is no "minimize/close to tray"; CyberSnap has no main window to minimize; it already lives in the tray. Exiting disables all hotkeys, the capture widget, and auto-capture features.

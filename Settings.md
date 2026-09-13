@@ -207,7 +207,7 @@ The tab itself is labeled **Gallery** in the UI.
 | **Save standalone tools to Gallery** | On (Color Picker, OCR, QR/Barcode results) |
 | **Auto-delete old captures** | Never (1 day / 7 days / 30 days / 3 months) |
 
-> There are no maximum-count or maximum-size caps — only the retention period above.
+> There are no maximum-count or maximum-size caps; only the retention period above.
 
 ### Interaction
 | Setting | Options |
