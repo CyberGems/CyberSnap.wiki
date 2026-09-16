@@ -1,6 +1,8 @@
-<img src="https://raw.githubusercontent.com/CyberGems/CyberSnap/main/src/CyberSnap/Assets/CyberSnap_square.png" width="120" alt="CyberSnap logo" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyberGems/CyberSnap/main/src/CyberSnap/Assets/CyberSnap_square.png" width="120" alt="CyberSnap logo" />
+</p>
 
-# Welcome to the CyberSnap Wiki!
+<h1 align="center">Welcome to the CyberSnap Wiki!</h1>
 
 **CyberSnap** is a full-featured screenshot, annotation, OCR, translation, screen-recording, and sharing tool for Windows. It combines a floating capture widget, a rich annotation editor, multilingual text recognition, local image search, video trimming, and multi-destination upload, all in a single .NET 9 / WPF desktop application.
 
