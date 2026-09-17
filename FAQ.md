@@ -99,7 +99,7 @@ Yes. After OCR, click **Translate** in the OCR Result window. CyberSnap supports
 - **CyberSnap Share** — Built-in sharing server
 
 ### Are upload credentials secure?
-Yes. All credentials are encrypted with AES-256-GCM and stored locally. They never leave your machine.
+Yes. Your credentials are protected with Windows DPAPI (CurrentUser scope, so only your Windows user on that machine can decrypt them) and stored locally. They never leave your machine. The built-in shared fallback keys (ImgBB, CyberSnap Share) ship as AES-GCM ciphertexts embedded in the app.
 
 ### Why did my upload fail?
 Common reasons:
