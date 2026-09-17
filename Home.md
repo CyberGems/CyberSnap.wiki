@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberSnap Wiki!</h1>
 
-**CyberSnap** is a full-featured screenshot, annotation, OCR, translation, screen-recording, and sharing tool for Windows. It combines a floating capture widget, a rich annotation editor, multilingual text recognition, local image search, video trimming, and multi-destination upload, all in a single .NET 9 / WPF desktop application.
+**CyberSnap** is a screen capture and annotation suite for Windows with vector tools, high-speed OCR, screen recording, and a color picker, built for casual and power users with .NET 9 and WPF. It combines a floating capture widget, rich annotation editor, multilingual text recognition, local image search, and flexible export options.
 
 Here you can learn about the functions and detailed usage of CyberSnap.
 
@@ -39,23 +39,23 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 ## Document Index
 
 ### Core Features
-- [Capture](Capture) — All capture modes: area, window, full screen, scroll, widget
-- [Capture Preview](Capture-Preview) — Preview dialog with zoom, actions, auto-close
-- [Annotation Editor](Annotation-Editor) — Edit and annotate screenshots
-- [Screen Recording](Screen-Recording) — Record to MP4 or GIF with trimming
-- [OCR & Translation](OCR-and-Translation) — Extract and translate text from images
-- [Gallery](Gallery) — Browse, search, and manage captures
-- [Upload & Share](Upload-and-Share) — Upload to 7 destinations
+- [Capture](Capture): All capture modes (area, window, full screen, scroll, widget)
+- [Capture Preview](Capture-Preview): Preview dialog with zoom, actions, auto-close
+- [Annotation Editor](Annotation-Editor): Edit and annotate screenshots
+- [Screen Recording](Screen-Recording): Record to MP4 or GIF with trimming
+- [OCR & Translation](OCR-and-Translation): Extract and translate text from images
+- [Gallery](Gallery): Browse, search, and manage captures
+- [Upload & Share](Upload-and-Share): Upload to 7 destinations
 
 ### Tools
-- [Standalone Tools](Standalone-Tools) — Color Picker, Ruler, Barcode/QR Scanner
+- [Standalone Tools](Standalone-Tools): Color Picker, Ruler, Barcode/QR Scanner
 
 ### Configuration
-- [Settings](Settings) — All configurable options
-- [System Tray](System-Tray) — Tray icon and context menu
-- [Notifications](Notifications) — Toast notifications and alerts
-- [Installation & Setup](Installation-and-Setup) — Install, auto-start, updates
-- [Configuration Files](Configuration-Files) — File locations and data storage
+- [Settings](Settings): All configurable options
+- [System Tray](System-Tray): Tray icon and context menu
+- [Notifications](Notifications): Toast notifications and alerts
+- [Installation & Setup](Installation-and-Setup): Install, auto-start, updates
+- [Configuration Files](Configuration-Files): File locations and data storage
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions

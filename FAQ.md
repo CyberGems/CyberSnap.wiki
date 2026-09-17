@@ -7,7 +7,7 @@ General questions about CyberSnap features, configuration, and troubleshooting.
 ## General
 
 ### What is CyberSnap?
-CyberSnap is a free, open-source screenshot, annotation, OCR, translation, screen-recording, and sharing tool for Windows. It combines professional-grade capture, editing, and sharing features in a single application.
+CyberSnap is a screen capture and annotation suite for Windows with vector tools, high-speed OCR, screen recording, and a color picker, built for casual and power users (.NET 9 / WPF). It combines professional-grade capture, editing, and sharing features in a single free and open-source application.
 
 ### Is CyberSnap free?
 Yes. CyberSnap is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberSnap#%EF%B8%8F-donate).
