@@ -23,7 +23,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 | **Gallery** | Local history with full-text search across OCR content |
 | **Upload** | 7 destinations: FTP, SFTP, S3, ImgBB, Imgur, Webhook, CyberSnap Share |
 | **Tools** | Color Picker, Ruler, Barcode/QR Scanner with result window |
-| **Integration** | Tray pin tip, contextual Help submenus in every window, 29 languages, 4 themes, hotkeys, system tray |
+| **Integration** | Tray pin tip, contextual Help submenus in every window, 28 languages, 4 themes, hotkeys, system tray |
 
 ---
 

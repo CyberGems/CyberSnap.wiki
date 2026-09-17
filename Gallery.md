@@ -19,23 +19,23 @@ The **Gallery** window is the searchable home for everything CyberSnap keeps: sc
 
 ## Gallery Interface
 
-### Category Selector
-A dropdown switches between views:
-- **All** — unified feed of every kind with per-card badges, infinite scroll
+### Category Tabs
+A CyberPaste-style tab strip switches between views (each tab shows a count pill):
+- **All** — unified feed of every kind with per-card badges, infinite scroll, collapsible date groups with item counts
 - **Images** — screenshots only, with the image-search box
-- **Videos & GIFs** — recordings only (see below)
-- Text / code / color views for OCR results, scans, and picked colors
+- **Videos/GIFs** — recordings only (see below)
+- **Text** — OCR results; **Colors** — picked colors; **Codes** — barcode/QR scans
 
 ### Cards and Badges
-- Thumbnail, capture time (relative, e.g. "2h ago"), and a kind badge (`VID` pink for video, `GIF`, `OCR`, `QR`, `CLR`)
+- Thumbnail, capture time (relative, e.g. "2h ago", in English and Spanish), and a kind badge (`VID` pink for video, `GIF`, `OCR`, `QR`, `CLR`)
 - Videos and GIFs carry a **play overlay**; video thumbnails are extracted with ffmpeg (480 px wide) with a placeholder while generating
-- **Multi-select** with Ctrl+click / Shift+click; batch copy, delete, and export
+- **Multi-select** with Ctrl+click / Shift+click, plus a **Select All** button for everything in the current filter (unified across tabs); batch copy, delete, and export
 - **Right-click any card** for its context menu (actions depend on kind)
 
-### Search Bar and Auto-Pruning
-- The title-bar burger menu toggles the **Search bar** and the **Auto-Pruning** controls on/off
+### Search Bar and Header
+- A compact icon-button header with the status line at search-bar level
 - Image search offers **Name / OCR / Exact** chips plus a **Refresh index** button with progress
-- The same burger menu holds a **Help** submenu → *Wiki: Gallery...*, website, update check, About
+- The title-bar burger menu holds a **Help** submenu → *Wiki: Gallery...*, website, update check, About
 
 ---
 
@@ -77,7 +77,7 @@ Search across all indexed content:
 ## Actions on Captures
 
 ### Click Action
-Configure what happens when you click a capture in the Gallery (Settings → History):
+Configure what happens when you click a capture in the Gallery (Settings → Gallery):
 
 | Action | Description |
 |---|---|
@@ -99,17 +99,13 @@ Beyond the click action, right-click offers: **Open**, **Open in editor** (image
 
 ## History Retention
 
-Configure how long captures are retained (the Gallery's auto-pruning controls mirror Settings → History):
+Configure retention in **Settings → Gallery** (retention lives only there; the Gallery window itself has no prune controls):
 
 | Option | Description |
 |---|---|
-| **Never** | Keep all captures indefinitely |
-| **1 day** | Auto-delete captures older than 1 day |
-| **7 days** | Auto-delete captures older than 7 days |
-| **30 days** | Auto-delete captures older than 30 days |
-| **3 months** | Auto-delete captures older than 90 days |
-
-> There are no maximum-count or maximum-size caps; retention period is the only automatic cleanup (mirrors Settings → Gallery tab).
+| **Auto-delete old captures** | Never (default) / 1 day / 7 days / 30 days / 3 months |
+| **Limit captures** | No limit (default), or keep only the newest 50 / 100 / 250 / 500 / 1000 |
+| **Delete original files** | Also delete screenshot and recording files from disk when pruning (off = pruned items only hide from the Gallery, files are kept) |
 
 ---
 

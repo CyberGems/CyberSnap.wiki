@@ -37,6 +37,11 @@ Automatically scrolls a window or page and stitches multiple captures into a sin
 3. CyberSnap automatically scrolls and stitches the content
 4. Use the preview to confirm or manually adjust overlap
 
+### Scroll Capture Bar
+- **Auto mode** (default) scrolls and stitches hands-off; **Manual mode** scrolls with the wheel, grabbing each frame with `Space`
+- Mode caption, live status, Start/Stop pills, and a help button with a usage guide plus delayed control tips
+- The bar hugs its content, keeps its drag position, and selections clamp to the starting monitor on multi-monitor setups
+
 ### Repeat Last Area
 Re-captures the exact same region as your previous capture. Useful for:
 - Monitoring changes over time

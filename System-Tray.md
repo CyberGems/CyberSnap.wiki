@@ -19,6 +19,7 @@ Left-click starts an area capture, or stops the current recording while one is i
 | **Running** | Normal icon |
 | **Recording** | Blinking LED: alternates between a red-dot overlay icon and the normal icon every ~500 ms |
 | **Recording paused** | Steady red-dot overlay icon (no blinking) |
+| **Update available** | Steady update LED overlay; the menu header shows the version with the LED (click the header to open About) |
 
 > Note: still-image capture shows **no** tray animation; the icon only changes state for screen recording.
 
@@ -75,6 +76,10 @@ Right-click the tray icon to access the full feature set:
 | **Exit** | Close CyberSnap |
 
 > Note: the tray menu is fixed: there is currently no setting to show/hide individual menu items.
+
+### Header and Quick Panel
+- The menu header shows the CyberSnap version; clicking it opens About (with the update LED beside it when a release is pending)
+- A chevron collapses/expands the capture-mode tiles (**Collapse/Expand capture modes**); the choice is remembered between runs
 
 ---
 

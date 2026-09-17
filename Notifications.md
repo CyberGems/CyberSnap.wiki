@@ -21,7 +21,7 @@ All toast and sound options live in **Settings → Notifications tab** (toast be
 ### System Notifications
 | Event | Content | Actions |
 |---|---|---|
-| **Update available** | Version number and changelog link | Download, Dismiss, Later |
+| **Update available** | New version number with changelog peek | Opens the About update section: View Release, Download, Skip this version |
 | **Achievement unlocked** | Achievement name and description (celebrations queue so they follow the current toast instead of replacing it) | View achievements |
 | **Hotkey conflict** | Conflicting hotkey and application | Resolve, Ignore |
 | **Storage limit reached** | Current usage and limit | Open settings, Clear history |
@@ -70,6 +70,18 @@ All toast and sound options live in **Settings → Notifications tab** (toast be
 Toasts show contextual action buttons depending on their kind (capture toasts: Save, Copy, Edit, Share, History/Gallery, Delete, Pin, Close; system toasts: a subset).
 
 > Note: the old **button-layout designer** (presets Minimal / Standard / Full / None and per-button slot positioning) was **removed from Settings**, the stubs are still no-ops in code (`SettingsWindow.Toast.cs`). Toasts honor the stored layout, but there is currently no UI to change presets or button positions.
+
+---
+
+## Update Toast
+
+The update toast is silent, stays on screen for 14 s, and never downloads anything by itself. Clicking it opens the About window update section with a changelog peek and three actions:
+
+- **View Release** — opens the GitHub release page
+- **Update Now** — downloads the installer with inline progress, then launches it
+- **Skip this version** — silences that release: no further toast, widget badge, or tray LED until a newer version appears
+
+Checking manually from About always reports, and downloading re-arms notifications.
 
 ---
 

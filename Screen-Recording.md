@@ -106,12 +106,24 @@ After recording (when the trimmer toggle is on), the built-in **Video Trimmer** 
 ### Trimmer Controls
 | Control | Action |
 |---|---|
-| **Play/Pause** | Preview the recording |
-| **Set start point** | Mark trim beginning |
-| **Set end point** | Mark trim end |
-| **Reset** | Clear trim points and restore full length |
-| **Save** | Export trimmed video |
-| **Discard** | Cancel and close |
+| **Play/Pause** (`Space`) | Preview the recording |
+| **Set start/end** (`I` / `O`) | Mark trim boundaries (markers snap to the frame grid; `Shift+I` / `Shift+O` seek to them) |
+| **Loop** (`L`) | Loop preview playback (remembered between sessions) |
+| **Precise cut** (`P`) | Frame-exact boundaries via re-encode (slower) vs fast keyframe cut (approximate boundaries) |
+| **Reset** (`R`) | Clear trim points and restore full length |
+| **Trim** (`Ctrl+T` or `Enter`) | Export in place (atomic replace, real progress with cancel) |
+| **Save as new** (`Ctrl+S`) | Export to a new file, keep the original |
+| **Discard** (`Esc`) | Cancel and close (asks first if you modified the range) |
+
+### Trimming Aids
+- **Filmstrip** — thumbnail timeline under the preview; click any frame to seek
+- **Waveform** — audio strip for MP4 recordings; click to seek, the highlighted span follows the trim range
+- **Estimates** — segment share and output size estimate update live while trimming
+- **GIF exports** use a two-pass palette pass for clean colors
+- **Drag and drop** MP4/GIF files onto the trimmer to open them; the Gallery refreshes after a trim
+
+### Keyboard Shortcuts
+`Space`/`K` play-pause, `J` or `Shift+Left` back 1 s, `Shift+Right` forward 1 s, `Left`/`Right` step one frame, `Home`/`End` jump to file ends, `I`/`O` trim start/end, `L` loop, `P` precise cut, `R` reset, `Ctrl+S` save as new, `Ctrl+T` or `Enter` trim, `Esc` close. Shortcuts pause while a time field is focused; zoom keeps its own `Ctrl + Plus / Minus / 0 / 1`.
 
 ---
 

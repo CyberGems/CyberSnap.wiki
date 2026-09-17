@@ -21,6 +21,12 @@ Samples any pixel on your screen with a live magnifier.
 - The magnifier samples the live screen (~30 ms refresh)
 - Picked colors appear in Gallery history alongside captures
 
+### Color Detail Window (Optional)
+Instead of just the toast, an optional detail window can open after each pick:
+- HEX/RGB/HSL rows with per-row copy, contrast info, and favorite-format preview
+- Recent swatches, pick-another-color from screen, and auto-copy on pick
+- Its own options: **Show this window after picking**, **Auto-copy on pick**, **Favorite format**, **Include # in HEX**
+
 ---
 
 ## Ruler
