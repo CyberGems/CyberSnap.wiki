@@ -8,6 +8,8 @@
 
 Here you can learn about the functions and detailed usage of CyberSnap.
 
+> New here? Start with [How do you use CyberSnap?](How-Do-You-Use) for simple everyday examples.
+
 ---
 
 ## Key Features at a Glance
@@ -37,6 +39,9 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberSnap?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Capture](Capture): All capture modes (area, window, full screen, scroll, widget)
