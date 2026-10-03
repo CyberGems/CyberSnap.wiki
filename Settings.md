@@ -2,7 +2,7 @@
 
 CyberSnap's Settings window has **12 tabs**: General, Capture, Video & GIF, OCR, Notifications, Sounds, Hotkeys, Widget, Editor, Gallery, Uploads, and Backup & Data. There is **no** Appearance tab (theme/scale/language live under General → Interface) and **no** Achievements section (celebrations are a toggle in the Notifications tab; achievements themselves open in their own window).
 
-Every title-bar/burger menu also carries a **Help** submenu with the contextual wiki page.
+Every title-bar **More** menu also carries a **Help** submenu with the contextual wiki page.
 
 ---
 
@@ -119,7 +119,8 @@ Independent MP4 and GIF defaults (also switchable live from the recording bar):
 | Setting | Description |
 |---|---|
 | **OCR language** | Auto-detect (default) or manual; type to filter the list |
-| **Auto-copy OCR text** | Copy results automatically |
+| **Auto-copy OCR text** | Copy results automatically (separate from showing the window) |
+| **Show the OCR result window** | Open the result window after recognition, whether or not the text was copied |
 | **Pin result window** | Pin the OCR Result window by default |
 | **Translate from / to** | Default translation languages; type to filter |
 | **Translation engine** | Runtime/model selector with Google API key field and console link |

@@ -272,7 +272,7 @@ Loupe lens showing magnified detail:
 
 ## Quick-Start Guide
 
-The `?` button in the toolbar (and the burger/title-bar **Help** submenu → *Wiki: Annotation Editor...*) opens a tutorial bubble:
+The `?` button in the toolbar (and the title-bar **More** menu → **Help** submenu → *Wiki: Annotation Editor...*) opens a tutorial bubble:
 
 - Refreshed layout with readable icons; closes when focus leaves the editor, on `Esc`, or when choosing an action chip
 - Drawing tools always arm a palette color (cyan by default) so the first shape is never a shadow-only stroke
@@ -488,7 +488,7 @@ Right-click on canvas deselects the current tool back to Move and shows "Tool de
   - **Blue** — New canvas (untitled)
   - **Green** — Saved
 - Window controls: Close, Maximize/Restore, Minimize
-- Menu (burger), Donate (heart)
+- More menu (leads with Donate)
 
 ### Command Bar
 - **Undo** / **Redo**

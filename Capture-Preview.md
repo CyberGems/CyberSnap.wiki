@@ -142,6 +142,7 @@ Perform actions directly from the preview:
 | **Open** | Ctrl+O | Open in default viewer |
 | **Print** | Ctrl+P | Print the image |
 | **Delete** | — | Delete saved file (appears after save) |
+| **Extract text** | — | Run OCR on the previewed image |
 | **More** | — | Open context menu with additional actions |
 
 ### More Menu Actions

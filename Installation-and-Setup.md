@@ -73,8 +73,8 @@ Re-running the wizard never wipes settings made outside of it.
 CyberSnap checks the GitHub releases feed once shortly after startup (toggle: `AutoCheckForUpdates`, on by default):
 
 1. When an update is available, a silent toast notification appears (14 s) with a changelog peek
-2. Clicking the toast opens the About window update section: changelog peek plus **View Release** (release page), **Update Now** (download with progress), and **Skip this version**
-3. Downloading fetches the installer asset with progress; the installer launches and CyberSnap exits so it can be replaced
+2. Clicking the toast opens the About window update section: changelog peek plus **View Release** (release page), **Update Now** (asks for confirmation, then downloads with progress), and **Skip this version**
+3. Downloading fetches the installer asset with progress; installing asks for confirmation again before CyberSnap exits so it can be replaced
 4. **Skip this version** silences that release (no toast, widget badge, or tray LED) until a newer version appears; checking manually from About always reports
 
 > There are no channel (pre-release), interval, or auto-download options, just the on/off toggle.

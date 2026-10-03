@@ -35,7 +35,7 @@ A CyberPaste-style tab strip switches between views (each tab shows a count pill
 ### Search Bar and Header
 - A compact icon-button header with the status line at search-bar level
 - Image search offers **Name / OCR / Exact** chips plus a **Refresh index** button with progress
-- The title-bar burger menu holds a **Help** submenu → *Wiki: Gallery...*, website, update check, About
+- The title-bar **More** menu holds a **Help** submenu → *Wiki: Gallery...*, website, update check, About
 
 ---
 
