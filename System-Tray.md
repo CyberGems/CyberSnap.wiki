@@ -8,7 +8,7 @@ CyberSnap has no main window, it lives in the system tray and provides quick acc
 
 The tray icon shows:
 - CyberSnap logo
-- Tile-grid menu on right-click (capture, record, tools, Editor, Gallery, Settings, Achievements, About, Exit)
+- Tile quick-panel menu on right-click (area capture, modes, record, tools, gallery, editor, footer actions)
 - Tooltip: *"CyberSnap - Left-click to activate / Right-click for menu"* (version shown in the menu header)
 
 Left-click starts an area capture, or stops the current recording while one is in progress.
@@ -75,11 +75,11 @@ Right-click the tray icon to access the full feature set:
 | **About** | Show about dialog |
 | **Exit** | Close CyberSnap |
 
-> Note: the tray menu is fixed: there is currently no setting to show/hide individual menu items.
+> Note: the ⋯ button beside the close button opens panel options: capture modes, recording, tools, and gallery/editor sections can each be hidden, and the choice is remembered between runs. Area, header, and footer stay put.
 
 ### Header and Quick Panel
 - The menu header shows the CyberSnap version; clicking it opens About (with the update LED beside it when a release is pending)
-- A chevron collapses/expands the capture-mode tiles (**Collapse/Expand capture modes**); the choice is remembered between runs
+- Only Exit stays red; the donate heart rests neutral and blushes rose on hover
 
 ---
 

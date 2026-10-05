@@ -46,10 +46,10 @@ Every title-bar **More** menu also carries a **Help** submenu with the contextua
 Four assignment groups with click-to-assign (`Press keys…`), per-row clear (`×`), **Reset all**, and a PrtSc banner (how to unbind the Snipping Tool, opens `ms-settings:easeofaccess-keyboard`):
 
 - **Capture & Global** — Area Capture, From Center, Fullscreen, Active window, Scrolling Capture, Repeat last area, Screen Recorder MP4, Screen Recorder GIF, plus the four standalone tools (OCR, Color Picker, QR & Barcodes, Ruler)
-- **Capture Toolbar** — annotation tools and utilities used inside the overlay (single-key defaults: `F1`–`F12`, `1`, `2`, `O/C/Q/R`)
+- **Capture Toolbar** — annotation tools used inside the overlay (single-key defaults: `F1`–`F12`, `1`, `2`, `Ctrl+Z` undo, plus in-capture `O/C/Q/R` for OCR/color/QR/ruler)
 - **Annotations Editor** — Pan (`Space`), Pick, tools, Crop (`3`), Cut Out (`4`), and view shortcuts (zoom `7/8/9/0`)
 
-> Only **Area Capture** (`Alt+Shift+A`) is bound on a fresh install; everything else is unbound until you assign it (Reset restores `O/C/Q/R` overlay defaults). Modifierless keys are blocked except `PrintScreen`; conflicts show a toast.
+> Only **Area Capture** (`Alt+Shift+A`) is bound on a fresh install; everything else is unbound until you assign it (Reset restores `Alt+Shift+A`, annotation defaults like `Ctrl+Z`, and clears the rest). Modifierless keys are blocked except `PrintScreen`; conflicts show a toast.
 
 ---
 
