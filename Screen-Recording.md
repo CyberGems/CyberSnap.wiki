@@ -103,6 +103,17 @@ After recording (when the trimmer toggle is on), the built-in **Video Trimmer** 
   - `Ctrl + Plus / Minus / 0 / 1` work the same; drag to pan when zoomed
 - Preview volume and export-mute preference are remembered between sessions
 
+### Trimmer Tabs
+
+MP4 and GIF files open in one Trimmer window using the same tab bar as Capture Preview. Opening an existing path focuses its tab; dropping several files adds them as tabs. Each file keeps its trim range, playhead, pause state, audio/export mute, loop, precise cut, time display, zoom, and pan.
+
+- `Ctrl+Tab` / `Ctrl+Shift+Tab`: next / previous file.
+- `Ctrl+W` or `Esc`: close the current tab, with a discard prompt for unsaved trim changes.
+- `Ctrl+Shift+T`: reopen the last closed tab.
+- Right-click a tab for **Close tab**, **Close all**, and **Reopen last closed tab**. The title-bar close button closes the window after checking all files.
+
+One preview plays at a time. Switching releases the previous preview's decoded frames and rebuilds the selected preview. Exports keep their originating tab active through encoding and file replacement; incoming files queue as tabs. **Save As New** loads the exported copy into that same tab. Canceling a close prompt keeps the tabs usable. Accepting close during export waits for cancellation before disposing resources.
+
 ### Trimmer Controls
 | Control | Action |
 |---|---|
@@ -113,7 +124,7 @@ After recording (when the trimmer toggle is on), the built-in **Video Trimmer** 
 | **Reset** (`R`) | Clear trim points and restore full length |
 | **Trim** (`Ctrl+T` or `Enter`) | Export in place (atomic replace, real progress with cancel) |
 | **Save as new** (`Ctrl+S`) | Export to a new file, keep the original |
-| **Discard** (`Esc`) | Cancel and close (asks first if you modified the range) |
+| **Discard** (`Esc`) | Close the current file (asks first if you modified the range) |
 
 ### Trimming Aids
 - **Filmstrip** — thumbnail timeline under the preview; click any frame to seek
@@ -123,7 +134,7 @@ After recording (when the trimmer toggle is on), the built-in **Video Trimmer** 
 - **Drag and drop** MP4/GIF files onto the trimmer to open them; the Gallery refreshes after a trim
 
 ### Keyboard Shortcuts
-`Space`/`K` play-pause, `J` or `Shift+Left` back 1 s, `Shift+Right` forward 1 s, `Left`/`Right` step one frame, `Home`/`End` jump to file ends, `I`/`O` trim start/end, `L` loop, `P` precise cut, `R` reset, `Ctrl+S` save as new, `Ctrl+T` or `Enter` trim, `Esc` close. Shortcuts pause while a time field is focused; zoom keeps its own `Ctrl + Plus / Minus / 0 / 1`.
+`Space`/`K` play-pause, `J` or `Shift+Left` back 1 s, `Shift+Right` forward 1 s, `Left`/`Right` step one frame, `Home`/`End` jump to file ends, `I`/`O` trim start/end, `L` loop, `P` precise cut, `R` reset, `Ctrl+S` save as new, `Ctrl+T` or `Enter` trim, `Esc` close the current tab. Tab navigation also works while a time field is focused; other playback shortcuts pause there; zoom keeps its own `Ctrl + Plus / Minus / 0 / 1`.
 
 ---
 
