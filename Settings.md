@@ -61,6 +61,18 @@ Four assignment groups with click-to-assign (`Press keysâ€¦`), per-row clear (`Ã
 | **When finished** | Outcome-step editor (`+` add / `Ã—` remove): editor, viewer, copy, save, auto-share |
 | **Capture preview auto-close** | Don't close, 5 / 10 / 20 (default) / 30 s |
 
+### Independent Auto-Copy
+
+Clipboard delivery is configured separately for screenshots, OCR, QR/barcodes, MP4, GIF, and colors. Changing one type does not change any other type.
+
+- **Screenshots:** the **Clipboard** step under **When finished**, or **Auto-copy screenshots** under Capture Behavior. Image presets and the setup wizard affect screenshot delivery only.
+- **OCR:** **Auto-copy OCR text** in Settings or **Auto-copy** in the OCR result window/overlay.
+- **QR/barcodes:** **Auto-copy QR/barcode results** in Settings or **Auto-copy** in the scanner result window.
+- **MP4 / GIF:** each format has its own **Clipboard** outcome step.
+- **Colors:** **Auto-copy** in the color detail window.
+
+OCR, QR, and color tools also have **Show this window**. Hiding a result window enables auto-copy for that tool if needed. Turning off auto-copy keeps that tool's result window enabled. Both options can be on together.
+
 ### Selection
 | Setting | Default |
 |---|---|
@@ -76,7 +88,8 @@ Four assignment groups with click-to-assign (`Press keysâ€¦`), per-row clear (`Ã
 | **Window detection** | Smart window/element detection |
 | **Capture delay** | None, 3 s, 5 s, 10 s |
 | **Toolbar dock** | Top, Bottom (default), Left, Right |
-| **Don't auto-copy screenshots / QR results** | Screenshot exclusion off; QR exclusion on (global auto-copy master stays on) |
+| **Auto-copy screenshots** | On by default; controls image captures only |
+| **Auto-copy QR/barcode results** | Off by default; controls decoded content only |
 
 ### Image Output
 | Setting | Options |

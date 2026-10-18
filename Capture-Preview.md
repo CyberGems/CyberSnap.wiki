@@ -112,7 +112,7 @@ The preview displays status pills showing what will happen to your capture:
 | Pill | Meaning |
 |---|---|
 | **Preview** | This dialog (always completed) |
-| **Clipboard** | Copy to clipboard (usually pre-completed) |
+| **Clipboard** | Copy the screenshot to the clipboard (usually pre-completed); affects images only |
 | **Save** | Save to file |
 | **Editor** | Open in annotation editor |
 | **System Viewer** | Open in default image viewer |

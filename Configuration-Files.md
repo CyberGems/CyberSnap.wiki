@@ -31,6 +31,21 @@ Contains all user-configurable options plus achievements (streaks, counts), rece
 
 Exporting from Settings → Backup & Data writes `CyberSnap-settings.json` **with API keys redacted**.
 
+### Clipboard Preferences
+
+Each result type has its own setting. Changing one leaves the other five unchanged.
+
+| Setting | Result type | Default |
+|---|---|---|
+| `ImageAutoCopyToClipboard` | Screenshots | `true` |
+| `OcrAutoCopyToClipboard` | Recognized OCR text | `false` |
+| `ScanAutoCopyToClipboard` | QR/barcode content | `false` |
+| `VideoAutoCopyToClipboard` | MP4 file | `false` |
+| `GifAutoCopyToClipboard` | GIF file | `false` |
+| `ColorDetailAutoCopy` | Picked color in the favorite format | `true` |
+
+`OcrShowResultWindow`, `ScanShowResultWindow`, and `ShowColorDetailWindow` control the corresponding result windows. The UI keeps at least one delivery enabled for each tool: hiding its window enables its auto-copy, and disabling its auto-copy enables its window.
+
 ---
 
 ## Gallery Store

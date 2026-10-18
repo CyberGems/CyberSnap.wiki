@@ -129,6 +129,8 @@ After recording (when the trimmer toggle is on), the built-in **Video Trimmer** 
 
 ## Output and Sharing
 
+MP4 and GIF have separate **Clipboard** outcome steps. Enabling or disabling auto-copy for one format leaves the other format and screenshots, OCR, QR, and colors unchanged. Configure each under Settings → Video & GIF.
+
 After trimming (or skipping trim):
 - The recording is saved to your configured output folder
 - A toast notification appears with options to:

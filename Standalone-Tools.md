@@ -106,7 +106,7 @@ Extracts text from any screen region without taking a screenshot first. Full doc
 4. The result opens in the **OCR Result window**: editable text, confidence score, detected language, and copy / translate / search actions
 
 ### Notes
-- The overlay context menu has an auto-copy toggle; global defaults live under `OcrAutoCopyToClipboard` / `AutoCopyExcludeOcr`
+- The overlay context menu, OCR result footer, and Settings share the independent `OcrAutoCopyToClipboard` preference. Other result types keep their own auto-copy choices. Turning auto-copy off enables the OCR result window.
 - OCR language auto-follows your Windows display language (`OcrLanguageTag = auto`), or set it manually, see [OCR & Translation](OCR-and-Translation)
 
 ---
