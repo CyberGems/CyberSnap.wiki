@@ -22,6 +22,12 @@ CyberSnap supports OCR in all languages available in Tesseract, including but no
 
 **Language auto-detection:** CyberSnap automatically selects the OCR language based on your Windows display language. You can also manually specify the language in settings.
 
+### Result Tabs and Delivery
+
+Repeated OCR results open as tabs in one OCR window; QR/barcode results use their own tabbed window. Each tab retains its own result content. Use the tab strip to switch between results without opening a window for every capture.
+
+**Auto-copy** and **Show this window** are separate preferences, synchronized with Settings and the widget menu. Both can be enabled together. Disabling auto-copy keeps the result window enabled; hiding the window enables auto-copy so the result remains accessible.
+
 ### OCR Result Window
 After recognition, the OCR Result window displays:
 - Extracted text in an editable text box

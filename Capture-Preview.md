@@ -20,7 +20,9 @@ The preview is **non-modal**, meaning it doesn't block the rest of the applicati
 
 ### From Settings
 1. Go to Settings → Capture
-2. Toggle **Show capture preview after capture**
+2. Toggle **Show capture preview after capture** for ordinary screenshots.
+
+Scrolling captures have a separate preview preference in the Capture Widget's **More** menu. Each mode also has its own clipboard choice. Applying an image preset does not change the scrolling-capture choices.
 
 ### From Region Overlay
 Toggle the preview button in the region overlay toolbar during area capture.

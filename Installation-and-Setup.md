@@ -9,9 +9,9 @@ This guide covers installing CyberSnap, first-run configuration, and keeping it 
 | Requirement | Minimum |
 |---|---|
 | **OS** | Windows 10 (build 19041) or later, including Windows 11 |
-| **Architecture** | x64, x86, or ARM64 |
-| **Runtime** | None to install — the app ships self-contained |
-| **Disk space** | ~100 MB plus your captures |
+| **Architecture** | x64 for the published installer and portable ZIP |
+| **Runtime** | .NET 10 Desktop Runtime included; no separate installation required |
+| **Disk space** | Space for the extracted app, bundled runtime and FFmpeg, plus your captures |
 
 ---
 
@@ -19,27 +19,28 @@ This guide covers installing CyberSnap, first-run configuration, and keeping it 
 
 ### Installer (Recommended)
 1. Download `CyberSnap-Setup-{version}.exe` from [Releases](https://github.com/CyberGems/CyberSnap/releases/latest)
-2. Run it (**Administrator rights required**) and follow the modern-style wizard:
-   - Accept the license agreement
-   - Choose the installation directory (`{autopf}\CyberSnap` by default)
+2. Run it as your normal Windows user (**no administrator rights or UAC elevation required**) and follow the wizard:
+   - Choose the installation directory (`%LocalAppData%\Programs\CyberSnap` by default)
    - Optional tasks: **Run at startup**, desktop shortcut, **CyberSnap Editor** desktop shortcut (`--editor`)
    - Start Menu entries (CyberSnap + CyberSnap Editor) are always created
 3. Launch CyberSnap when complete
 
+Starting with version 1.20.1, installation is per user. **If you have an older all-users installation in Program Files, uninstall that copy before switching to this installer.** Removing the old machine-wide installation may require administrator approval; the new installer does not migrate it in place.
+
 ### What the Installer Does
 - Copies program files to the installation directory
-- Registers the `.csnp` file association (`CyberSnap.Project` → `"<exe>" "%1"`, icon from the exe)
-- Creates Start Menu shortcuts (CyberSnap, CyberSnap Editor)
+- Registers the `.csnp` file association for the current user (`CyberSnap.Project` → `"<exe>" "%1"`, icon from the exe)
+- Creates current-user Start Menu shortcuts (CyberSnap, CyberSnap Editor)
 - Creates desktop shortcuts (only if tasked)
-- Adds the startup shortcut (only if tasked; the in-app toggle uses the `HKCU\...\Run` registry value instead)
-- Registers an uninstall entry (`"<exe>" --uninstall`)
+- Uses the same `HKCU\...\Run` startup value as the in-app toggle. The selected or unchecked installer task is applied on first launch; later in-app changes remain effective.
+- Registers one current-user Inno Setup uninstall entry. `CyberSnap.exe --uninstall` delegates to that uninstaller.
 
 ### Portable ZIP (No Installer)
 Releases also ship a portable ZIP:
 1. Download and extract it anywhere
 2. Run `CyberSnap.exe` directly
 
-> There is **no portable mode**: settings, gallery data, and logs always live in `%APPDATA%\CyberSnap`, even for the ZIP build. The ZIP simply skips shortcuts, file associations, and startup registration.
+> The ZIP is installation-free, but settings, gallery data, and logs still live in `%APPDATA%\CyberSnap`. Extracting it creates no installer-managed shortcuts or file associations. The app can still register startup for the current user according to its Launch on startup setting.
 
 ### Windows SmartScreen
 
@@ -50,7 +51,7 @@ To continue:
 1. Click **More info**.
 2. Click **Run anyway**.
 
-> This warning can also appear on the **Administrator** launch required by the installer; the bypass steps are the same.
+> SmartScreen is separate from UAC. The per-user installer does not request administrator elevation.
 
 ---
 
@@ -81,14 +82,14 @@ CyberSnap checks the GitHub releases feed once shortly after startup (toggle: `A
 
 ### Manual Update
 - About window → **Check for Updates...** (also reachable from every Help submenu)
-- Or download the latest installer/ZIP from releases and run it over the existing install
+- Or download the latest installer/ZIP from releases. A per-user installer can update an existing per-user installation. When switching from an older Program Files installation, uninstall that machine-wide copy first.
 
 ---
 
 ## Auto-Start Configuration
 
 ### Enable/Disable
-- **Settings → General → System → Launch on startup** (on by default)
+- **Settings → General → System → Launch on startup** (on by default for fresh app settings; an explicit installer choice takes precedence on first launch)
 - Or: Windows Settings → Apps → Startup → Toggle CyberSnap
 
 ### How It Works
@@ -96,7 +97,7 @@ The in-app toggle writes:
 ```
 HKCU\Software\Microsoft\Windows\CurrentVersion\Run  →  "CyberSnap" = "<exe path>"
 ```
-This runs CyberSnap straight into the system tray. (The installer's *Run at startup* task instead drops a shortcut in the user Startup folder.)
+The installer and the app use this same value, so there is no duplicate Startup-folder shortcut. Windows launches the app at sign-in without elevation. Uninstalling removes the value even if startup was enabled later in the app.
 
 ---
 
@@ -115,10 +116,10 @@ Image files get no shell integration. To edit an outside image:
 
 ### Standard Uninstall
 1. Windows Settings → Apps → Installed Apps
-2. Find CyberSnap → **Uninstall**, or run `CyberSnap.exe --uninstall`
+2. Find CyberSnap → **Uninstall**, or run `CyberSnap.exe --uninstall`. Both use the registered Inno Setup uninstaller for an installed copy; no administrator elevation is required for the per-user installation.
 
 ### What Gets Removed
-- Program files (scheduled for deletion after exit)
+- Installed program files and installation directory
 - Start Menu and desktop shortcuts
 - `.csnp` file association keys
 - Uninstall registry entry

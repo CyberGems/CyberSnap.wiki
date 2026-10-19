@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberSnap Wiki!</h1>
 
-**CyberSnap** is a screen capture and annotation suite for Windows with vector tools, high-speed OCR, screen recording, and a color picker, built for casual and power users with .NET 9 and WPF. It combines a floating capture widget, rich annotation editor, multilingual text recognition, local image search, and flexible export options.
+**CyberSnap** is a screen capture and annotation suite for Windows with vector tools, high-speed OCR, screen recording, and a color picker, built for casual and power users with .NET 10 and WPF. It combines a floating capture widget, rich annotation editor, multilingual text recognition, local image search, and flexible export options.
 
 Here you can learn about the functions and detailed usage of CyberSnap.
 
@@ -16,15 +16,15 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 
 | Feature | Description |
 |---|---|
-| **Capture** | Area, window, full screen, scroll capture, floating widget, quick-start guide |
+| **Capture** | Area, window, full screen, scroll capture, floating widget with monitor following and per-mode delivery preferences, quick-start guide |
 | **Annotation** | Multi-tab editor with shapes, text, rotation, Cut Out, rulers, colors, frames |
-| **Recording** | MP4 and GIF recording with draggable full/mini bar, pause, live size meter, trimming at actual size |
+| **Recording** | MP4 and GIF recording with draggable full/mini bar, pause, live size meter, tabbed trimming at actual size |
 | **Preview** | Multi-tab capture preview with per-tab zoom, context menus, and single-tab auto-close |
-| **OCR** | Multilingual text extraction via Tesseract, with scan animation |
+| **OCR** | Multilingual text extraction via Tesseract, with scan animation and tabbed results |
 | **Translation** | Integrated translation for OCR-extracted text |
 | **Gallery** | Local history with full-text search across OCR content |
 | **Upload** | 7 destinations: FTP, SFTP, S3, ImgBB, Imgur, Webhook, CyberSnap Share |
-| **Tools** | Color Picker, Ruler, Barcode/QR Scanner with result window |
+| **Tools** | Color Picker, Ruler, Barcode/QR Scanner with tabbed results |
 | **Integration** | Tray pin tip, contextual Help submenus in every window, 28 languages, 4 themes, hotkeys, system tray |
 
 ---

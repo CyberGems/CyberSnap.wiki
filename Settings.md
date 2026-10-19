@@ -35,7 +35,7 @@ Every title-bar **More** menu also carries a **Help** submenu with the contextua
 ### System
 | Setting | Description |
 |---|---|
-| **Launch on startup** | On by default (HKCU `...\Run`) |
+| **Launch on startup** | On for fresh app defaults; the installer choice is honored on first launch (HKCU `...\Run`) |
 | **Keep CyberSnap visible in the tray** | Action button: opens Windows Taskbar settings and auto-opens *"Select which icons appear on the taskbar"* (search `pintrayicon` to jump here) |
 | **Setup wizard** | Re-runs the first-launch walkthrough |
 
@@ -63,9 +63,10 @@ Four assignment groups with click-to-assign (`Press keys…`), per-row clear (`�
 
 ### Independent Auto-Copy
 
-Clipboard delivery is configured separately for screenshots, OCR, QR/barcodes, MP4, GIF, and colors. Changing one type does not change any other type.
+Clipboard delivery is configured separately for screenshots, scrolling captures, OCR, QR/barcodes, MP4, GIF, and colors. Changing one type does not change any other type. Ordinary and scrolling captures also have separate preview preferences; image presets preserve the scrolling preferences.
 
 - **Screenshots:** the **Clipboard** step under **When finished**, or **Auto-copy screenshots** under Capture Behavior. Image presets and the setup wizard affect screenshot delivery only.
+- **Scrolling captures:** their own **Auto-copy** and **Show preview after capture** options in the widget's **More** menu.
 - **OCR:** **Auto-copy OCR text** in Settings or **Auto-copy** in the OCR result window/overlay.
 - **QR/barcodes:** **Auto-copy QR/barcode results** in Settings or **Auto-copy** in the scanner result window.
 - **MP4 / GIF:** each format has its own **Clipboard** outcome step.
@@ -183,8 +184,10 @@ Single **Floating Widget** card:
 | **Capture cursor** | Mirrors Capture → Show cursor |
 | **Widget edge** | Top (Top / Bottom / Left / Right) |
 | **Edge hover delay** | 0 / 100 / **250** / 500 / 1000 ms |
-| **Widget monitor** | Automatic |
+| **Widget monitor** | Automatic follows the active monitor; a fixed monitor can also be selected |
 | **Reset position** | Button; centered default (rows dim while the widget is hidden) |
+
+Widget menus and Settings synchronize always-on-top, edge, monitor, hover delay, and placement. The widget's **More** menu groups delivery preferences by mode, including separate MP4 and GIF Trimmer switches; open result windows synchronize their delivery toggles as well.
 
 ---
 

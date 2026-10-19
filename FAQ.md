@@ -7,7 +7,7 @@ General questions about CyberSnap features, configuration, and troubleshooting.
 ## General
 
 ### What is CyberSnap?
-CyberSnap is a screen capture and annotation suite for Windows with vector tools, high-speed OCR, screen recording, and a color picker, built for casual and power users (.NET 9 / WPF). It combines professional-grade capture, editing, and sharing features in a single free and open-source application.
+CyberSnap is a screen capture and annotation suite for Windows with vector tools, high-speed OCR, screen recording, and a color picker, built for casual and power users (.NET 10 / WPF). It combines professional-grade capture, editing, and sharing features in a single free and open-source application.
 
 ### Is CyberSnap free?
 Yes. CyberSnap is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberSnap#%EF%B8%8F-donate).
@@ -135,9 +135,9 @@ Expected for new releases until Windows builds enough reputation for the file; s
 - Some applications (games) may capture hotkeys exclusively
 
 ### CyberSnap doesn't start
-- Ensure you have .NET 9 runtime (included in installer)
+- Use the official installer or extract the complete portable ZIP. Both include the .NET 10 Desktop Runtime and FFmpeg; no separate runtime installation is required.
 - Check Windows Event Viewer for errors
-- Try running as Administrator
+- For a source build, install the .NET 10 Desktop Runtime or publish self-contained. The official per-user packages run without administrator privileges.
 - Check antivirus isn't blocking the application
 
 ### Captures are black or blank
