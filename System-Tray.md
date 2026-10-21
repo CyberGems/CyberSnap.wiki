@@ -13,6 +13,8 @@ The tray icon shows:
 
 Left-click starts an area capture, or stops the current recording while one is in progress.
 
+The menu is positioned within the selected monitor's working area, including secondary displays with a vertical taskbar and monitors with different DPI scales.
+
 ### Icon States
 | State | Appearance |
 |---|---|

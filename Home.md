@@ -23,6 +23,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 | **OCR** | Multilingual text extraction via Tesseract, with scan animation and tabbed results |
 | **Translation** | Integrated translation for OCR-extracted text |
 | **Gallery** | Local history with full-text search across OCR content |
+| **Backups** | Scheduled settings and achievement backups with configurable retention, integrity checks, and recovery copies |
 | **Upload** | 7 destinations: FTP, SFTP, S3, ImgBB, Imgur, Webhook, CyberSnap Share |
 | **Tools** | Color Picker, Ruler, Barcode/QR Scanner with tabbed results |
 | **Integration** | Tray pin tip, contextual Help submenus in every window, 28 languages, 4 themes, hotkeys, system tray |

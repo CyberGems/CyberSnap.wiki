@@ -58,7 +58,7 @@ The **Capture Widget** is a floating, always-available button on your screen tha
 - **Dockable** — Snap to any screen edge
 - **Always on top** — Stays visible above other windows
 - **Hover activation** — Shows full menu on hover (configurable delay)
-- **Multi-monitor support**: choose a fixed monitor or Automatic to follow the active monitor. Moving the pointer alone does not switch displays; placement and menus adapt to each display's DPI scale.
+- **Multi-monitor support**: choose a fixed monitor or Automatic to follow the active monitor. Moving the pointer alone does not switch displays; placement and menus adapt to each display's DPI scale. When the active monitor changes, the widget moves directly to its final docked position, preserving the selected edge and offset without briefly appearing at a corner.
 - **Customizable appearance** — Adjust size and position in settings
 - **Grouped More menu**: configure clipboard and result-window delivery per mode, with independent scrolling-capture preview and MP4/GIF Trimmer preferences. The menu stays synchronized with Settings and open tools.
 
