@@ -2,7 +2,7 @@
 
 CyberSnap includes **OCR**, **Color Picker**, **QR & Barcodes**, **Ruler**, **Zoom**, and **Pin to Screen**. Launch them from the tray, widget, capture bar, or a configurable global shortcut. Each tool has one shortcut assignment under Settings → Hotkeys → Tools, unassigned by default; the capture bar shows that same assignment.
 
-OCR, Color Picker, QR, and Ruler start with fullscreen overlays: an instruction banner explains the gesture, and **right-click or `Esc`** closes the overlay.
+The Color Picker, Ruler, Barcode / QR Scanner, and OCR tools all start as fullscreen overlays: an instruction banner explains the gesture, and **right-click or `Esc`** closes the overlay. The Color Picker and the Barcode / QR Scanner then hand off to a dedicated result window (the Color Detail window and the QR Result window respectively), each with the suite's standard title bar: an accent badge, a **More** menu, and in-window toggles.
 
 ---
 
@@ -22,10 +22,12 @@ Samples any pixel on your screen with a live magnifier.
 - Picked colors appear in Gallery history alongside captures
 
 ### Color Detail Window (Optional)
-Instead of just the toast, an optional detail window can open after each pick:
+Instead of just the toast, an optional detail window can open after each pick. It uses the standard suite title bar (accent badge, **More** menu) and keeps its settings in a collapsible **Advanced options** section:
 - HEX/RGB/HSL rows with per-row copy, contrast info, and favorite-format preview
-- Recent swatches, pick-another-color from screen, and auto-copy on pick
-- Its own options: **Show this window after picking**, **Auto-copy on pick**, **Favorite format**, **Include # in HEX**
+- Recent swatches and pick-another-color from screen
+- Options: **Auto-copy**, **Include # in HEX**, **Show this window**, **Favorite format**
+
+The title-bar **More** menu carries the color-picker actions: expand/collapse **Advanced options** and **Pick another color...** (back to the screen).
 
 ---
 
