@@ -25,7 +25,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 | **Gallery** | Local history with full-text search across OCR content |
 | **Backups** | Scheduled settings and achievement backups with configurable retention, integrity checks, and recovery copies |
 | **Upload** | 7 destinations: FTP, SFTP, S3, ImgBB, Imgur, Webhook, CyberSnap Share |
-| **Tools** | Color Picker, Ruler, Barcode/QR Scanner with tabbed results |
+| **Tools** | OCR, Color Picker, Ruler, Barcode/QR Scanner, frozen-screen Zoom, and floating image references with Pin |
 | **Integration** | Tray pin tip, contextual Help submenus in every window, 28 languages, 4 themes, hotkeys, system tray |
 
 ---
@@ -54,7 +54,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 - [Upload & Share](Upload-and-Share): Upload to 7 destinations
 
 ### Tools
-- [Standalone Tools](Standalone-Tools): Color Picker, Ruler, Barcode/QR Scanner
+- [Tools](Standalone-Tools): OCR, Color Picker, Ruler, QR, Zoom, and Pin
 
 ### Configuration
 - [Settings](Settings): All configurable options

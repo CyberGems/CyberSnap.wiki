@@ -16,7 +16,7 @@ Select a rectangular region on screen to capture. The region overlay provides:
 **How to use:**
 1. Trigger area capture (via hotkey or widget)
 2. Click and drag to select the region
-3. Release to capture
+3. Release to enter confirmation, refine the selection or annotate, then confirm (when capture confirmation is enabled).
 
 ### Active Window Capture
 Captures the currently focused window automatically. CyberSnap detects window borders precisely, including rounded corners and shadows (configurable).
@@ -60,13 +60,26 @@ The **Capture Widget** is a floating, always-available button on your screen tha
 - **Hover activation** — Shows full menu on hover (configurable delay)
 - **Multi-monitor support**: choose a fixed monitor or Automatic to follow the active monitor. Moving the pointer alone does not switch displays; placement and menus adapt to each display's DPI scale. When the active monitor changes, the widget moves directly to its final docked position, preserving the selected edge and offset without briefly appearing at a corner.
 - **Customizable appearance** — Adjust size and position in settings
-- **Grouped More menu**: configure clipboard and result-window delivery per mode, with independent scrolling-capture preview and MP4/GIF Trimmer preferences. The menu stays synchronized with Settings and open tools.
+- **3×3 action grid**: Scrolling / MP4 / GIF, OCR / Color Picker / QR, Ruler / Zoom / Pin, with a separator between capture actions and tools. Two-line tooltips explain each action and stay above the widget.
+- **Grouped More menu**: configure clipboard and result-window delivery per mode, with independent image/MP4/GIF cursor switches, scrolling-capture preview, and MP4/GIF Trimmer preferences. The menu stays synchronized with Settings and open tools.
 
 ### Configuration
 - Show/hide the widget
 - Set dock edge (top, bottom, left, right)
 - Choose target monitor
 - Adjust hover delay
+
+---
+
+## Capture Toolbar and Zoom
+
+The toolbar includes OCR, Color Picker, QR, Ruler, Zoom, and Pin. Tooltips show a brief explanation and the tool's configured global shortcut, if assigned. There is no separate O/C/Q/R launcher shortcut set. Hovering capture/recording mode buttons opens their flyouts.
+
+`Tab` / `Shift+Tab` moves through visible toolbar buttons; `Space` or `Enter` activates the focused button. Annotation and confirmation controls keep their existing roles.
+
+For enlarged captures, launch [Zoom](Standalone-Tools#zoom), frame the view with mouse panning and wheel zoom, then press `C` for a region or `Enter` for the complete view. The normal confirmation and annotation stage follows. Canceling returns to the same Zoom view; completing follows your usual capture preferences, including optional Preview.
+
+The [Pin](Standalone-Tools#pin-to-screen) toolbar action reuses the frozen screen, then lets you select, refine, and annotate a region before opening it as a floating reference.
 
 ---
 

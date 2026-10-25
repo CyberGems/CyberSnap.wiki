@@ -172,7 +172,11 @@ The primary button shows a countdown ring that depletes clockwise:
 | **Hover Done button** | Countdown pauses, shows check icon |
 | **Pill simulation** | Countdown waits for action pills to complete |
 
-### Pin Mode
+### Pin to Screen
+
+The image action **Pin to Screen** sends the current image to a separate floating reference with wheel zoom, opacity, copy, save, and Editor actions. See [Pin to Screen](Standalone-Tools#pin-to-screen). This is separate from keeping the Preview window itself on top.
+
+### Keep Preview on Top
 Click the pin button in the title bar to:
 - Disable auto-close entirely
 - Keep the preview always on top

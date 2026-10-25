@@ -66,6 +66,8 @@ Right-click the tray icon to access the full feature set:
 | **Color Picker** | Activate color picker |
 | **Barcode Scanner** | Start barcode scanner |
 | **Ruler** | Activate on-screen ruler |
+| **Zoom** | Freeze and magnify a screen, with full-view or region capture |
+| **Pin** | Open an image as a temporary floating reference |
 
 ### General
 | Menu Item | Action |
@@ -102,3 +104,5 @@ To fully close CyberSnap:
 - Right-click tray icon → **Exit**
 
 > ⚠️ There is no "minimize/close to tray"; CyberSnap has no main window to minimize; it already lives in the tray. Exiting disables all hotkeys, the capture widget, and auto-capture features.
+
+The tools use aligned two-column rows: OCR / QR, Color Picker / Ruler, and Zoom / Pin. Two-line tooltips provide contextual help without changing the menu actions.

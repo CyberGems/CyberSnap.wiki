@@ -86,7 +86,7 @@ You are designing, coding, or shopping and need a tiny tool fast.
 
 Tip: these tools live on their own, no capture needed.
 
-Learn more: [Standalone Tools](Standalone-Tools)
+Learn more: [Tools](Standalone-Tools)
 
 ---
 
@@ -96,4 +96,12 @@ Once one of these feels natural, explore the rest at your own pace:
 
 - [Capture](Capture), [Annotation Editor](Annotation-Editor), [Screen Recording](Screen-Recording)
 - [OCR & Translation](OCR-and-Translation), [Gallery](Gallery), [Upload & Share](Upload-and-Share)
-- [Standalone Tools](Standalone-Tools), [Settings](Settings), [FAQ](FAQ)
+- [Tools](Standalone-Tools), [Settings](Settings), [FAQ](FAQ)
+
+
+## Enlarge a detail or keep an image nearby
+
+- Open **Zoom**, pan to the detail, and use the wheel or `+` / `-` to enlarge it. `C` selects a region; `Enter` selects the full view for the usual capture confirmation and annotations. Cancel to resume the same Zoom view.
+- Open **Pin** for a region, clipboard image, or file, or send a result from Preview or Gallery. Drag the floating reference between monitors, wheel to zoom, and `Ctrl` + wheel to change opacity. Save explicitly if you want to retain the image.
+
+See [Tools](Standalone-Tools) for controls and preferences.

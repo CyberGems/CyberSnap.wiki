@@ -12,7 +12,7 @@
 - [OCR & Translation](OCR-and-Translation)
 - [Gallery](Gallery)
 - [Upload & Share](Upload-and-Share)
-- [Standalone Tools](Standalone-Tools)
+- [Tools](Standalone-Tools)
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Notifications](Notifications)

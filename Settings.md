@@ -1,6 +1,6 @@
 # Settings
 
-CyberSnap's Settings window has **12 tabs**: General, Capture, Video & GIF, OCR, Notifications, Sounds, Hotkeys, Widget, Editor, Gallery, Uploads, and Backup & Data. There is **no** Appearance tab (theme/scale/language live under General → Interface) and **no** Achievements section (celebrations are a toggle in the Notifications tab; achievements themselves open in their own window).
+CyberSnap's Settings window has **12 tabs**: General, Capture, Video & GIF, Tools, Notifications, Sounds, Hotkeys, Widget, Editor, Gallery, Uploads, and Backup & Data. There is **no** Appearance tab (theme/scale/language live under General → Interface) and **no** Achievements section (celebrations are a toggle in the Notifications tab; achievements themselves open in their own window).
 
 Every title-bar **More** menu also carries a **Help** submenu with the contextual wiki page.
 
@@ -26,12 +26,6 @@ Every title-bar **More** menu also carries a **Help** submenu with the contextua
 | **File name pattern** | Presets + Custom with tokens (`{year} {month} {day} {hour} {min} {sec} {w} {h} {aspect} {rand}`…), live preview, reset `↺` |
 | **Ask for file name every time** | Off by default |
 
-### Standalone Ruler
-| Setting | Default |
-|---|---|
-| **Capture all screens** | Off = only occupied screens on multi-monitor |
-| **Enable context menu** | On = right-click shows menu; off = right-click exits |
-
 ### System
 | Setting | Description |
 |---|---|
@@ -43,13 +37,11 @@ Every title-bar **More** menu also carries a **Help** submenu with the contextua
 
 ## Hotkeys
 
-Four assignment groups with click-to-assign (`Press keys…`), per-row clear (`×`), **Reset all**, and a PrtSc banner (how to unbind the Snipping Tool, opens `ms-settings:easeofaccess-keyboard`):
+Global capture/recording actions and **Tools** have click-to-assign controls, per-row clear, and Reset all. Each of OCR, Color Picker, QR & Barcodes, Ruler, Zoom, and Pin has **one global assignment**, also shown in its capture-bar tooltip. Existing tool assignments are preserved. The former local O/C/Q/R launchers are no longer separate shortcuts.
 
-- **Capture & Global** — Area Capture, From Center, Fullscreen, Active window, Scrolling Capture, Repeat last area, Screen Recorder MP4, Screen Recorder GIF, plus the four standalone tools (OCR, Color Picker, QR & Barcodes, Ruler)
-- **Capture Toolbar** — annotation tools used inside the overlay (single-key defaults: `F1`–`F12`, `1`, `2`, `Ctrl+Z` undo, plus in-capture `O/C/Q/R` for OCR/color/QR/ruler)
-- **Annotations Editor** — Pan (`Space`), Pick, tools, Crop (`3`), Cut Out (`4`), and view shortcuts (zoom `7/8/9/0`)
+Only **Area Capture** (`Alt+Shift+A`) has a factory global shortcut. Other global actions are unassigned to avoid reserving keys used by other apps. Global assignments require modifiers except `PrintScreen`; conflicts are reported.
 
-> Only **Area Capture** (`Alt+Shift+A`) is bound on a fresh install; everything else is unbound until you assign it (Reset restores `Alt+Shift+A`, annotation defaults like `Ctrl+Z`, and clears the rest). Modifierless keys are blocked except `PrintScreen`; conflicts show a toast.
+Annotation shortcuts in the capture confirmation and Editor have their own groups and remain local to those stages. During capture, `Tab` / `Shift+Tab` navigates visible toolbar buttons; `Space` or `Enter` activates the focused button. Confirmation controls, including `R` to retry and `P` to toggle Preview, keep their existing roles. Editor shortcut cards keep a readable width even when Settings is maximized.
 
 ---
 
@@ -128,7 +120,11 @@ Independent MP4 and GIF defaults (also switchable live from the recording bar):
 
 ---
 
-## OCR
+## Tools
+
+Choose **OCR**, **Color Picker**, **QR & Barcodes**, **Ruler**, **Zoom**, or **Pin** from the tool subtabs. Each tool shows its current global shortcut and a link to edit it under Hotkeys. Search results and the Pin window's settings action open the matching tool subtab.
+
+### OCR
 
 | Setting | Description |
 |---|---|
@@ -140,6 +136,28 @@ Independent MP4 and GIF defaults (also switchable live from the recording bar):
 | **Translation engine** | Runtime/model selector with Google API key field and console link |
 
 Full workflow lives on the [OCR & Translation](OCR-and-Translation) page.
+
+### Color Picker, QR, and Ruler
+
+Color Picker groups format and HEX-prefix preferences; QR groups result delivery. Ruler contains **Capture all screens** (off by default) and **Enable context menu** (on by default), previously under General. Existing preferences remain intact.
+
+### Zoom
+
+Initial magnification defaults to **2×** (1.25×–4×). Image smoothing, animation, and the help bar are enabled by default. See [Zoom](Standalone-Tools#zoom) for capture and cancellation controls.
+
+### Pin
+
+| Setting | Default |
+|---|---|
+| **Initial scale** | 100% |
+| **Smooth scaling** | On |
+| **Always on top** | On |
+| **Include pinned images in captures** | Off |
+| **Window shadow** | On |
+| **Image border** | On; hover outline remains available when off |
+
+Preferences apply to references already open. See [Pin to Screen](Standalone-Tools#pin-to-screen) for zoom, opacity, source selection, and context-menu controls.
+
 
 ---
 
@@ -187,7 +205,7 @@ Single **Floating Widget** card:
 | **Widget monitor** | Automatic follows the active monitor; a fixed monitor can also be selected |
 | **Reset position** | Button; centered default (rows dim while the widget is hidden) |
 
-Widget menus and Settings synchronize always-on-top, edge, monitor, hover delay, and placement. The widget's **More** menu groups delivery preferences by mode, including separate MP4 and GIF Trimmer switches; open result windows synchronize their delivery toggles as well.
+Widget menus and Settings synchronize always-on-top, edge, monitor, hover delay, and placement. The widget's **More** menu groups delivery preferences by mode, including independent image/MP4/GIF cursor switches and separate MP4 and GIF Trimmer switches; open result windows synchronize their delivery toggles as well.
 
 ---
 
