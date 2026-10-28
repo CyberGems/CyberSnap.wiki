@@ -202,10 +202,10 @@ Single **Floating Widget** card:
 | **Capture cursor** | Mirrors Capture → Show cursor |
 | **Widget edge** | Top (Top / Bottom / Left / Right) |
 | **Edge hover delay** | 0 / 100 / **250** / 500 / 1000 ms |
-| **Widget monitor** | Automatic follows the active monitor; a fixed monitor can also be selected |
+| **Widget monitor** | Follow active monitor (default), Follow cursor, or a fixed monitor when multiple displays are available |
 | **Reset position** | Button; centered default (rows dim while the widget is hidden) |
 
-Widget menus and Settings synchronize always-on-top, edge, monitor, hover delay, and placement. The widget's **More** menu groups delivery preferences by mode, including independent image/MP4/GIF cursor switches and separate MP4 and GIF Trimmer switches; open result windows synchronize their delivery toggles as well.
+Widget menus and Settings synchronize always-on-top, edge, monitor, hover delay, and placement, and remember the choices between sessions. Follow cursor moves the widget between displays without clicking; following pauses while the panel or its menus are in use, during dragging and while a capture session restores. The widget's **More** menu groups delivery preferences by mode, including independent image/MP4/GIF cursor switches and separate MP4 and GIF Trimmer switches; open result windows synchronize their delivery toggles as well.
 
 ---
 

@@ -9,7 +9,7 @@ The Capture Preview is a non-modal dialog that appears after taking a screenshot
 After a capture completes, the preview dialog shows:
 - The captured image with zoom and pan
 - Action pills showing pending and completed actions
-- Manual action buttons (Save, Copy, Edit, etc.)
+- Manual action buttons in aligned columns, with larger labels (Save, Copy, Edit, etc.)
 - Auto-close countdown with pin option
 
 The preview is **non-modal**, meaning it doesn't block the rest of the application. You can take another capture while the preview is open, the new capture is appended as a tab in the same window, and the dialog hides briefly during the capture and restores afterwards.
@@ -50,15 +50,16 @@ When the countdown reaches zero, the preview closes and any pending actions are 
 The preview dialog has a two-column layout that adapts to window width:
 
 ### Left Column — Image Preview
-- Checkerboard background for transparency display
+- Checkerboard or solid background, with optional exported outline and margin
 - Scrollable and zoomable viewport
-- Zoom controls overlay (bottom-right)
-- Scale controls overlay (bottom-left)
+- Compact bottom toolbar for zoom, output scaling, background, outline and margin
 
 ### Right Column — Actions Panel
 - Active actions header with status pills
-- Manual action buttons
+- Manual action buttons in aligned columns, with larger labels
 - Primary close/continue button with countdown ring
+
+On narrow windows, the actions panel moves below the preview and uses four columns. The bottom toolbar wraps to fit. Maximizing and restoring keeps the capture centered while preserving manual zoom.
 
 ---
 
@@ -71,7 +72,7 @@ The preview dialog has a two-column layout that adapts to window width:
 | **Zoom out** | Decrease zoom by 1.2× per click |
 | **Fit to window** | Auto-scale to fit the viewport |
 | **Actual size** | 1:1 pixel mapping (100%) |
-| **Zoom percentage** | Click to cycle through presets |
+| **Zoom percentage** | Click to restore actual size (100%) |
 
 ### Zoom Range
 - **Minimum:** 10%
@@ -89,13 +90,13 @@ The preview dialog has a two-column layout that adapts to window width:
 
 ### Pan
 - Click and drag to move the image when zoomed in
-- Scroll bars appear when image exceeds viewport
+- Pan remains available when the image exceeds the viewport; scrollbars stay hidden
 
 ---
 
 ## Image Scaling
 
-Upscale the capture resolution using AI-powered scaling:
+Choose the output resolution independently of the viewport zoom:
 
 | Scale | Description |
 |---|---|
@@ -104,6 +105,31 @@ Upscale the capture resolution using AI-powered scaling:
 | **4×** | Quadruple resolution (16× pixels) |
 
 > ⚠️ Scaling is limited by maximum dimension and pixel count constraints.
+
+---
+
+## Preview Background, Outline and Margin
+
+The bottom toolbar groups zoom and output-scale controls with the checkerboard, **Solid background and margin**, and outline buttons. Effect buttons are highlighted when enabled.
+
+### Background color
+
+Toggle the checkerboard to switch between transparency checks and a solid preview background. Open **Solid background and margin** to choose its color with HEX, RGB, HSV, the palette or screen sampling. **Theme default** restores the default color for the current theme. Light and dark theme choices (including grayscale) are remembered separately and shared across tabs and sessions.
+
+Changing only the display background does not flatten the capture's transparency. The same chosen solid color supplies the exported margin when that effect is enabled.
+
+### Outline versus margin
+
+| Option | Size | Position and color |
+|---|---|---|
+| **Outline** | 1–32 output pixels | A thin stroke immediately outside the scaled image, with its own color picker |
+| **Margin** | 1–256 output pixels per side | A wider band outside the outline, using the solid background color |
+
+Enable each effect in its picker and adjust the slider or type a pixel value. Reset/Theme default and Accept stay available while scrolling the picker at higher DPI.
+
+Image scaling happens before the outline and margin are added. For example, a 200 × 100 image at 1× with a 2 px outline and 16 px margin becomes 236 × 136 pixels. The compact size display shows final dimensions; its contextual help also shows the original size.
+
+Each tab keeps its own outline and margin settings. New captures inherit the last saved choices. Copying and saving include these effects outside the image rather than covering its contents; PNG output retains the capture's transparency. Confirming Preview uses the edited output for its configured pending actions.
 
 ---
 
@@ -139,18 +165,21 @@ Perform actions directly from the preview:
 | Button | Shortcut | Action |
 |---|---|---|
 | **Save** | Ctrl+S | Save capture to file |
+| **Save as** | Ctrl+Shift+S | Choose the output file path and format |
 | **Copy** | Ctrl+C | Copy image to clipboard |
 | **Edit** | Ctrl+E | Open in annotation editor |
 | **Open** | Ctrl+O | Open in default viewer |
 | **Print** | Ctrl+P | Print the image |
 | **Delete** | — | Delete saved file (appears after save) |
-| **Extract text** | — | Run OCR on the previewed image |
+| **Extract text** | Ctrl+T | Run OCR on the previewed image |
 | **More** | — | Open context menu with additional actions |
 
 ### More Menu Actions
 | Action | Description |
 |---|---|
-| **Open in folder** | Show file in Explorer |
+| **Open in folder** | Show the active capture's existing saved file in Explorer |
+| **Copy image path** | Copy the existing saved path associated with the active tab |
+| **Send to Paint** | Open an exported copy with the current output scale, outline and margin |
 | **Share** | Upload to share provider |
 | **Gallery** | Open in history gallery |
 
@@ -162,7 +191,7 @@ The primary button shows a countdown ring that depletes clockwise:
 
 ### Countdown Behavior
 - Ring starts full and empties over the configured duration
-- Remaining seconds displayed in the button center
+- Remaining seconds appear in the ring beside the primary action label
 - When countdown reaches zero, the preview closes
 
 ### Pause Behaviors
@@ -232,7 +261,7 @@ The preview manages deferred actions that execute after close:
 
 ### Commit and Discard
 - **Commit** (Enter or countdown): Runs all pending outcomes
-- **Discard** (Escape): Discards pending outcomes, capture is not saved/shared
+- **Discard** (Escape): Skips pending outcomes. Files or clipboard copies already produced before Preview remain available.
 
 ---
 
@@ -242,7 +271,7 @@ Only one preview dialog can be open at a time, but it can hold **multiple captur
 
 - New captures (hotkeys, widget, repeat-area) are appended as tabs in the existing window
 - The tab strip appears under the title bar when more than one capture is open
-- Each tab keeps its own zoom, pan, scale, and pending actions
+- Each tab keeps its own zoom, pan, output scale, outline, margin and pending actions
 - A soft limit of **15 tabs** shows a one-time warning: *"Several captures are open. Close some tabs if the preview feels slow."*
 
 ### Tab Navigation

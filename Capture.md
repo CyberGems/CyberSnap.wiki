@@ -56,9 +56,10 @@ The **Capture Widget** is a floating, always-available button on your screen tha
 
 ### Features
 - **Dockable** — Snap to any screen edge
+- **Primary capture tile**: a larger clickable area with a tray-style hover surface and more space above and below the capture mark.
 - **Always on top** — Stays visible above other windows
 - **Hover activation** — Shows full menu on hover (configurable delay)
-- **Multi-monitor support**: choose a fixed monitor or Automatic to follow the active monitor. Moving the pointer alone does not switch displays; placement and menus adapt to each display's DPI scale. When the active monitor changes, the widget moves directly to its final docked position, preserving the selected edge and offset without briefly appearing at a corner.
+- **Multi-monitor support**: choose **Follow active monitor** (default), **Follow cursor**, or a fixed display. Follow cursor switches displays when the pointer crosses to another screen, without an extra click or a keyboard-focus change. Following pauses while you use the panel, open its menus or drag the widget. The choice is remembered and synchronized with Settings; placement preserves the selected edge and offset at each display's DPI.
 - **Customizable appearance** — Adjust size and position in settings
 - **3×3 action grid**: Scrolling / MP4 / GIF, OCR / Color Picker / QR, Ruler / Zoom / Pin, with a separator between capture actions and tools. Two-line tooltips explain each action and stay above the widget.
 - **Grouped More menu**: configure clipboard and result-window delivery per mode, with independent image/MP4/GIF cursor switches, scrolling-capture preview, and MP4/GIF Trimmer preferences. The menu stays synchronized with Settings and open tools.
@@ -106,6 +107,8 @@ On first area capture, a speech-bubble guide anchored to the toolbar logo explai
 - Auto-shows once (remembered via `HasSeenQuickStartGuide`); click the toolbar logo anytime to reopen it
 - Dismisses on `Esc`, starting a drag, switching tools, or clicking away
 - The capture widget and the annotation editor each have their own matching bubble (the editor bubble also closes when focus leaves the editor)
+
+During confirmation, click the annotation-toolbar logo or More → **Annotate and confirm** for contextual screenshot, Pin or Zoom help. Instructions follow the current stage and annotation-toolbar visibility. Pin and Zoom keep the toolbar hidden during initial region selection; normal adjustment and annotation controls return in confirmation. The dimension readout can be dragged away from the image content.
 
 The capture widget menu, OCR/barcode scan overlays (with a scan-line animation), and every title-bar menu also include a **Help** submenu linking straight to the relevant wiki page.
 
