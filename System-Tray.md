@@ -75,7 +75,7 @@ Right-click the tray icon to access the full feature set:
 | **Editor** | Open the annotation editor |
 | **Gallery** | Open history gallery |
 | **Settings** | Open settings window |
-| **Achievements** | Open achievements window |
+| **Achievements** | View the start date, medals, and reset progress |
 | **About** | Show about dialog |
 | **Exit** | Close CyberSnap |
 
