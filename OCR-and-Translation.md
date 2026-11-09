@@ -1,6 +1,6 @@
 # OCR & Translation
 
-CyberSnap includes multilingual OCR (Optical Character Recognition) powered by Tesseract, with integrated translation support. Extract text from any image and translate it to your preferred language.
+CyberSnap includes multilingual OCR (Optical Character Recognition) powered by the Windows OCR engine, with integrated translation support. Extract text from any image and translate it to your preferred language.
 
 ---
 
@@ -9,16 +9,12 @@ CyberSnap includes multilingual OCR (Optical Character Recognition) powered by T
 ### How OCR Works
 1. Trigger OCR capture (via hotkey or widget)
 2. Select the region containing text
-3. CyberSnap processes the image through Tesseract
+3. CyberSnap processes the image with Windows OCR
 4. Extracted text is displayed in the OCR Result window
 5. Copy, search, or translate the text
 
 ### Supported Languages
-CyberSnap supports OCR in all languages available in Tesseract, including but not limited to:
-- English, Spanish, French, German, Italian, Portuguese
-- Chinese (Simplified and Traditional), Japanese, Korean
-- Russian, Arabic, Hindi, Dutch, Polish, Swedish
-- And many more
+CyberSnap uses the OCR recognizer languages installed on your Windows system. The available list depends on your Windows installation and is shown in Settings, where you can also choose one manually. There are no language packs to download.
 
 **Language auto-detection:** CyberSnap automatically selects the OCR language based on your Windows display language. You can also manually specify the language in settings.
 
@@ -31,8 +27,6 @@ Repeated OCR results open as tabs in one OCR window; QR/barcode results use thei
 ### OCR Result Window
 After recognition, the OCR Result window displays:
 - Extracted text in an editable text box
-- Confidence score for the recognition
-- Detected language
 - Options to copy, translate, or search
 - A scan-line animation while processing (the selection stays visible; slower OCR runs add no extra delay)
 
@@ -45,7 +39,7 @@ CyberSnap supports two translation services:
 
 | Provider | Description |
 |---|---|
-| **Google Translate** | High-quality translation via Google Translate API |
+| **Google Translate** | Translation via the Google Translate API, using your own API key from Settings → OCR |
 | **MyMemory** | Free web-based translation service |
 
 ### Using Translation
@@ -61,7 +55,6 @@ CyberSnap supports two translation services:
 | **Default provider** | Google Translate or MyMemory |
 | **Source language** | Auto-detect or manual selection |
 | **Target language** | Your preferred output language |
-| **Auto-translate** | Automatically translate after OCR |
 
 ---
 
@@ -71,12 +64,11 @@ CyberSnap indexes all OCR-extracted text in a local SQLite database, enabling fu
 
 ### Search Features
 - **Search by content** — Find captures containing specific text
-- **Search by metadata** — Filter by date, source, or capture type
-- **Search sources** — Configure which content to index:
-  - OCR text
-  - Barcode/QR content
+- **Filter by category** — Switch between the Gallery's category views (All, Images, Videos & GIFs, Text, Colors, Codes)
+- **Search sources** — Choose what the search bar looks at:
   - File names
-  - Custom tags
+  - OCR text
+  - An optional exact-match toggle
 
 ### Using Search
 1. Open the Gallery (via hotkey or tray menu)

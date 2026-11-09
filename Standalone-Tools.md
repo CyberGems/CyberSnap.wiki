@@ -104,8 +104,8 @@ Extracts text from any screen region without taking a screenshot first. Full doc
 ### How to Use
 1. Trigger OCR (via its configured hotkey, tray, widget, or capture overlay)
 2. A dimmed screenshot overlay appears; drag a rectangle around the text (smart window detection can suggest the region)
-3. Tesseract extracts the text in the background with a scan-line animation; the selection stays visible while processing
-4. The result opens in the **OCR Result window**: editable text, confidence score, detected language, and copy / translate / search actions
+3. Windows OCR extracts the text in the background with a scan-line animation; the selection stays visible while processing
+4. The result opens in the **OCR Result window**: editable text and copy / translate / search actions
 
 ### Notes
 - The overlay context menu, OCR result footer, and Settings share the independent `OcrAutoCopyToClipboard` preference. Other result types keep their own auto-copy choices. Turning auto-copy off enables the OCR result window.
@@ -160,4 +160,4 @@ References are temporary: opening one does not automatically save it in Gallery,
 | **Ruler: context menu** | Settings → Tools → Ruler | Right-click shows menu vs. exits |
 | **OCR: auto-copy** | Overlay context menu + Settings | Copy recognized text automatically |
 
-During capture, `Tab` / `Shift+Tab` navigates visible toolbar buttons and `Space` or `Enter` activates the focused button. Annotation shortcuts and confirmation controls retain their stage-specific roles.
+During capture, `Tab` / `Shift+Tab` navigates visible toolbar buttons and `Space` activates the focused button, while `Enter` confirms the capture. Annotation shortcuts and confirmation controls retain their stage-specific roles.

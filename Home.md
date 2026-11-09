@@ -20,7 +20,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 | **Annotation** | Multi-tab editor with shapes, text, rotation, Cut Out, rulers, colors, frames |
 | **Recording** | MP4 and GIF recording with draggable full/mini bar, pause, live size meter, tabbed trimming at actual size |
 | **Preview** | Multi-tab capture preview with per-tab zoom, context menus, and single-tab auto-close |
-| **OCR** | Multilingual text extraction via Tesseract, with scan animation and tabbed results |
+| **OCR** | Multilingual text extraction using Windows OCR, with scan animation and tabbed results |
 | **Translation** | Integrated translation for OCR-extracted text |
 | **Gallery** | Local history with full-text search across OCR content |
 | **Backups** | Scheduled settings and achievement backups with configurable retention, integrity checks, and recovery copies |

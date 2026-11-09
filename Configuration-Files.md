@@ -12,13 +12,13 @@ CyberSnap stores all configuration, gallery data, and diagnostics in local files
 |---|---|
 | **Settings** | `%APPDATA%\CyberSnap\settings.json` |
 | **Automatic backups** | `%APPDATA%\CyberSnap\backups\` by default, or the custom folder selected in Backup & Data |
-| **Gallery store** | `%APPDATA%\CyberSnap\gallery\gallery.db` (+ `index.json`, `ocr_index.json`, `color_index.json`, `cache\thumbs`, `cache\video-thumbs`) |
+| **Gallery store** | `%APPDATA%\CyberSnap\gallery\gallery.db` (SQLite; `cache\thumbs`, `cache\video-thumbs`) |
 | **Image search index** | `%APPDATA%\CyberSnap\history\image_search_index.db` (+ `.json`) |
 | **Capture images** | `%USERPROFILE%\Pictures\CyberSnap\` (configurable; `Videos\` and `GIFs\` subfolders for recordings) |
 | **Logs** | `%APPDATA%\CyberSnap\logs\CyberSnap-YYYYMMDD.log` |
-| **ffmpeg** | `%APPDATA%\CyberSnap\ffmpeg.exe` (downloaded for video thumbnails) |
+| **ffmpeg** | `%APPDATA%\CyberSnap\ffmpeg.exe` (optional user-provided fallback location) |
 
-Legacy locations (`%Pictures%\CyberSnap History`, `%APPDATA%\CyberSnap\history\history.db`) are migrated **from** automatically and never created again.
+Legacy locations (`%Pictures%\CyberSnap History`, `%APPDATA%\CyberSnap\history\history.db`) and legacy JSON indexes (`index.json`, `ocr_index.json`, `color_index.json`) are migrated **from** automatically and never created again.
 
 ---
 
@@ -57,11 +57,11 @@ Each result type has its own setting. Changing one leaves the other five unchang
 
 ## Gallery Store
 
-**Files:** `gallery\gallery.db` + JSON indexes (not SQLite: there is no `history.db` and no `captures`/`ocr_results`/`barcodes` tables).
+**Files:** `gallery\gallery.db` (SQLite, via `Microsoft.Data.Sqlite`) plus thumbnail caches under `cache\`. Current installs have no `history.db`.
 
 Contains:
 - Capture metadata (date, source, dimensions, file path) for images, GIFs, and videos
-- OCR-extracted text, barcode/QR results, picked colors (separate JSON indexes)
+- OCR-extracted text, barcode/QR results, picked colors (SQLite tables `ocr_entries`, `code_entries`, `color_entries`)
 - FFmpeg video thumbnails under `cache\`
 
 Capture **files** themselves live only in the configured save folder, never inside the store.

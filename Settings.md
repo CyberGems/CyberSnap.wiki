@@ -41,7 +41,7 @@ Global capture/recording actions and **Tools** have click-to-assign controls, pe
 
 Only **Area Capture** (`Alt+Shift+A`) has a factory global shortcut. Other global actions are unassigned to avoid reserving keys used by other apps. Global assignments require modifiers except `PrintScreen`; conflicts are reported.
 
-Annotation shortcuts in the capture confirmation and Editor have their own groups and remain local to those stages. During capture, `Tab` / `Shift+Tab` navigates visible toolbar buttons; `Space` or `Enter` activates the focused button. Confirmation controls, including `R` to retry and `P` to toggle Preview, keep their existing roles. Editor shortcut cards keep a readable width even when Settings is maximized.
+Annotation shortcuts in the capture confirmation and Editor have their own groups and remain local to those stages. During capture, `Tab` / `Shift+Tab` navigates visible toolbar buttons; `Space` activates the focused button, while `Enter` confirms the capture. Confirmation controls, including `R` to retry and `P` to toggle Preview, keep their existing roles. Editor shortcut cards keep a readable width even when Settings is maximized.
 
 ---
 

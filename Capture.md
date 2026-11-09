@@ -76,7 +76,7 @@ The **Capture Widget** is a floating, always-available button on your screen tha
 
 The toolbar includes OCR, Color Picker, QR, Ruler, Zoom, and Pin. Tooltips show a brief explanation and the tool's configured global shortcut, if assigned. There is no separate O/C/Q/R launcher shortcut set. Hovering capture/recording mode buttons opens their flyouts.
 
-`Tab` / `Shift+Tab` moves through visible toolbar buttons; `Space` or `Enter` activates the focused button. Annotation and confirmation controls keep their existing roles.
+`Tab` / `Shift+Tab` moves through visible toolbar buttons; `Space` activates the focused button, while `Enter` confirms the capture. Annotation and confirmation controls keep their existing roles.
 
 For enlarged captures, launch [Zoom](Standalone-Tools#zoom), frame the view with mouse panning and wheel zoom, then press `C` for a region or `Enter` for the complete view. The normal confirmation and annotation stage follows. Canceling returns to the same Zoom view; completing follows your usual capture preferences, including optional Preview.
 

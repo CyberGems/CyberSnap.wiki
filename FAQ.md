@@ -13,7 +13,7 @@ CyberSnap is a screen capture and annotation suite for Windows with vector tools
 Yes. CyberSnap is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberSnap#%EF%B8%8F-donate).
 
 ### What Windows versions are supported?
-Windows 10 (build 19041) or later, including Windows 11. x64, x86, and ARM64 architectures are supported.
+Windows 10 (build 19041) or later, including Windows 11. The published installer and portable ZIP are x64; x86 and ARM64 are declared build targets only.
 
 ### How much disk space does CyberSnap need?
 The application itself requires approximately 100 MB. Capture history and images require additional space based on your usage. You can configure retention limits.
@@ -68,7 +68,7 @@ Yes. Open any image file with CyberSnap:
 ## OCR & Translation
 
 ### What languages does OCR support?
-CyberSnap uses Tesseract OCR, which supports 100+ languages. The language is auto-detected from your Windows display language.
+CyberSnap uses the Windows OCR engine and the recognizer languages installed on your system. The language is picked automatically from your Windows display language, or you can set it manually in Settings.
 
 ### How accurate is OCR?
 Accuracy depends on image quality. For best results:

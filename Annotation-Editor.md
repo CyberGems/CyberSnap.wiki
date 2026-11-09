@@ -361,7 +361,7 @@ Removes horizontal or vertical strips from the image:
 | **Zoom percentage** | Click to cycle presets |
 
 ### Zoom Range
-- **Minimum:** 20%
+- **Minimum:** 10%
 - **Maximum:** 800%
 - **Step:** 1.15× per click or mouse wheel notch
 
@@ -474,7 +474,7 @@ Right-click on canvas deselects the current tool back to Move and shows "Tool de
 
 ### Right Side
 - **Coordinates display** — X, Y in image space
-- **Zoom controls** — Slider (20–800%), percentage label, reset, fit
+- **Zoom controls** — Slider (10–800%), percentage label, reset, fit
 - **Toggle switches** — Auto-fit on load, pan mode lock
 
 ---
@@ -508,7 +508,7 @@ When the editor opens with a blank canvas:
 - Icon: Picture frame with mountain artwork, spark badge
 - Title: "Drop an image or project"
 - Hint: "Double-click · drag and drop"
-- 4 action chips: **New canvas**, **Open**, **Paste**, **Capture**
+- 5 action chips: **New canvas**, **Open**, **Paste**, **Capture**, **Quick Start**
 - Drag-over state with highlighted border
 
 ---

@@ -1,6 +1,6 @@
 # Gallery
 
-The **Gallery** window is the searchable home for everything CyberSnap keeps: screenshots, **MP4 recordings, GIF recordings**, OCR results, barcode scans, and picked colors. It can be opened independently of the Editor. Underneath it sits the History store (`history.db`).
+The **Gallery** window is the searchable home for everything CyberSnap keeps: screenshots, **MP4 recordings, GIF recordings**, OCR results, barcode scans, and picked colors. It can be opened independently of the Editor. Underneath it sits the SQLite Gallery store (`gallery.db`).
 
 ---
 
@@ -58,19 +58,18 @@ See [Screen Recording](Screen-Recording) for capture and trimming.
 ## Search
 
 ### Full-Text Search
-Search across all indexed content:
+The image search index covers:
 - OCR-extracted text
-- Barcode/QR content
-- File names and paths
-- Custom metadata
+- File names
 
 ### Filter Options
 | Filter | Description |
 |---|---|
-| **Date range** | Today, yesterday, last 7/30/90 days, custom |
-| **Type** | Screenshots, videos & GIFs, OCR, barcodes, colors |
-| **Source** | Capture mode used |
-| **Size** | File size range |
+| **Category** | All, Images, Videos & GIFs, Text, Colors, Codes |
+| **Search sources** | File names and OCR text, with an optional exact-match toggle |
+| **Search results** | Matching captures only; the status line shows match and size counts |
+
+Retention (1 day / 7 days / 30 days / 3 months) and capture-count limits are configured in Settings → Gallery, not as Gallery filters.
 
 ---
 
@@ -112,8 +111,10 @@ Configure retention in **Settings → Gallery** (retention lives only there; the
 ## Data Storage
 
 All gallery data is stored locally (always under roaming AppData: there is no portable layout):
-- **Store:** `%APPDATA%\CyberSnap\gallery\gallery.db` (+ JSON indexes, thumbnail caches)
+- **Store:** `%APPDATA%\CyberSnap\gallery\gallery.db` (SQLite, with thumbnail caches under `cache\`)
 - **Images/recordings:** the configured captures folder (`%USERPROFILE%\Pictures\CyberSnap\`, with `Videos\` / `GIFs\` subfolders)
 - **Search index:** full-text index for fast queries
+
+Legacy JSON indexes (`index.json`, `ocr_index.json`, `color_index.json`) are migration sources only, not the active store.
 
 No data is sent to external servers unless you explicitly upload a capture. Details: [Configuration Files](Configuration-Files).
