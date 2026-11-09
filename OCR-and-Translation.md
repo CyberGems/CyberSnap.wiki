@@ -1,3 +1,5 @@
+**English** · [Español](OCR-and-Translation-es)
+
 # OCR & Translation
 
 CyberSnap includes multilingual OCR (Optical Character Recognition) powered by the Windows OCR engine, with integrated translation support. Extract text from any image and translate it to your preferred language.

@@ -1,3 +1,5 @@
+**English** · [Español](Standalone-Tools-es)
+
 # Tools
 
 CyberSnap includes **OCR**, **Color Picker**, **QR & Barcodes**, **Ruler**, **Zoom**, and **Pin to Screen**. Launch them from the tray, widget, capture bar, or a configurable global shortcut. Each tool has one shortcut assignment under Settings → Hotkeys → Tools, unassigned by default; the capture bar shows that same assignment.

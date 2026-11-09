@@ -1,3 +1,5 @@
+**English** · [Español](Screen-Recording-es)
+
 # Screen Recording
 
 CyberSnap can record your screen to **MP4** (video) or **GIF** (animated image) format. A built-in video trimmer allows you to cut recordings after capture.

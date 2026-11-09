@@ -1,3 +1,5 @@
+**English** · [Español](Capture-Preview-es)
+
 # Capture Preview
 
 The Capture Preview is a non-modal dialog that appears after taking a screenshot (when enabled). It provides a quick overview of your capture with actions, zoom controls, and an auto-close countdown.

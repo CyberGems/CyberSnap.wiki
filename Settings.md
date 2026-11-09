@@ -1,3 +1,5 @@
+**English** · [Español](Settings-es)
+
 # Settings
 
 CyberSnap's Settings window has **12 tabs**: General, Capture, Video & GIF, Tools, Notifications, Sounds, Hotkeys, Widget, Editor, Gallery, Uploads, and Backup & Data. There is **no** Appearance tab (theme/scale/language live under General → Interface) and **no** Achievements section (celebrations are a toggle in the Notifications tab; achievements open in a separate window that shows their start date and lets you reset progress for a new period).

@@ -1,3 +1,5 @@
+**English** · [Español](System-Tray-es)
+
 # System Tray
 
 CyberSnap has no main window, it lives in the system tray and provides quick access to all features from there.

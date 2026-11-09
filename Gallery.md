@@ -1,3 +1,5 @@
+**English** · [Español](Gallery-es)
+
 # Gallery
 
 The **Gallery** window is the searchable home for everything CyberSnap keeps: screenshots, **MP4 recordings, GIF recordings**, OCR results, barcode scans, and picked colors. It can be opened independently of the Editor. Underneath it sits the SQLite Gallery store (`gallery.db`).

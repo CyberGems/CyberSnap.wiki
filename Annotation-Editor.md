@@ -1,3 +1,5 @@
+**English** · [Español](Annotation-Editor-es)
+
 # Annotation Editor
 
 The Annotation Editor is a full-featured image editor that opens after each capture (configurable) or can be launched independently. It provides 17 drawing tools, text formatting, color management, undo/redo, and multiple export formats.

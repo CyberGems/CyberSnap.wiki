@@ -1,3 +1,5 @@
+**English** · [Español](Capture-es)
+
 # Capture
 
 CyberSnap offers multiple capture methods to suit any scenario. All capture modes are accessible via hotkeys, the floating Capture Widget, or the system tray context menu.

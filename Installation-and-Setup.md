@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation & Setup
 
 This guide covers installing CyberSnap, first-run configuration, and keeping it up to date.

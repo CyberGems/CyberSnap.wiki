@@ -1,3 +1,5 @@
+**English** · [Español](Upload-and-Share-es)
+
 # Upload & Share
 
 CyberSnap uploads captures to **4 provider families** (FTP, SFTP, S3-compatible, and Webhook share one *Custom destination* slot; ImgBB, Imgur, and CyberSnap Share have their own). User secrets are DPAPI-encrypted inside `settings.json` (see [Configuration Files](Configuration-Files)).

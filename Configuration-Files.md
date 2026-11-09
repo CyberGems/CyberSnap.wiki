@@ -1,3 +1,5 @@
+**English** · [Español](Configuration-Files-es)
+
 # Configuration Files
 
 CyberSnap stores all configuration, gallery data, and diagnostics in local files. This document describes the real locations, verified against the implementation.

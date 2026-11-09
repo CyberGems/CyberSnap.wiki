@@ -1,3 +1,5 @@
+**English** · [Español](Notifications-es)
+
 # Notifications
 
 CyberSnap uses toast notifications to keep you informed about events and actions without interrupting your workflow. Notifications appear as non-intrusive popups on your screen.

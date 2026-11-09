@@ -1,3 +1,5 @@
+**English** · [Español](Home-es)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/CyberGems/CyberSnap/main/src/CyberSnap/Assets/CyberSnap_square.png" width="120" alt="CyberSnap logo" />
 </p>
