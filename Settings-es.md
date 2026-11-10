@@ -8,6 +8,8 @@ Todos los menús **Más** de la barra de título incluyen también un submenú *
 
 ---
 
+Configuración se abre centrada en el monitor desde el que la solicitaste. Haz clic en el título de la ventana para abrir Acerca de.
+
 ## General
 
 ### Interfaz

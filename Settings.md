@@ -8,6 +8,8 @@ Every title-bar **More** menu also carries a **Help** submenu with the contextua
 
 ---
 
+Settings opens centered on the monitor where you requested it. Click the window title to open About.
+
 ## General
 
 ### Interface

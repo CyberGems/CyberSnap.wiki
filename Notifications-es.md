@@ -23,7 +23,7 @@ Todas las opciones de notificaciones y sonidos están en **Configuración → pe
 ### Notificaciones de sistema
 | Evento | Contenido | Acciones |
 |---|---|---|
-| **Actualización disponible** | Número de la nueva versión con un vistazo a las notas de la versión | Abre la sección de actualización de Acerca de: Ver release, Descargar, Omitir esta versión |
+| **Actualización disponible** | Número de la nueva versión con un vistazo a las notas de la versión | Abre la sección de actualización de Acerca de: Ver release, Omitir esta versión, Actualizar ahora |
 | **Logro desbloqueado** | Nombre y descripción del logro (las celebraciones se encolan para aparecer después de la notificación actual en lugar de reemplazarla) | Ver logros |
 | **Conflicto de atajo** | Atajo en conflicto y aplicación | Resolver, Ignorar |
 | **Límite de almacenamiento alcanzado** | Uso actual y límite | Abrir configuración, Borrar historial |
@@ -50,8 +50,10 @@ Todas las opciones de notificaciones y sonidos están en **Configuración → pe
 ### Ubicación
 | Ajuste | Descripción |
 |---|---|
-| **Posición** | Esquina/borde de la pantalla: TopLeft, TopRight (el valor predeterminado es **TopCenter**), BottomLeft, BottomRight, BottomCenter, Left, Right |
+| **Posición** | Esquina/borde de la pantalla: TopLeft, **TopCenter** (predeterminado), TopRight, BottomLeft, BottomCenter, BottomRight, Left, Right |
 | **Monitor** | **Auto/Follow** (por defecto, `-1`) o un índice de monitor fijo |
+
+El primer aviso ya respeta la posición configurada en el monitor elegido, incluso si Windows aplica una escala distinta en cada pantalla.
 
 ### Temporización
 | Ajuste | Descripción |
@@ -80,8 +82,8 @@ Las notificaciones muestran botones de acción contextuales según su tipo (noti
 La notificación de actualización es silenciosa, permanece en pantalla 14 s y nunca descarga nada por sí sola. Al hacer clic en ella se abre la sección de actualización de la ventana Acerca de con un vistazo a las notas de la versión y tres acciones:
 
 - **Ver release** — abre la página de la release en GitHub
-- **Actualizar ahora** — descarga el instalador con progreso en línea y luego lo inicia
-- **Omitir esta versión** — silencia esa release: sin más notificaciones, insignia del widget ni LED de la bandeja hasta que aparezca una versión más nueva
+- **Omitir esta versión** silencia el aviso, la insignia del widget y el LED de la bandeja hasta que aparezca una versión más nueva.
+- **Actualizar ahora** descarga el instalador con el progreso en pantalla y luego lo inicia.
 
 La comprobación manual desde Acerca de siempre informa, y la descarga reactiva las notificaciones.
 

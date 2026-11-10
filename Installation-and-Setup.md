@@ -76,7 +76,7 @@ Re-running the wizard never wipes settings made outside of it.
 CyberSnap checks the GitHub releases feed once shortly after startup (toggle: `AutoCheckForUpdates`, on by default):
 
 1. When an update is available, a silent toast notification appears (14 s) with a changelog peek
-2. Clicking the toast opens the About window update section: changelog peek plus **View Release** (release page), **Update Now** (asks for confirmation, then downloads with progress), and **Skip this version**
+2. Clicking the toast opens the update section in About. The actions align to the right in this order: **View Release**, **Skip this version**, and **Update Now**.
 3. Downloading fetches the installer asset with progress; installing asks for confirmation again before CyberSnap exits so it can be replaced
 4. **Skip this version** silences that release (no toast, widget badge, or tray LED) until a newer version appears; checking manually from About always reports
 
@@ -118,7 +118,8 @@ Image files get no shell integration. To edit an outside image:
 
 ### Standard Uninstall
 1. Windows Settings → Apps → Installed Apps
-2. Find CyberSnap → **Uninstall**, or run `CyberSnap.exe --uninstall`. Both use the registered Inno Setup uninstaller for an installed copy; no administrator elevation is required for the per-user installation.
+2. Find CyberSnap → **Uninstall**, or run `CyberSnap.exe --uninstall`. Both use the registered Inno Setup uninstaller for the current user.
+3. If CyberSnap is still running, choose **Exit** from the tray icon menu, then click **Retry**. The uninstaller waits for the app to close before removing files.
 
 ### What Gets Removed
 - Installed program files and installation directory

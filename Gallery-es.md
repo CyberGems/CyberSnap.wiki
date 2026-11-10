@@ -2,7 +2,7 @@
 
 # Galería
 
-La ventana **Galería** es el hogar con búsqueda de todo lo que conserva CyberSnap: capturas, **grabaciones MP4, grabaciones GIF**, resultados de OCR, escaneos de códigos de barras y colores elegidos. Puede abrirse independientemente del Editor. Debajo se encuentra el almacén SQLite de la Galería (`gallery.db`).
+La ventana **Galería** es el hogar con búsqueda de todo lo que conserva CyberSnap: capturas, **grabaciones MP4, grabaciones GIF**, resultados de OCR, escaneos de códigos de barras y colores elegidos. Puede abrirse independientemente del Editor. Se centra en el monitor desde el que la abriste, incluso si mueves el puntero durante la carga. Debajo se encuentra el almacén SQLite de la Galería (`gallery.db`).
 
 ---
 

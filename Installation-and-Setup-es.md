@@ -76,7 +76,7 @@ Volver a ejecutar el asistente nunca borra los ajustes hechos fuera de él.
 CyberSnap comprueba el feed de releases de GitHub una vez poco después del inicio (interruptor: `AutoCheckForUpdates`, activado por defecto):
 
 1. Cuando hay una actualización disponible, aparece una notificación silenciosa (14 s) con un vistazo a las notas de la versión
-2. Al hacer clic en la notificación se abre la sección de actualización de la ventana Acerca de: un vistazo a las notas de la versión más **Ver release** (página de la release), **Actualizar ahora** (pide confirmación y luego descarga con progreso) y **Omitir esta versión**
+2. Al hacer clic en la notificación se abre la sección de actualización de Acerca de. Las acciones se alinean a la derecha en este orden: **Ver release**, **Omitir esta versión** y **Actualizar ahora**.
 3. La descarga obtiene el instalador con indicador de progreso; la instalación pide confirmación de nuevo antes de que CyberSnap se cierre para poder reemplazarlo
 4. **Omitir esta versión** silencia esa release (sin notificación, insignia del widget ni LED de la bandeja) hasta que aparezca una versión más nueva; la comprobación manual desde Acerca de siempre informa
 
@@ -118,7 +118,8 @@ Los archivos de imagen no tienen integración con el shell. Para editar una imag
 
 ### Desinstalación estándar
 1. Configuración de Windows → Aplicaciones → Aplicaciones instaladas
-2. Busca CyberSnap → **Desinstalar**, o ejecuta `CyberSnap.exe --uninstall`. Ambas usan el desinstalador de Inno Setup registrado para una copia instalada; no se requiere elevación de administrador para la instalación por usuario.
+2. Busca CyberSnap → **Desinstalar**, o ejecuta `CyberSnap.exe --uninstall`. Ambas opciones usan el desinstalador de Inno Setup registrado para el usuario actual.
+3. Si CyberSnap sigue abierto, elige **Salir** en el menú del icono de la bandeja y haz clic en **Reintentar**. El desinstalador espera a que se cierre la app antes de eliminar archivos.
 
 ### Qué se elimina
 - Archivos del programa instalados y directorio de instalación

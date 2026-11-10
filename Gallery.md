@@ -2,7 +2,7 @@
 
 # Gallery
 
-The **Gallery** window is the searchable home for everything CyberSnap keeps: screenshots, **MP4 recordings, GIF recordings**, OCR results, barcode scans, and picked colors. It can be opened independently of the Editor. Underneath it sits the SQLite Gallery store (`gallery.db`).
+The **Gallery** window is the searchable home for everything CyberSnap keeps: screenshots, **MP4 recordings, GIF recordings**, OCR results, barcode scans, and picked colors. It can be opened independently of the Editor. It opens centered on the monitor from which you requested it, even if the pointer moves while the Gallery loads. Underneath it sits the SQLite Gallery store (`gallery.db`).
 
 ---
 

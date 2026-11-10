@@ -23,7 +23,7 @@ All toast and sound options live in **Settings → Notifications tab** (toast be
 ### System Notifications
 | Event | Content | Actions |
 |---|---|---|
-| **Update available** | New version number with changelog peek | Opens the About update section: View Release, Download, Skip this version |
+| **Update available** | New version number with changelog peek | Opens the About update section: View Release, Skip this version, Update Now |
 | **Achievement unlocked** | Achievement name and description (celebrations queue so they follow the current toast instead of replacing it) | View achievements |
 | **Hotkey conflict** | Conflicting hotkey and application | Resolve, Ignore |
 | **Storage limit reached** | Current usage and limit | Open settings, Clear history |
@@ -50,8 +50,10 @@ All toast and sound options live in **Settings → Notifications tab** (toast be
 ### Placement
 | Setting | Description |
 |---|---|
-| **Position** | Screen corner/edge: TopLeft, TopRight (default is **TopCenter**), BottomLeft, BottomRight, BottomCenter, Left, Right |
+| **Position** | Screen corner/edge: TopLeft, **TopCenter** (default), TopRight, BottomLeft, BottomCenter, BottomRight, Left, Right |
 | **Monitor** | **Auto/Follow** (default, `-1`) or a fixed monitor index |
+
+The first notification already uses the configured position on the target monitor, including when Windows uses a different scale on each display.
 
 ### Timing
 | Setting | Description |
@@ -80,8 +82,8 @@ Toasts show contextual action buttons depending on their kind (capture toasts: S
 The update toast is silent, stays on screen for 14 s, and never downloads anything by itself. Clicking it opens the About window update section with a changelog peek and three actions:
 
 - **View Release** — opens the GitHub release page
-- **Update Now** — downloads the installer with inline progress, then launches it
-- **Skip this version** — silences that release: no further toast, widget badge, or tray LED until a newer version appears
+- **Skip this version** silences the toast, widget badge, and tray LED until a newer version appears.
+- **Update Now** downloads the installer with inline progress and then launches it.
 
 Checking manually from About always reports, and downloading re-arms notifications.
 
