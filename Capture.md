@@ -54,23 +54,7 @@ Re-captures the exact same region as your previous capture. Useful for:
 
 ## Capture Widget
 
-The **Capture Widget** is a floating, always-available button on your screen that provides one-click access to all capture modes.
-
-### Features
-- **Dockable** — Snap to any screen edge
-- **Primary capture tile**: a larger clickable area with a tray-style hover surface and more space above and below the capture mark.
-- **Always on top** — Stays visible above other windows
-- **Hover activation** — Shows full menu on hover (configurable delay)
-- **Multi-monitor support**: choose **Follow active monitor** (default), **Follow cursor**, or a fixed display. Follow cursor switches displays when the pointer crosses to another screen, without an extra click or a keyboard-focus change. Following pauses while you use the panel, open its menus or drag the widget. The choice is remembered and synchronized with Settings; placement preserves the selected edge and offset at each display's DPI.
-- **Customizable appearance** — Adjust size and position in settings
-- **3×3 action grid**: Scrolling / MP4 / GIF, OCR / Color Picker / QR, Ruler / Zoom / Pin, with a separator between capture actions and tools. Two-line tooltips explain each action and stay above the widget.
-- **Grouped More menu**: configure clipboard and result-window delivery per mode, with independent image/MP4/GIF cursor switches, scrolling-capture preview, and MP4/GIF Trimmer preferences. The menu stays synchronized with Settings and open tools.
-
-### Configuration
-- Show/hide the widget
-- Set dock edge (top, bottom, left, right)
-- Choose target monitor
-- Adjust hover delay
+The floating widget docks to a screen edge and expands on hover. It offers quick access to capture, recording, tools, Gallery, and Editor. See the [Capture Widget guide](Capture-Widget) for section visibility, monitor following, and fullscreen behavior.
 
 ---
 

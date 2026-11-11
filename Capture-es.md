@@ -54,23 +54,7 @@ Vuelve a capturar exactamente la misma región que tu captura anterior. Útil pa
 
 ## Widget de captura
 
-El **Widget de captura** es un botón flotante siempre disponible en tu pantalla que ofrece acceso con un clic a todos los modos de captura.
-
-### Funciones
-- **Acoplable** — Se acopla a cualquier borde de la pantalla
-- **Mosaico principal de captura**: un área clicable más grande con una superficie al pasar el mouse como la de la bandeja del sistema y más espacio por encima y por debajo de la marca de captura.
-- **Siempre visible** — Permanece visible sobre otras ventanas
-- **Activación al pasar el mouse** — Muestra el menú completo al pasar el mouse (retardo configurable)
-- **Compatibilidad con varios monitores**: elige **Seguir monitor activo** (predeterminado), **Seguir cursor** o una pantalla fija. Seguir cursor cambia de pantalla cuando el puntero pasa a otro monitor, sin un clic adicional ni un cambio de foco de teclado. El seguimiento se pausa mientras usas el panel, abres sus menús o arrastras el widget. La elección se recuerda y se sincroniza con Configuración; la posición conserva el borde y el desplazamiento seleccionados al DPI de cada pantalla.
-- **Apariencia personalizable** — Ajusta el tamaño y la posición en la configuración
-- **Cuadrícula de acciones 3×3**: Captura con desplazamiento / MP4 / GIF, OCR / Selector de color / QR, Regla / Zoom / Fijar en pantalla (Pin), con un separador entre las acciones de captura y las herramientas. Los tooltips de dos líneas explican cada acción y permanecen por encima del widget.
-- **Menú Más agrupado**: configura por modo la entrega al portapapeles y a la ventana de resultados, con interruptores de cursor independientes para imagen/MP4/GIF, vista previa de captura con desplazamiento y preferencias del Recortador para MP4/GIF. El menú se mantiene sincronizado con Configuración y con las herramientas abiertas.
-
-### Configuración
-- Mostrar/ocultar el widget
-- Elegir el borde de acople (arriba, abajo, izquierda, derecha)
-- Elegir el monitor de destino
-- Ajustar el retardo al pasar el mouse
+El widget flotante se acopla a un borde de la pantalla y se expande al pasar el puntero. Ofrece acceso rápido a capturas, grabación, herramientas, Galería y Editor. Consulta la [guía del widget de captura](Capture-Widget-es) para configurar las secciones visibles, el seguimiento de monitores y el comportamiento a pantalla completa.
 
 ---
 
