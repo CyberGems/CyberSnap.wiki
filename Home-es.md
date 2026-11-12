@@ -48,6 +48,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberSnap.
 
 ### Funciones principales
 - [Captura](Capture): todos los modos de captura (área, ventana, pantalla completa, desplazamiento, widget)
+- [Widget de captura](Capture-Widget-es): modos de captura, secciones visibles y seguimiento de monitores
 - [Vista previa](Capture-Preview): diálogo de vista previa con zoom, acciones y cierre automático
 - [Editor de anotaciones](Annotation-Editor): edita y anota capturas
 - [Grabación de pantalla](Screen-Recording): graba en MP4 o GIF con recorte

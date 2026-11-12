@@ -8,6 +8,7 @@
 - [How Do You Use CyberSnap?](How-Do-You-Use)
 
 - [Capture](Capture)
+- [Capture Widget](Capture-Widget)
 - [Capture Preview](Capture-Preview)
 - [Annotation Editor](Annotation-Editor)
 - [Screen Recording](Screen-Recording)

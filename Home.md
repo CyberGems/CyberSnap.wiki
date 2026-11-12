@@ -48,6 +48,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 
 ### Core Features
 - [Capture](Capture): All capture modes (area, window, full screen, scroll, widget)
+- [Capture Widget](Capture-Widget): Capture modes, section visibility, and monitor following
 - [Capture Preview](Capture-Preview): Preview dialog with zoom, actions, auto-close
 - [Annotation Editor](Annotation-Editor): Edit and annotate screenshots
 - [Screen Recording](Screen-Recording): Record to MP4 or GIF with trimming
