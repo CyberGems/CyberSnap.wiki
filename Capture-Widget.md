@@ -29,6 +29,6 @@ To remove the edge tab, choose **More → Widget → Disable Widget**. Enable it
 
 The capture and tool submenus contain per-mode preferences. Choose which results to copy or show, whether to capture the cursor for images, MP4, or GIF, and whether to open the trimmer after recording. The exact choices depend on the mode.
 
-**More** also opens **Achievements**, **Configuration** (the widget settings), and **Help**. Click the widget name in the header to open **About CyberSnap**.
+**More** also opens [**Achievements...**](Achievements), **Configuration** (the widget settings), and **Help**. Click the widget name in the header to open **About CyberSnap**.
 
 See [Capture](Capture) for capture workflows and [System Tray](System-Tray) for the tray panel.

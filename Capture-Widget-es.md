@@ -29,6 +29,6 @@ Para quitar la pestaña del borde, elige **Más → Widget → Desactivar Widget
 
 Los submenús de captura y herramientas tienen preferencias por modo. Puedes elegir qué resultados se copian o se muestran, si se captura el cursor en imágenes, MP4 o GIF y si se abre el recortador al terminar una grabación. Las opciones dependen del modo.
 
-Desde **Más** también puedes abrir **Logros**, **Configuración** (los ajustes del widget) y **Ayuda**. Pulsa el nombre del widget en el encabezado para abrir **Acerca de CyberSnap**.
+Desde **Más** también puedes abrir [**Logros...**](Achievements-es), **Configuración** (los ajustes del widget) y **Ayuda**. Pulsa el nombre del widget en el encabezado para abrir **Acerca de CyberSnap**.
 
 Consulta [Captura](Capture-es) para ver los flujos de captura y [Bandeja del sistema](System-Tray-es) para conocer el panel de la bandeja.

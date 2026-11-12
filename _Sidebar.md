@@ -13,6 +13,7 @@
 - [Screen Recording](Screen-Recording)
 - [OCR & Translation](OCR-and-Translation)
 - [Gallery](Gallery)
+- [Achievements](Achievements)
 - [Upload & Share](Upload-and-Share)
 - [Tools](Standalone-Tools)
 - [Settings](Settings)

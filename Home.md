@@ -53,6 +53,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 - [Screen Recording](Screen-Recording): Record to MP4 or GIF with trimming
 - [OCR & Translation](OCR-and-Translation): Extract and translate text from images
 - [Gallery](Gallery): Browse, search, and manage captures
+- [Achievements](Achievements) for milestones, streaks, and medals
 - [Upload & Share](Upload-and-Share): Upload to 7 destinations
 
 ### Tools
