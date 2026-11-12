@@ -28,7 +28,7 @@ Graba directamente en formato GIF animado. Ideal para:
 
 1. Inicia la grabación mediante un atajo (MP4 o GIF, atajos independientes), el menú de la bandeja del sistema o el widget
 2. Selecciona la región de grabación en pantalla
-3. Aparece una **barra de grabación** flotante junto a la región con dos fases:
+3. La **barra de grabación** se prepara mientras arrastras y aparece en su posición final junto a la región al soltar. Tiene dos fases:
    - **Listo** — Iniciar, selector de FPS, alternador del recortador, Cancelar
    - **Grabando** — Pausar/Reanudar, Detener, Cancelar, tiempo transcurrido
 4. Haz clic en **Iniciar** y luego en **Detener** cuando termines. La pausa funciona tanto para MP4 como para GIF.

@@ -61,7 +61,7 @@ The preview dialog has a two-column layout that adapts to window width:
 - Manual action buttons in aligned columns, with larger labels
 - Primary close/continue button with countdown ring
 
-On narrow windows, the actions panel moves below the preview and uses four columns. The bottom toolbar wraps to fit. Maximizing and restoring keeps the capture centered while preserving manual zoom.
+On narrow windows, the actions panel moves below the preview and uses four columns. The bottom toolbar wraps to fit. Maximizing and restoring keeps the capture centered while preserving manual zoom. The next Preview window remembers whether you left it maximized.
 
 ---
 
@@ -116,7 +116,7 @@ The bottom toolbar groups zoom and output-scale controls with the checkerboard, 
 
 ### Background color
 
-Toggle the checkerboard to switch between transparency checks and a solid preview background. Open **Solid background and margin** to choose its color with HEX, RGB, HSV, the palette or screen sampling. **Theme default** restores the default color for the current theme. Light and dark theme choices (including grayscale) are remembered separately and shared across tabs and sessions.
+Toggle the checkerboard to switch between transparency checks and a solid preview background. Open **Solid background and margin** to choose its color with HEX, RGB, HSV, the palette or screen sampling. **Theme default** restores the default color for the current theme. Light and dark theme choices (including Gray) are remembered separately and shared across tabs and sessions.
 
 Changing only the display background does not flatten the capture's transparency. The same chosen solid color supplies the exported margin when that effect is enabled.
 
@@ -167,8 +167,8 @@ Perform actions directly from the preview:
 | Button | Shortcut | Action |
 |---|---|---|
 | **Save** | Ctrl+S | Save capture to file |
-| **Save as** | Ctrl+Shift+S | Choose the output file path and format |
-| **Copy** | Ctrl+C | Copy image to clipboard |
+| **Save as** | Ctrl+Shift+S | Choose the path and format. With auto-copy enabled, the saved file is ready to paste into File Explorer |
+| **Copy** | Ctrl+C | Copy the image so you can paste it as pixels or as a file in File Explorer |
 | **Edit** | Ctrl+E | Open in annotation editor |
 | **Open** | Ctrl+O | Open in default viewer |
 | **Print** | Ctrl+P | Print the image |
@@ -294,7 +294,7 @@ Right-click a tab, or right-click the empty tab-bar area, to open the capture me
 | **Copy location / Copy full name** | Copy the saved folder / full file path (only when that capture was saved to disk) |
 | **Open in folder** | Show the saved file in Explorer |
 
-Closing the window `×` with a single tab discards its pending actions; with multiple tabs it asks for confirmation and then commits pending actions for each one.
+Closing the window `×` with a single tab discards its pending actions; with multiple tabs it asks for confirmation and then commits pending actions for each one. When capture notifications are enabled, they share one capture sound for the whole window close.
 
 ### Auto-Close With Tabs
 - The auto-close countdown runs **only with a single tab**

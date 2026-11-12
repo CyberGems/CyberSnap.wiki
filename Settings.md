@@ -16,7 +16,7 @@ Settings opens centered on the monitor where you requested it. Click the window 
 | Setting | Options / Default |
 |---|---|
 | **Language** | Auto (system language) + installed translations; default `auto` |
-| **App theme** | CyberSnap signature dark (default), Dark Grayscale, Light, System (follows Windows) |
+| **App theme** | CyberSnap (default), Gray, Light, System (follows Windows) |
 | **UI scale** | 90% (1.0), 100% (1.1, default), 110% (1.2), 120% (1.3), 130% (1.4) |
 | **Show instruction banners** | On by default |
 | **Animated effects** | On by default |

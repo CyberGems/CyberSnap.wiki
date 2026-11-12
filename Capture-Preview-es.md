@@ -61,7 +61,7 @@ El diálogo de vista previa tiene un diseño de dos columnas que se adapta al an
 - Botones de acción manual en columnas alineadas, con etiquetas más grandes
 - Botón principal de cerrar/continuar con anillo de cuenta regresiva
 
-En ventanas estrechas, el panel de acciones pasa debajo de la vista previa y usa cuatro columnas. La barra inferior se ajusta al ancho. Maximizar y restaurar mantiene la captura centrada y conserva el zoom manual.
+En ventanas estrechas, el panel de acciones pasa debajo de la vista previa y usa cuatro columnas. La barra inferior se ajusta al ancho. Maximizar y restaurar mantiene la captura centrada y conserva el zoom manual. La siguiente ventana de Vista previa recuerda si la dejaste maximizada.
 
 ---
 
@@ -116,7 +116,7 @@ La barra inferior agrupa los controles de zoom y de escala de salida con los bot
 
 ### Color de fondo
 
-Alterna el damero para cambiar entre la cuadrícula de transparencia y un fondo sólido de vista previa. Abre **Fondo sólido y margen** para elegir su color con HEX, RGB, HSV, la paleta o el muestreo de pantalla. **Predeterminado del tema** recupera el color por defecto del tema actual. Las elecciones de los temas claro y oscuro (incluida la escala de grises) se recuerdan por separado y se comparten entre pestañas y sesiones.
+Alterna el damero para cambiar entre la cuadrícula de transparencia y un fondo sólido de vista previa. Abre **Fondo sólido y margen** para elegir su color con HEX, RGB, HSV, la paleta o el muestreo de pantalla. **Predeterminado del tema** recupera el color por defecto del tema actual. Las elecciones de los temas claro y oscuro (incluido Gris) se recuerdan por separado y se comparten entre pestañas y sesiones.
 
 Cambiar solo el fondo de visualización no aplana la transparencia de la captura. El mismo color sólido elegido se usa para el margen exportado cuando ese efecto está activado.
 
@@ -167,8 +167,8 @@ Realiza acciones directamente desde la vista previa:
 | Botón | Atajo | Acción |
 |---|---|---|
 | **Guardar** | Ctrl+S | Guardar la captura en archivo |
-| **Guardar como** | Ctrl+Shift+S | Elegir la ruta y el formato del archivo de salida |
-| **Copiar** | Ctrl+C | Copiar la imagen al portapapeles |
+| **Guardar como** | Ctrl+Shift+S | Elegir la ruta y el formato. Con la autocopia activada, el archivo queda listo para pegar en el Explorador |
+| **Copiar** | Ctrl+C | Copiar para pegar la imagen en otra app o como archivo en el Explorador |
 | **Editar** | Ctrl+E | Abrir en el editor de anotaciones |
 | **Abrir** | Ctrl+O | Abrir en el visor predeterminado |
 | **Imprimir** | Ctrl+P | Imprimir la imagen |
@@ -294,7 +294,7 @@ Haz clic derecho en una pestaña, o en el área vacía de la barra de pestañas,
 | **Copiar ubicación / Copiar nombre completo** | Copiar la carpeta guardada / la ruta completa del archivo (solo cuando esa captura se guardó en disco) |
 | **Abrir en la carpeta** | Mostrar el archivo guardado en el Explorador |
 
-Cerrar la ventana con `×` y una sola pestaña descarta sus acciones pendientes; con varias pestañas pide confirmación y luego confirma las acciones pendientes de cada una.
+Cerrar la ventana con `×` y una sola pestaña descarta sus acciones pendientes; con varias pestañas pide confirmación y luego confirma las acciones pendientes de cada una. Si las notificaciones de captura están activadas, suenan una sola vez por cierre de ventana.
 
 ### Cierre automático con pestañas
 - La cuenta regresiva de cierre automático funciona **solo con una única pestaña**

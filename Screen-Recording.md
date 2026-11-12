@@ -28,7 +28,7 @@ Records directly to animated GIF format. Ideal for:
 
 1. Trigger recording via hotkey (MP4 or GIF, separate hotkeys), tray menu, or widget
 2. Select the recording region on screen
-3. A floating **recording bar** appears next to the region with two phases:
+3. The **recording bar** prepares while you drag and appears in its final position next to the region after you release. It has two phases:
    - **Ready** — Start, FPS selector, trimmer toggle, Cancel
    - **Recording** — Pause/Resume, Stop, Cancel, elapsed time
 4. Click **Start**, then **Stop** when finished. Pause works for both MP4 and GIF.

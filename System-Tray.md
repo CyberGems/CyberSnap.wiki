@@ -51,7 +51,7 @@ Right-click the tray icon to access the full feature set:
 |---|---|
 | **Capture Area** | Start area selection |
 | **Repeat Last Area** | Re-capture previous region |
-| **Active Window** | Capture focused window |
+| **Window** | Capture the app window that was active before the tray menu opened |
 | **Full Screen** | Capture entire desktop |
 | **Scroll Capture** | Start scroll capture |
 

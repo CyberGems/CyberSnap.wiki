@@ -83,7 +83,7 @@ Configura qué ocurre cuando haces clic en una captura de la Galería (Configura
 | Acción | Descripción |
 |---|---|
 | **Abrir en el editor** | Abrir el editor de anotaciones (imágenes) / el Recortador (vídeos y GIFs) |
-| **Copiar al portapapeles** | Copiar la imagen, el vídeo o el GIF al portapapeles |
+| **Copiar al portapapeles** | Copiar la imagen, el vídeo o el GIF. Una imagen también se puede pegar como archivo en el Explorador |
 | **Abrir en el visor predeterminado** | Abrir con tu visor de imágenes / reproductor de vídeo |
 | **Abrir la carpeta contenedora** | Mostrar el archivo en el Explorador |
 | **Subir** | Compartir mediante el proveedor configurado |

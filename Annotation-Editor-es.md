@@ -443,7 +443,7 @@ Guarda el proyecto editable completo:
 | **Metadatos** | Título, Autor, Etiquetas |
 
 ### Copiar al portapapeles
-Renderiza el mapa de bits final y lo copia al portapapeles, incluida la referencia a la ruta del archivo guardado.
+**Copiar imagen** genera la imagen del lienzo actual, incluidos los cambios sin guardar. Pégala como imagen en otra aplicación o como archivo en el Explorador.
 
 ---
 

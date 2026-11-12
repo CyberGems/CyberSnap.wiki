@@ -16,7 +16,7 @@ Configuración se abre centrada en el monitor desde el que la solicitaste. Haz c
 | Ajuste | Opciones / Predeterminado |
 |---|---|
 | **Idioma** | Automático (idioma del sistema) + traducciones instaladas; predeterminado `auto` |
-| **Tema de la app** | Oscuro de firma de CyberSnap (predeterminado), Escala de grises oscura, Claro, Sistema (sigue a Windows) |
+| **Tema de la app** | CyberSnap (predeterminado), Gris, Claro, Sistema (sigue a Windows) |
 | **Escala de la interfaz** | 90% (1.0), 100% (1.1, predeterminado), 110% (1.2), 120% (1.3), 130% (1.4) |
 | **Mostrar banners de instrucciones** | Activado por defecto |
 | **Efectos animados** | Activados por defecto |

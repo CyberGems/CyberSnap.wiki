@@ -443,7 +443,7 @@ Saves the complete editable project:
 | **Metadata** | Title, Author, Tags |
 
 ### Copy to Clipboard
-Renders the final bitmap and copies to clipboard, including saved file path reference.
+**Copy image** renders the current canvas, including unsaved edits. Paste it as an image in another app or as a file in File Explorer.
 
 ---
 

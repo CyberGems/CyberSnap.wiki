@@ -51,7 +51,7 @@ Haz clic derecho en el icono de la bandeja para acceder a todas las funciones:
 |---|---|
 | **Selección de área** | Inicia la selección de área |
 | **Repetir última área** | Vuelve a capturar la región anterior |
-| **Ventana activa** | Captura la ventana enfocada |
+| **Ventana** | Captura la ventana que estaba activa antes de abrir el menú de la bandeja |
 | **Pantalla completa** | Captura todo el escritorio |
 | **Captura con desplazamiento** | Inicia la captura con desplazamiento |
 

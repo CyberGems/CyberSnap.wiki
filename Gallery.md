@@ -83,7 +83,7 @@ Configure what happens when you click a capture in the Gallery (Settings → Gal
 | Action | Description |
 |---|---|
 | **Open in editor** | Launch the annotation editor (images) / trimmer (videos & GIFs) |
-| **Copy to clipboard** | Copy the image, video, or GIF to clipboard |
+| **Copy to clipboard** | Copy the image, video, or GIF to clipboard. An image can also be pasted as a file in File Explorer |
 | **Open in default viewer** | Open with your image viewer / video player |
 | **Open containing folder** | Show the file in Explorer |
 | **Upload** | Share via configured provider |
