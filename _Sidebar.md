@@ -1,6 +1,32 @@
 ## CyberSnap Wiki
 
-**English** · [Español](Home-es)
+[English](Home) · [Español](Home-es)
+
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+**Empieza aquí**
+- [¿Cómo se usa CyberSnap?](How-Do-You-Use-es)
+
+- [Captura](Capture-es)
+- [Widget de captura](Capture-Widget-es)
+- [Vista previa](Capture-Preview-es)
+- [Editor de anotaciones](Annotation-Editor-es)
+- [Grabación de pantalla](Screen-Recording-es)
+- [OCR y traducción](OCR-and-Translation-es)
+- [Galería](Gallery-es)
+- [Logros](Achievements-es)
+- [Subida y compartición](Upload-and-Share-es)
+- [Herramientas](Standalone-Tools-es)
+- [Configuración](Settings-es)
+- [Bandeja del sistema](System-Tray-es)
+- [Notificaciones](Notifications-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Archivos de configuración](Configuration-Files-es)
+- [Preguntas frecuentes](FAQ-es)
+</details>
 
 ### [Home](Home)
 
