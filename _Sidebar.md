@@ -5,9 +5,7 @@
 
 ### [Inicio](Home-es)
 
-**Empieza aquí**
 - [¿Cómo se usa CyberSnap?](How-Do-You-Use-es)
-
 - [Captura](Capture-es)
 - [Widget de captura](Capture-Widget-es)
 - [Vista previa](Capture-Preview-es)
@@ -28,9 +26,7 @@
 
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberSnap?](How-Do-You-Use)
-
 - [Capture](Capture)
 - [Capture Widget](Capture-Widget)
 - [Capture Preview](Capture-Preview)
