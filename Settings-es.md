@@ -274,31 +274,7 @@ Cada tarjeta de proveedor tiene un botón **Probar subida**. Detalles: [Subida y
 
 ### Copias de seguridad automáticas
 
-Respalda **los ajustes y los logros**. No se incluyen las capturas ni las grabaciones, y se excluyen las claves API y las contraseñas.
-
-| Ajuste | Opciones / Predeterminado |
-|---|---|
-| **Activar copias de seguridad automáticas** | Activado por defecto |
-| **Frecuencia de respaldo** | Al iniciar / **Diaria** / Semanal / Mensual |
-| **Copias a conservar** | 1–50, **3** por defecto |
-| **Carpeta de respaldos** | `%APPDATA%\CyberSnap\backups` por defecto; elige una carpeta personalizada o restablece la predeterminada |
-
-Los respaldos se ejecutan mientras CyberSnap está abierto. Un intervalo omitido genera una copia de puesta al día la próxima vez que se abra la app. Un destino personalizado no disponible informa de un error en lugar de escribir en otro sitio silenciosamente.
-
-La tarjeta muestra la hora del último y del próximo respaldo y una acción **Crear copia ahora**. **Copias disponibles** forma parte de la misma tarjeta y lista el nombre, la fecha, el tamaño y las acciones **Restaurar** / **Eliminar** de cada archivo. Usa **Actualizar** para recargar la carpeta.
-
-Los archivos usan marcas de tiempo locales, por ejemplo `CyberSnap-backup-2026-10-20_07-39-11.json`. Las copias creadas en el mismo segundo reciben sufijos cortos como `_2`; los nombres de archivo antiguos siguen siendo compatibles. Los respaldos se escriben de forma atómica y se comprueba su integridad antes de eliminar las copias antiguas verificadas. Las copias dañadas siguen visibles para su inspección y no se pueden restaurar.
-
-Antes de restaurar se crea una copia verificada `CyberSnap-recovery-...json` de los ajustes y logros actuales. La copia de recuperación más reciente se conserva aparte del límite normal de retención. La restauración conserva las credenciales y las preferencias de respaldo actuales.
-
-### Copia de seguridad manual
-
-| Acción | Comportamiento |
-|---|---|
-| **Exportar** | Guarda los ajustes y los logros como `CyberSnap-settings.json`, con las claves API y las contraseñas censuradas |
-| **Importar** | Carga un archivo JSON de ajustes exportado previamente, reemplaza los ajustes y revierte los cambios si falla |
-
-Las copias de seguridad automáticas gestionadas usan un formato de archivo verificado y se restauran con su acción **Restaurar**, en lugar de la acción manual **Importar**.
+Las copias automáticas y manuales están documentadas en [Copias de seguridad](Backup-es).
 
 ### Datos y almacenamiento
 

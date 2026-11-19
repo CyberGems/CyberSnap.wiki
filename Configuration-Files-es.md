@@ -36,9 +36,7 @@ Exportar desde Configuración → Respaldo y Datos → Copia de seguridad manual
 
 ### Copias de seguridad automáticas
 
-Las copias gestionadas contienen los ajustes y los logros, excluyen las credenciales, las capturas y las grabaciones, y llevan una suma de comprobación de integridad. Sus nombres usan la hora local, por ejemplo `CyberSnap-backup-2026-10-20_07-39-11.json`; un sufijo numérico corto gestiona las copias del mismo segundo. Los nombres de respaldo antiguos siguen siendo compatibles.
-
-Antes de restaurar, CyberSnap crea una copia verificada `CyberSnap-recovery-...json`. La copia de recuperación más reciente se conserva aparte del límite normal de retención configurado. Restaura las copias gestionadas desde **Copias de seguridad automáticas → Copias disponibles**. Consulta [Configuración → Respaldo y Datos](Settings#backup--data) para los horarios, la retención y la importación/exportación manual.
+La frecuencia, la retención, la carpeta y las comprobaciones de integridad están documentadas en [Copias de seguridad](Backup-es).
 
 ### Preferencias del portapapeles
 
@@ -107,20 +105,7 @@ Se guardan en `Videos\` (MP4) y `GIFs\` (GIF) dentro de la carpeta de guardado.
 
 ## Respaldar tus datos
 
-Para respaldar todos los datos de CyberSnap:
-1. Cierra CyberSnap
-2. Copia toda la carpeta `%APPDATA%\CyberSnap`
-3. (Opcional) Copia tu carpeta de capturas
-4. Guarda el respaldo en un lugar seguro
-
-Para restaurar:
-1. Cierra CyberSnap
-2. Reemplaza la carpeta con tu respaldo
-3. Inicia CyberSnap
-
-(O usa Configuración → Respaldo y Datos → Exportar/Importar solo para los ajustes + logros; las exportaciones censuran las claves API.)
-
----
+Los ajustes y los logros quedan cubiertos por las copias automáticas y manuales descritas en [Copias de seguridad](Backup-es). Las capturas, las grabaciones y toda la carpeta de datos se respaldan copiando la carpeta de datos de CyberSnap con la aplicación cerrada.
 
 ## Restablecer los datos
 

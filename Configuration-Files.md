@@ -36,9 +36,7 @@ Exporting from Settings → Backup & Data → Manual backup writes `CyberSnap-se
 
 ### Automatic backups
 
-Managed backups contain settings and achievements, exclude credentials, captures, and recordings, and carry an integrity checksum. Their filenames use local time, for example `CyberSnap-backup-2026-10-20_07-39-11.json`; a short numeric suffix handles same-second copies. Older backup filenames remain supported.
-
-Before restoring, CyberSnap creates a verified `CyberSnap-recovery-...json` copy. The newest recovery copy is kept separately from the configured normal retention limit. Restore managed copies from **Automatic backups → Available backups**. See [Settings → Backup & Data](Settings#backup--data) for schedules, retention, and manual import/export.
+The frequency, retention, folder and integrity checks are documented in [Backup](Backup).
 
 ### Clipboard Preferences
 
@@ -107,20 +105,7 @@ Saved under `Videos\` (MP4) and `GIFs\` (GIF) inside the save folder.
 
 ## Backing Up Your Data
 
-To back up all CyberSnap data:
-1. Close CyberSnap
-2. Copy the entire `%APPDATA%\CyberSnap` folder
-3. (Optional) Copy your captures folder
-4. Store the backup in a safe location
-
-To restore:
-1. Close CyberSnap
-2. Replace the folder with your backup
-3. Launch CyberSnap
-
-(Or use Settings → Backup & Data → Export/Import for settings + achievements only, exports redact API keys.)
-
----
+Settings and achievements are covered by the automatic and manual backups described in [Backup](Backup). Captures, recordings and the whole data folder are backed up by copying the CyberSnap data folder while the app is closed.
 
 ## Resetting Data
 

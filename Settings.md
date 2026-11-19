@@ -274,31 +274,7 @@ Each provider card has a **Test upload** button. Details: [Upload & Share](Uploa
 
 ### Automatic backups
 
-Backs up **settings and achievements**. Captures and recordings are not included, and API keys and passwords are excluded.
-
-| Setting | Options / Default |
-|---|---|
-| **Enable automatic backups** | On by default |
-| **Backup frequency** | On startup / **Daily** / Weekly / Monthly |
-| **Backups to keep** | 1–50, **3** by default |
-| **Backup folder** | `%APPDATA%\CyberSnap\backups` by default; choose a custom folder or restore the default |
-
-Backups run while CyberSnap is open. A missed interval produces one catch-up copy the next time the app opens. An unavailable custom destination reports an error instead of silently writing somewhere else.
-
-The card shows the last and next backup times and a **Back up now** action. **Available backups** is part of the same card and lists each filename, date, size, and **Restore** / **Delete** actions. Use **Refresh** to reload the folder.
-
-Files use local timestamps, for example `CyberSnap-backup-2026-10-20_07-39-11.json`. Copies created in the same second receive short suffixes such as `_2`; older filenames remain supported. Backups are written atomically and checked for integrity before old verified copies are removed. Damaged copies remain visible for inspection and cannot be restored.
-
-Restoring first creates a verified `CyberSnap-recovery-...json` copy of the current settings and achievements. The newest recovery copy is kept separately from the normal retention limit. Restoration preserves current credentials and backup preferences.
-
-### Manual backup
-
-| Action | Behavior |
-|---|---|
-| **Export** | Saves settings and achievements as `CyberSnap-settings.json`, with API keys and passwords redacted |
-| **Import** | Loads a previously exported JSON settings file, replaces settings, and rolls back on failure |
-
-Managed automatic backups use a verified archive format and are restored with their **Restore** action, rather than the manual **Import** action.
+Automatic and manual backups are documented in [Backup](Backup).
 
 ### Data & Storage
 
