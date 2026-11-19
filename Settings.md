@@ -15,11 +15,11 @@ Settings opens centered on the monitor where you requested it. Click the window 
 ### Interface
 | Setting | Options / Default |
 |---|---|
-| **Language** | Auto (system language) + installed translations; default `auto` |
+| **Interface language** | Auto (system language) + installed translations; default `auto` |
 | **App theme** | CyberSnap (default), Gray, Light, System (follows Windows) |
 | **UI scale** | 90% (1.0), 100% (1.1, default), 110% (1.2), 120% (1.3), 130% (1.4) |
 | **Show instruction banners** | On by default |
-| **Animated effects** | On by default |
+| **Enable animated effects** | On by default |
 | **Confirm before exit** | On by default |
 
 ### Saving
@@ -169,8 +169,8 @@ Preferences apply to references already open. See [Pin to Screen](Standalone-Too
 
 | Setting | Description |
 |---|---|
-| **Master toggle** | Enable/disable all toasts |
-| **System notifications** | Brief text-only status messages (needs master on) |
+| **Show notifications** | Enable/disable all toasts |
+| **System alerts** | Brief text-only status messages (needs the master switch on) |
 | **Celebrations** | Achievement celebration toasts |
 | **Position** | Toast corner/edge (default TopCenter) |
 | **Monitor** | Auto/Follow or a fixed monitor |

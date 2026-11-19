@@ -15,11 +15,11 @@ Configuración se abre centrada en el monitor desde el que la solicitaste. Haz c
 ### Interfaz
 | Ajuste | Opciones / Predeterminado |
 |---|---|
-| **Idioma** | Automático (idioma del sistema) + traducciones instaladas; predeterminado `auto` |
-| **Tema de la app** | CyberSnap (predeterminado), Gris, Claro, Sistema (sigue a Windows) |
+| **Idioma de la interfaz** | Automático (idioma del sistema) + traducciones instaladas; predeterminado `auto` |
+| **Tema de la aplicación** | CyberSnap (predeterminado), Gris, Claro, Sistema (sigue a Windows) |
 | **Escala de la interfaz** | 90% (1.0), 100% (1.1, predeterminado), 110% (1.2), 120% (1.3), 130% (1.4) |
 | **Mostrar banners de instrucciones** | Activado por defecto |
-| **Efectos animados** | Activados por defecto |
+| **Habilitar efectos animados** | Activado por defecto |
 | **Confirmar antes de salir** | Activado por defecto |
 
 ### Guardado
@@ -169,8 +169,8 @@ Las preferencias se aplican a las referencias ya abiertas. Consulta [Fijar en pa
 
 | Ajuste | Descripción |
 |---|---|
-| **Interruptor maestro** | Activa/desactiva todos los avisos emergentes |
-| **Notificaciones del sistema** | Mensajes breves de estado solo de texto (requiere el maestro activado) |
+| **Mostrar notificaciones** | Activa/desactiva todos los avisos emergentes |
+| **Avisos de sistema** | Mensajes breves de estado solo de texto (requiere el interruptor principal activado) |
 | **Celebraciones** | Avisos emergentes de celebración de logros |
 | **Posición** | Esquina/borde del aviso emergente (predeterminado TopCenter) |
 | **Monitor** | Automático/Seguir o un monitor fijo |
