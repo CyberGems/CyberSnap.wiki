@@ -190,6 +190,10 @@ No. CyberSnap no recopila, transmite ni almacena ningún dato personal en servid
 ### ¿Puedo usar CyberSnap sin conexión?
 Sí. CyberSnap funciona totalmente sin conexión. Solo las funciones de subida y traducción requieren acceso a internet.
 
+### Política de privacidad
+
+La declaración completa de la app, con la lista de conexiones automáticas y cómo desactivarlas, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberSnap/blob/main/PRIVACY.es.md). La declaración general de la suite está en [cybergems.org/es/privacy](https://cybergems.org/es/privacy).
+
 ---
 
 ## Contribuir
@@ -212,3 +216,4 @@ Las cadenas de la interfaz están en archivos JSON bajo `src/CyberSnap/Localizat
 
 ### ¿Cómo dono?
 Consulta la [sección de donaciones](https://github.com/CyberGems/CyberSnap#%EF%B8%8F-donate) del README principal.
+

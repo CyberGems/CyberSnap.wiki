@@ -190,6 +190,10 @@ No. CyberSnap does not collect, transmit, or store any personal data on external
 ### Can I use CyberSnap offline?
 Yes. CyberSnap works fully offline. Only upload and translation features require internet access.
 
+### Privacy policy
+
+The full per-app statement, including the list of automatic connections and how to disable them, is in [PRIVACY.md](https://github.com/CyberGems/CyberSnap/blob/main/PRIVACY.md). The suite-wide statement is at [cybergems.org/privacy](https://cybergems.org/privacy).
+
 ---
 
 ## Contributing
@@ -212,3 +216,4 @@ UI strings are in JSON files under `src/CyberSnap/Localization/`. Submit a PR wi
 
 ### How can I donate?
 See the [Donate section](https://github.com/CyberGems/CyberSnap#%EF%B8%8F-donate) on the main README.
+
