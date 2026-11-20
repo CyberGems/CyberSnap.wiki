@@ -2,7 +2,10 @@
 
 # Settings
 
-CyberSnap's Settings window has **12 tabs**: General, Capture, Video & GIF, Tools, Notifications, Sounds, Hotkeys, Widget, Editor, Gallery, Uploads, and Backup & Data. There is **no** Appearance tab (theme/scale/language live under General → Interface) and **no** Achievements section (celebrations are a toggle in the Notifications tab; achievements open in a separate window that shows their start date and lets you reset progress for a new period).
+CyberSnap's Settings window has **12 tabs**: General, Capture, Video & GIF, Tools, Notifications, Sounds, Hotkeys, Widget, Editor, Gallery, Uploads, and Backup & Data.
+
+- There is **no** Appearance tab; theme, scale, and language live under General → Interface.
+- There is **no** Achievements section; celebrations are a toggle in the Notifications tab, and achievements open in a separate window that shows their start date and lets you reset progress for a new period.
 
 Every title-bar **More** menu also carries a **Help** submenu with the contextual wiki page.
 
@@ -41,11 +44,19 @@ Settings opens centered on the monitor where you requested it. Click the window 
 
 ## Hotkeys
 
-Global capture/recording actions and **Tools** have click-to-assign controls, per-row clear, and Reset all. Each of OCR, Color Picker, QR & Barcodes, Ruler, Zoom, and Pin has **one global assignment**, also shown in its capture-bar tooltip. Existing tool assignments are preserved. The former local O/C/Q/R launchers are no longer separate shortcuts.
+Global capture/recording actions and **Tools** have click-to-assign controls, per-row clear, and Reset all.
+
+- Each of OCR, Color Picker, QR & Barcodes, Ruler, Zoom, and Pin has **one global assignment**, also shown in its capture-bar tooltip.
+- Existing tool assignments are preserved.
+- The former local O/C/Q/R launchers are no longer separate shortcuts.
 
 Only **Area Capture** (`Alt+Shift+A`) has a factory global shortcut. Other global actions are unassigned to avoid reserving keys used by other apps. Global assignments require modifiers except `PrintScreen`; conflicts are reported.
 
-Annotation shortcuts in the capture confirmation and Editor have their own groups and remain local to those stages. During capture, `Tab` / `Shift+Tab` navigates visible toolbar buttons; `Space` activates the focused button, while `Enter` confirms the capture. Confirmation controls, including `R` to retry and `P` to toggle Preview, keep their existing roles. Editor shortcut cards keep a readable width even when Settings is maximized.
+Annotation shortcuts in the capture confirmation and Editor have their own groups and remain local to those stages.
+
+- During capture, `Tab` / `Shift+Tab` navigates visible toolbar buttons; `Space` activates the focused button, while `Enter` confirms the capture.
+- Confirmation controls, including `R` to retry and `P` to toggle Preview, keep their existing roles.
+- Editor shortcut cards keep a readable width even when Settings is maximized.
 
 ---
 
@@ -220,7 +231,11 @@ The widget's **More** menu groups delivery preferences by mode, including indepe
 ## Editor
 
 ### Appearance (canvas only)
-Auto-fit on open (off), canvas outline (on), instruction banners (on), welcome banner (on), status-bar hints (on), coordinates (on), tooltips (on), rulers (on), auto-crop controls (on), resize handles (on), handles-scale-content (off = extend/trim), Pan-mode object lock (on).
+- Auto-fit on open (off) and canvas outline (on).
+- Instruction banners (on), welcome banner (on), and status-bar hints (on).
+- Coordinates (on), tooltips (on), and rulers (on).
+- Auto-crop controls (on) and resize handles (on).
+- Handles-scale-content (off = extend/trim) and Pan-mode object lock (on).
 
 ### Performance
 | Setting | Options |

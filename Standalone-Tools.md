@@ -4,7 +4,10 @@
 
 CyberSnap includes **OCR**, **Color Picker**, **QR & Barcodes**, **Ruler**, **Zoom**, and **Pin to Screen**. Launch them from the tray, widget, capture bar, or a configurable global shortcut. Each tool has one shortcut assignment under Settings → Hotkeys → Tools, unassigned by default; the capture bar shows that same assignment.
 
-The Color Picker, Ruler, Barcode / QR Scanner, and OCR tools all start as fullscreen overlays: an instruction banner explains the gesture, and **right-click or `Esc`** closes the overlay. The Color Picker and the Barcode / QR Scanner then hand off to a dedicated result window (the Color Detail window and the QR Result window respectively), each with the suite's standard title bar: an accent badge, a **More** menu, and in-window toggles.
+The Color Picker, Ruler, Barcode / QR Scanner, and OCR tools all start as fullscreen overlays.
+
+- An instruction banner explains the gesture, and **right-click or `Esc`** closes the overlay.
+- The Color Picker and the Barcode / QR Scanner then hand off to a dedicated result window (the Color Detail window and the QR Result window respectively), each with the suite's standard title bar: an accent badge, a **More** menu, and in-window toggles.
 
 ---
 

@@ -2,7 +2,10 @@
 
 # Configuración
 
-La ventana de Configuración de CyberSnap tiene **12 pestañas**: General, Captura, Vídeo y GIF, Herramientas, Notificaciones, Sonidos, Atajos, Widget, Editor, Galería, Subidas y Respaldo y Datos. **No** hay pestaña Apariencia (el tema, la escala y el idioma están en General → Interfaz) ni **ninguna** sección de Logros (las celebraciones son un interruptor en la pestaña Notificaciones; los logros se abren en una ventana aparte que muestra su fecha de inicio y permite reiniciar el progreso para un nuevo período).
+La ventana de Configuración de CyberSnap tiene **12 pestañas**: General, Captura, Vídeo y GIF, Herramientas, Notificaciones, Sonidos, Atajos, Widget, Editor, Galería, Subidas y Respaldo y Datos.
+
+- **No** hay pestaña Apariencia; el tema, la escala y el idioma están en General → Interfaz.
+- **No** hay ninguna sección de Logros; las celebraciones son un interruptor en la pestaña Notificaciones, y los logros se abren en una ventana aparte que muestra su fecha de inicio y permite reiniciar el progreso para un nuevo período.
 
 Todos los menús **Más** de la barra de título incluyen también un submenú **Ayuda** con la página de la wiki contextual.
 
@@ -41,11 +44,19 @@ Configuración se abre centrada en el monitor desde el que la solicitaste. Haz c
 
 ## Atajos
 
-Las acciones globales de captura/grabación y **Herramientas** tienen controles de asignación con un clic, borrado por fila y Restablecer todo. Cada una de OCR, Selector de color, QR y códigos de barras, Regla, Zoom y Fijar en pantalla (Pin) tiene **una sola asignación global**, que también aparece en su tooltip de la barra de captura. Se conservan las asignaciones de herramientas existentes. Los antiguos lanzadores locales O/C/Q/R ya no son atajos independientes.
+Las acciones globales de captura/grabación y **Herramientas** tienen controles de asignación con un clic, borrado por fila y Restablecer todo.
+
+- Cada una de OCR, Selector de color, QR y códigos de barras, Regla, Zoom y Fijar en pantalla (Pin) tiene **una sola asignación global**, que también aparece en su tooltip de la barra de captura.
+- Se conservan las asignaciones de herramientas existentes.
+- Los antiguos lanzadores locales O/C/Q/R ya no son atajos independientes.
 
 Solo **Selección de área** (`Alt+Shift+A`) trae un atajo global de fábrica. Las demás acciones globales quedan sin asignar para no reservar teclas que usan otras apps. Las asignaciones globales requieren modificadores, salvo `PrintScreen`; se informa de los conflictos.
 
-Los atajos de anotación de la confirmación de captura y del Editor tienen sus propios grupos y permanecen locales a esas etapas. Durante la captura, `Tab` / `Shift+Tab` recorre los botones visibles de la barra; `Space` activa el botón enfocado, mientras que `Enter` confirma la captura. Los controles de confirmación, incluidos `R` para reintentar y `P` para alternar Vista previa, conservan sus funciones. Las tarjetas de atajos del Editor mantienen un ancho legible incluso cuando Configuración está maximizada.
+Los atajos de anotación de la confirmación de captura y del Editor tienen sus propios grupos y permanecen locales a esas etapas.
+
+- Durante la captura, `Tab` / `Shift+Tab` recorre los botones visibles de la barra; `Space` activa el botón enfocado, mientras que `Enter` confirma la captura.
+- Los controles de confirmación, incluidos `R` para reintentar y `P` para alternar Vista previa, conservan sus funciones.
+- Las tarjetas de atajos del Editor mantienen un ancho legible incluso cuando Configuración está maximizada.
 
 ---
 
@@ -220,7 +231,11 @@ El menú **Más** del widget agrupa las preferencias de entrega por modo, inclui
 ## Editor
 
 ### Apariencia (solo lienzo)
-Ajuste automático al abrir (desactivado), contorno del lienzo (activado), banners de instrucciones (activados), banner de bienvenida (activado), sugerencias de la barra de estado (activadas), coordenadas (activadas), tooltips (activados), reglas (activadas), controles de recorte automático (activados), tiradores de redimensionado (activados), los tiradores escalan el contenido (desactivado = extender/recortar), bloqueo de objetos en modo de desplazamiento (activado).
+- Ajuste automático al abrir (desactivado) y contorno del lienzo (activado).
+- Banners de instrucciones (activados), banner de bienvenida (activado) y sugerencias de la barra de estado (activadas).
+- Coordenadas (activadas), tooltips (activados) y reglas (activadas).
+- Controles de recorte automático (activados) y tiradores de redimensionado (activados).
+- Los tiradores escalan el contenido (desactivado = extender/recortar) y bloqueo de objetos en modo de desplazamiento (activado).
 
 ### Rendimiento
 | Ajuste | Opciones |

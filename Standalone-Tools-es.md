@@ -4,7 +4,10 @@
 
 CyberSnap incluye **OCR**, **Selector de color**, **QR y códigos de barras**, **Regla**, **Zoom** y **Fijar en pantalla (Pin)**. Inícialas desde la bandeja, el widget, la barra de captura o un atajo global configurable. Cada herramienta tiene una sola asignación de atajo en Configuración → Teclado → Herramientas, sin asignar por defecto; la barra de captura muestra esa misma asignación.
 
-El Selector de color, la Regla, el Escáner de códigos de barras / QR y el OCR empiezan todos como superposiciones a pantalla completa: un banner de instrucciones explica el gesto, y **clic derecho o `Esc`** cierra la superposición. A continuación, el Selector de color y el Escáner de códigos de barras / QR ceden el paso a una ventana de resultados dedicada (la ventana de Detalle de color y la ventana de Resultado QR, respectivamente), cada una con la barra de título estándar de la suite: una insignia de acento, un menú **Más** e interruptores dentro de la ventana.
+El Selector de color, la Regla, el Escáner de códigos de barras / QR y el OCR empiezan todos como superposiciones a pantalla completa.
+
+- Un banner de instrucciones explica el gesto, y **clic derecho o `Esc`** cierra la superposición.
+- A continuación, el Selector de color y el Escáner de códigos de barras / QR ceden el paso a una ventana de resultados dedicada (la ventana de Detalle de color y la ventana de Resultado QR, respectivamente), cada una con la barra de título estándar de la suite: una insignia de acento, un menú **Más** e interruptores dentro de la ventana.
 
 ---
 

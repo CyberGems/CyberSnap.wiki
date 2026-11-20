@@ -94,7 +94,11 @@ On first area capture, a speech-bubble guide anchored to the toolbar logo explai
 - Dismisses on `Esc`, starting a drag, switching tools, or clicking away
 - The capture widget and the annotation editor each have their own matching bubble (the editor bubble also closes when focus leaves the editor)
 
-During confirmation, click the annotation-toolbar logo or More → **Annotate and confirm** for contextual screenshot, Pin or Zoom help. Instructions follow the current stage and annotation-toolbar visibility. Pin and Zoom keep the toolbar hidden during initial region selection; normal adjustment and annotation controls return in confirmation. The dimension readout can be dragged away from the image content.
+During confirmation, click the annotation-toolbar logo or More → **Annotate and confirm** for contextual screenshot, Pin or Zoom help.
+
+- Instructions follow the current stage and annotation-toolbar visibility.
+- Pin and Zoom keep the toolbar hidden during initial region selection; normal adjustment and annotation controls return in confirmation.
+- The dimension readout can be dragged away from the image content.
 
 The capture widget menu, OCR/barcode scan overlays (with a scan-line animation), and every title-bar menu also include a **Help** submenu linking straight to the relevant wiki page.
 

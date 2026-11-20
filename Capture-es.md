@@ -94,7 +94,11 @@ En la primera captura de área, una guía en forma de globo de diálogo anclada 
 - Se cierra con `Esc`, al iniciar un arrastre, al cambiar de herramienta o al hacer clic fuera
 - El widget de captura y el editor de anotaciones tienen cada uno su propio globo equivalente (el globo del editor también se cierra cuando el foco sale del editor)
 
-Durante la confirmación, haz clic en el logo de la barra de anotaciones o en Más → **Anotar y confirmar** para ver ayuda contextual de capturas, Fijar en pantalla (Pin) o Zoom. Las instrucciones siguen la etapa actual y la visibilidad de la barra de anotaciones. Fijar en pantalla (Pin) y Zoom mantienen la barra oculta durante la selección inicial de la región; los controles normales de ajuste y anotación vuelven en la confirmación. El indicador de dimensiones se puede arrastrar lejos del contenido de la imagen.
+Durante la confirmación, haz clic en el logo de la barra de anotaciones o en Más → **Anotar y confirmar** para ver ayuda contextual de capturas, Fijar en pantalla (Pin) o Zoom.
+
+- Las instrucciones siguen la etapa actual y la visibilidad de la barra de anotaciones.
+- Fijar en pantalla (Pin) y Zoom mantienen la barra oculta durante la selección inicial de la región; los controles normales de ajuste y anotación vuelven en la confirmación.
+- El indicador de dimensiones se puede arrastrar lejos del contenido de la imagen.
 
 El menú del widget de captura, las superposiciones de escaneo OCR/códigos de barras (con una animación de línea de escaneo) y todos los menús de la barra de título incluyen también un submenú **Ayuda** que enlaza directamente con la página de la wiki correspondiente.
 
