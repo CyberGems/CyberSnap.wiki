@@ -209,7 +209,11 @@ Una única tarjeta **Widget flotante**:
 | **Monitor del widget** | Seguir monitor activo (predeterminado), Seguir cursor o un monitor fijo cuando hay varias pantallas |
 | **Restablecer posición** | Botón; centrado por defecto (las filas se atenúan mientras el widget está oculto) |
 
-Los menús del widget y Configuración sincronizan siempre visible, borde, monitor, retardo al pasar el cursor y posición, y recuerdan las elecciones entre sesiones. Seguir cursor mueve el widget entre pantallas sin hacer clic; el seguimiento se pausa mientras el panel o sus menús están en uso, durante el arrastre y mientras se restaura una sesión de captura. El menú **Más** del widget agrupa las preferencias de entrega por modo, incluidos interruptores de cursor independientes para imagen/MP4/GIF e interruptores de Recortador independientes para MP4 y GIF; las ventanas de resultados abiertas sincronizan también sus interruptores de entrega.
+Los menús del widget y Configuración sincronizan siempre visible, borde, monitor, retardo al pasar el cursor y posición, y recuerdan las elecciones entre sesiones.
+
+Seguir cursor mueve el widget entre pantallas sin hacer clic; el seguimiento se pausa mientras el panel o sus menús están en uso, durante el arrastre y mientras se restaura una sesión de captura.
+
+El menú **Más** del widget agrupa las preferencias de entrega por modo, incluidos interruptores de cursor independientes para imagen/MP4/GIF e interruptores de Recortador independientes para MP4 y GIF; las ventanas de resultados abiertas sincronizan también sus interruptores de entrega.
 
 ---
 

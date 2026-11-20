@@ -114,7 +114,12 @@ Los archivos MP4 y GIF se abren en una sola ventana del Recortador con la misma 
 - `Ctrl+Shift+T`: reabre la última pestaña cerrada.
 - Haz clic derecho en una pestaña para **Cerrar pestaña**, **Cerrar todas** y **Reabrir última pestaña cerrada**. El botón de cerrar de la barra de título cierra la ventana después de comprobar todos los archivos.
 
-Solo se reproduce una vista previa a la vez. Al cambiar se liberan los fotogramas decodificados de la vista previa anterior y se reconstruye la vista previa seleccionada. Las exportaciones mantienen activa su pestaña de origen durante la codificación y la sustitución del archivo; los archivos entrantes se ponen en cola como pestañas. **Guardar como nuevo** carga la copia exportada en esa misma pestaña. Cancelar un aviso de cierre mantiene las pestañas utilizables. Aceptar el cierre durante una exportación espera a la cancelación antes de liberar los recursos.
+Solo se reproduce una vista previa a la vez. Al cambiar se liberan los fotogramas decodificados de la vista previa anterior y se reconstruye la vista previa seleccionada.
+
+- Las exportaciones mantienen activa su pestaña de origen durante la codificación y la sustitución del archivo; los archivos entrantes se ponen en cola como pestañas.
+- **Guardar como nuevo** carga la copia exportada en esa misma pestaña.
+- Cancelar un aviso de cierre mantiene las pestañas utilizables.
+- Aceptar el cierre durante una exportación espera a la cancelación antes de liberar los recursos.
 
 ### Controles del Recortador
 | Control | Acción |

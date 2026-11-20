@@ -114,7 +114,12 @@ MP4 and GIF files open in one Trimmer window using the same tab bar as Capture P
 - `Ctrl+Shift+T`: reopen the last closed tab.
 - Right-click a tab for **Close tab**, **Close all**, and **Reopen last closed tab**. The title-bar close button closes the window after checking all files.
 
-One preview plays at a time. Switching releases the previous preview's decoded frames and rebuilds the selected preview. Exports keep their originating tab active through encoding and file replacement; incoming files queue as tabs. **Save As New** loads the exported copy into that same tab. Canceling a close prompt keeps the tabs usable. Accepting close during export waits for cancellation before disposing resources.
+One preview plays at a time. Switching releases the previous preview's decoded frames and rebuilds the selected preview.
+
+- Exports keep their originating tab active through encoding and file replacement; incoming files queue as tabs.
+- **Save As New** loads the exported copy into that same tab.
+- Canceling a close prompt keeps the tabs usable.
+- Accepting close during export waits for cancellation before disposing resources.
 
 ### Trimmer Controls
 | Control | Action |
