@@ -31,6 +31,7 @@
 - [Archivos de configuración](Configuration-Files-es)
 
 **Referencia**
+- [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
@@ -62,6 +63,7 @@
 - [Configuration Files](Configuration-Files)
 
 **Reference**
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [FAQ](FAQ)
 
 ---

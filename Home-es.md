@@ -68,6 +68,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberSnap.
 - [Archivos de configuración](Configuration-Files): ubicaciones de archivos y almacenamiento de datos
 
 ### Referencia
+- [Atajos de teclado](Keyboard-Shortcuts-es): referencia completa de atajos
 - [Preguntas frecuentes](FAQ) — Preguntas frecuentes
 - [Notas de la versión](https://github.com/CyberGems/CyberSnap/releases) — Historial de versiones
 

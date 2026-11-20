@@ -1,0 +1,82 @@
+[English](Keyboard-Shortcuts) · **Español**
+
+# Atajos de teclado
+
+CyberSnap combina atajos globales con teclas contextuales en la superposición de captura, el editor de anotaciones, la vista previa y el recortador. Solo **Alt+Mayús+A** (captura de área) tiene un valor de fábrica; las demás acciones globales empiezan sin asignar y se graban en [Configuración](Settings-es). Los modos de captura se describen en [Captura](Capture-es) y [Grabación de pantalla](Screen-Recording-es).
+
+## Atajos globales
+
+| Atajo | Acción |
+| --- | --- |
+| **Alt+Mayús+A** | Valor de fábrica para la captura de área. |
+| **Sin asignar por defecto** | Grabar MP4, grabar GIF, desde el centro, pantalla completa, ventana activa, repetir última área, captura con desplazamiento, regla, selector de color, OCR, QR y códigos de barras, zoom y fijar en pantalla. Asigna cada acción en [Configuración](Settings-es). |
+
+- Los atajos globales se registran al iniciar; las combinaciones en conflicto se notifican con un aviso en lugar de reemplazarse en silencio.
+- **Restablecer** recupera el atajo de captura de área y borra los demás atajos globales.
+
+## Captura y grabación
+
+| Atajo | Acción |
+| --- | --- |
+| **Esc** | Cancelar la captura, la grabación o el paso actual de la superposición. |
+| **Entrar** | Confirmar la selección de área; iniciar o detener una grabación. |
+| **Espacio** | Pausar o reanudar una grabación; activar el botón enfocado de la captura. |
+| **Tab** / **Mayús+Tab** | Recorrer la barra de herramientas de captura. |
+| **R** / **P** | Repetir el área / alternar la vista previa en el paso de confirmación. |
+| **I** / **O** / **V** / **G** / **S** / **Q** | Enviar la captura a imagen, OCR, vídeo, GIF, desplazamiento o QR. |
+| **Ctrl+Z** / **Ctrl+Y** / **Ctrl+Mayús+Z** | Deshacer / rehacer una anotación de la superposición. |
+| **[** / **]** | Reducir / aumentar el grosor del trazo. |
+| **Supr** / **Ctrl+D** | Eliminar / duplicar la anotación seleccionada. |
+| **F1–F12**, **1**, **2**, **3** | Mover, Borrador, Texto, Flecha, Línea, Trazo libre, Flecha curva, Círculo, Rectángulo, Resaltar, Paso, Lupa, Difuminar y Emoji. Configurables en Configuración. |
+
+- El gancho de captura mantiene **Espacio** y **Entrar** dentro de la superposición de grabación mientras hay una grabación activa.
+
+## Editor de anotaciones
+
+| Atajo | Acción |
+| --- | --- |
+| **Ctrl+N** / **Ctrl+O** | Nuevo lienzo / abrir una imagen. |
+| **Ctrl+S** / **Ctrl+Mayús+S** | Guardar / guardar como. |
+| **Ctrl+Mayús+U** / **Ctrl+W** | Compartir / cerrar el documento actual. |
+| **Ctrl+C** / **Ctrl+Mayús+C** / **Ctrl+V** | Copiar selección, copiar archivo, pegar. |
+| **Ctrl+A** | Seleccionar todas las anotaciones. |
+| **Ctrl+Z** / **Ctrl+Y** / **Ctrl+Mayús+Z** | Deshacer / rehacer. |
+| **Ctrl+D** / **Supr** | Duplicar / eliminar la selección. |
+| **Ctrl+Tab** / **Ctrl+Mayús+Tab** | Alternar pestañas del editor. |
+| **Esc** | Confirmar o cancelar el texto en línea; descartar el estado actual de la superposición. |
+| **Espacio** | Desplazamiento temporal mientras se mantiene pulsado. Configurable en Configuración. |
+| **F1–F12**, **1–4** | Mover, Borrador, Texto, Flecha, Línea, Trazo libre, Flecha curva, Círculo, Rectángulo, Resaltar, Paso, Lupa, Difuminar, Emoji, Recortar y Cortar franja. Configurables en Configuración. |
+| **8** / **7** / **0** / **9** | Acercar, alejar, restablecer el zoom y ajustar a la vista. Configurables en Configuración. |
+
+- El zoom del editor usa dígitos sueltos. Las combinaciones **Ctrl+=** / **Ctrl+-** / **Ctrl+0** / **Ctrl+1** pertenecen a la vista previa, no al editor.
+
+## Vista previa y galería
+
+| Atajo | Acción |
+| --- | --- |
+| **Esc** / **Entrar** | Cerrar la vista previa. **Entrar** usa el mismo controlador que el botón Cerrar. |
+| **P** | Fijar o desfijar la vista previa. |
+| **Ctrl+S** / **Ctrl+Mayús+S** | Guardar / guardar como. |
+| **Ctrl+E** / **Ctrl+O** / **Ctrl+T** / **Ctrl+P** | Editar, abrir en el visor, extraer texto, imprimir. |
+| **Ctrl+C** | Copiar la imagen al portapapeles. |
+| **Ctrl+=** / **Ctrl+-** | Acercar / alejar. |
+| **Ctrl+0** / **Ctrl+1** | Alternar la vista de zoom / tamaño real. |
+| **Ctrl+W** | Cerrar o descartar la pestaña actual de la vista previa. |
+| **Ctrl+Tab** / **Ctrl+Mayús+Tab** | Alternar pestañas de la vista previa. |
+| **Ctrl+C** en la Galería | Copiar la tarjeta de captura enfocada. |
+
+## Recortador y resultados
+
+| Atajo | Acción |
+| --- | --- |
+| **Espacio** / **K** | Reproducir o pausar. |
+| **J**, **Izquierda**, **Derecha**, **Mayús+Izquierda**, **Mayús+Derecha** | Retroceder un segundo, avanzar fotograma a fotograma o desplazarse un segundo. |
+| **Inicio** / **Fin** | Saltar al principio / final del clip. |
+| **I** / **O**, **Mayús+I** / **Mayús+O** | Marcar el inicio/final del recorte o saltar a esa marca. |
+| **L** / **P** / **R** | Alternar bucle, corte preciso o reinicio. |
+| **Ctrl+S** / **Ctrl+T** / **Ctrl+Entrar** | Guardar como nuevo / recortar. |
+| **Esc** | Cerrar la sesión de recorte actual. |
+| **Entrar** / **Ctrl+Entrar** en ventanas de resultado | Copiar el resultado y cerrar. |
+| **Ctrl+Mayús+C** en ventanas de resultado | Copiar el resultado sin cerrar. |
+
+- Las teclas de recorte se ignoran mientras un campo de tiempo tiene el foco, para poder escribir valores exactos.
