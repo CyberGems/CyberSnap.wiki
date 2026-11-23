@@ -71,20 +71,17 @@ Volver a ejecutar el asistente nunca borra los ajustes hechos fuera de él.
 
 ---
 
-## Actualización automática
+## Actualizaciones
 
-CyberSnap comprueba el feed de releases de GitHub una vez poco después del inicio (interruptor: `AutoCheckForUpdates`, activado por defecto):
+CyberSnap puede buscar versiones nuevas poco después de iniciarse. El interruptor **Avisos de actualización** está en Configuración y viene activado por defecto. El aviso flotante muestra un vistazo a las novedades en cada paso.
 
-1. Cuando hay una actualización disponible, aparece una notificación silenciosa (14 s) con un vistazo a las notas de la versión
-2. Al hacer clic en la notificación se abre la sección de actualización de Acerca de. Las acciones se alinean a la derecha en este orden: **Ver release**, **Omitir esta versión** y **Actualizar ahora**.
-3. La descarga obtiene el instalador con indicador de progreso; la instalación pide confirmación de nuevo antes de que CyberSnap se cierre para poder reemplazarlo
-4. **Omitir esta versión** silencia esa release (sin notificación, insignia del widget ni LED de la bandeja) hasta que aparezca una versión más nueva; la comprobación manual desde Acerca de siempre informa
-
-> No hay opciones de canal (pre-release), intervalo ni descarga automática, solo el interruptor de activado/desactivado.
+1. Pulsa **Ver en GitHub**, elige **Omitir versión** o **Más tarde**, o inicia la descarga con **Actualizar ahora**.
+2. El aviso muestra el progreso. Elige **Cancelar descarga** o **Descargar en segundo plano**. El indicador del menú de la bandeja o del widget vuelve a abrir el aviso.
+3. En la edición instalada, elige **Más tarde** o **Reiniciar para actualizar**. En la edición portátil, elige **Más tarde** o **Abrir carpeta de descarga** para encontrar el ZIP y reemplazar tu copia portátil manualmente.
 
 ### Actualización manual
-- Ventana Acerca de → **Buscar actualizaciones...** (también accesible desde cada submenú de Ayuda)
-- O descarga el instalador/ZIP más reciente desde releases. Un instalador por usuario puede actualizar una instalación por usuario existente. Al cambiar desde una instalación anterior en Program Files, desinstala primero esa copia de todo el equipo.
+- Elige **Buscar ahora** en Acerca de o usa **Buscar actualizaciones...** en un submenú de Ayuda. Acerca de muestra el resultado y abre el aviso flotante si hay una versión más reciente.
+- También puedes descargar el instalador o el ZIP desde la [última versión](https://github.com/CyberGems/CyberSnap/releases/latest). Un instalador por usuario puede actualizar una instalación por usuario existente. Al cambiar desde una instalación anterior en Program Files, desinstala primero esa copia de todo el equipo.
 
 ---
 

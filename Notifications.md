@@ -23,7 +23,6 @@ All toast and sound options live in **Settings → Notifications tab** (toast be
 ### System Notifications
 | Event | Content | Actions |
 |---|---|---|
-| **Update available** | New version number with changelog peek | Opens the About update section: View Release, Skip this version, Update Now |
 | **Achievement unlocked** | Achievement name and description (celebrations queue so they follow the current toast instead of replacing it) | View achievements |
 | **Hotkey conflict** | Conflicting hotkey and application | Resolve, Ignore |
 | **Storage limit reached** | Current usage and limit | Open settings, Clear history |
@@ -77,15 +76,11 @@ Toasts show contextual action buttons depending on their kind (capture toasts: S
 
 ---
 
-## Update Toast
+## Update Notice
 
-The update toast is silent, stays on screen for 14 s, and never downloads anything by itself. Clicking it opens the About window update section with a changelog peek and three actions:
+CyberSnap shows available updates in a dedicated floating notice with release highlights. Select **Update now** to start the download. You can reopen a pending update from the tray menu or the capture widget.
 
-- **View Release** — opens the GitHub release page
-- **Skip this version** silences the toast, widget badge, and tray LED until a newer version appears.
-- **Update Now** downloads the installer with inline progress and then launches it.
-
-Checking manually from About always reports, and downloading re-arms notifications.
+The automatic notice respects quiet hours and the notifications switch. You can still run a manual check from About, which shows the result in its own window. See [Updates](Installation-and-Setup#updates) for all three steps.
 
 ---
 

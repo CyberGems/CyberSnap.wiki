@@ -118,10 +118,10 @@ The default CyberSnap Share server is provided by CyberGems. For self-hosting, s
 ## Updates
 
 ### How do updates work?
-CyberSnap checks for a new release once shortly after startup. When one is available you get a silent toast with a changelog peek; clicking it opens About, where you can view the release page, download, or skip that version. Nothing ever downloads without your click.
+CyberSnap can check for a new release shortly after startup. A floating notice shows the highlights and lets you start or cancel a download, continue in the background, or install a ready update. About displays the check result. Use the update indicator in the tray menu or widget to reopen the notice.
 
 ### Can I skip an update version?
-Yes. In About → updates, **Skip this version** silences that release (no toast, widget badge, or tray LED) until a newer version appears. Checking manually or starting a download re-arms notifications.
+Yes. Choose **Skip version** in the floating notice to hide the notice and update indicators for that release. A manual check in About can show the same version again.
 
 ---
 

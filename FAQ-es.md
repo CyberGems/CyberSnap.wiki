@@ -118,10 +118,10 @@ El servidor predeterminado de CyberSnap Share lo proporciona CyberGems. Para alo
 ## Actualizaciones
 
 ### ¿Cómo funcionan las actualizaciones?
-CyberSnap comprueba si hay una versión nueva una vez, poco después de iniciarse. Cuando hay una disponible recibes un aviso emergente silencioso con un vistazo al changelog; al hacer clic se abre Acerca de, donde puedes ver la página de la versión, descargarla u omitir esa versión. Nunca se descarga nada sin tu clic.
+CyberSnap puede buscar una versión nueva poco después de iniciarse. Un aviso flotante muestra las novedades y permite iniciar o cancelar la descarga, continuar en segundo plano o instalar una actualización lista. Acerca de muestra el resultado de la búsqueda. Usa el indicador de actualización del menú de la bandeja o del widget para volver a abrir el aviso.
 
 ### ¿Puedo omitir una versión de actualización?
-Sí. En Acerca de → actualizaciones, **Omitir esta versión** silencia esa versión (sin aviso, insignia en el widget ni LED en la bandeja) hasta que aparezca una más nueva. Comprobar manualmente o iniciar una descarga reactiva las notificaciones.
+Sí. Elige **Omitir versión** en el aviso flotante para ocultar el aviso y los indicadores de esa versión. Una búsqueda manual desde Acerca de puede volver a mostrar la misma versión.
 
 ---
 

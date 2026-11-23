@@ -71,20 +71,17 @@ Re-running the wizard never wipes settings made outside of it.
 
 ---
 
-## Auto-Update
+## Updates
 
-CyberSnap checks the GitHub releases feed once shortly after startup (toggle: `AutoCheckForUpdates`, on by default):
+CyberSnap can check for new releases shortly after startup. The **Update notifications** switch is in Settings and is on by default. The floating notice shows release highlights in each step.
 
-1. When an update is available, a silent toast notification appears (14 s) with a changelog peek
-2. Clicking the toast opens the update section in About. The actions align to the right in this order: **View Release**, **Skip this version**, and **Update Now**.
-3. Downloading fetches the installer asset with progress; installing asks for confirmation again before CyberSnap exits so it can be replaced
-4. **Skip this version** silences that release (no toast, widget badge, or tray LED) until a newer version appears; checking manually from About always reports
-
-> There are no channel (pre-release), interval, or auto-download options, just the on/off toggle.
+1. Open **View on GitHub**, choose **Skip version** or **Later**, or start the download with **Update now**.
+2. The notice shows download progress. Choose **Cancel download** or **Download in background**. The update indicator in the tray menu or widget reopens the notice.
+3. In the installed edition, choose **Later** or **Restart to update**. In the portable edition, choose **Later** or **Open download folder** to find the ZIP and replace your portable copy manually.
 
 ### Manual Update
-- About window → **Check for Updates...** (also reachable from every Help submenu)
-- Or download the latest installer/ZIP from releases. A per-user installer can update an existing per-user installation. When switching from an older Program Files installation, uninstall that machine-wide copy first.
+- Choose **Check Now** in About or use **Check for Updates...** in a Help submenu. About shows the result and opens the floating notice when a newer release is available.
+- You can also download the installer or ZIP from the [latest release](https://github.com/CyberGems/CyberSnap/releases/latest). A per-user installer can update an existing per-user installation. When switching from an older Program Files installation, uninstall that machine-wide copy first.
 
 ---
 
