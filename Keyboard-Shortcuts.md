@@ -43,6 +43,7 @@ CyberSnap combines global hotkeys with contextual keys in the capture overlay, a
 | **Ctrl+Z** / **Ctrl+Y** / **Ctrl+Shift+Z** | Undo / redo. |
 | **Ctrl+D** / **Delete** | Duplicate / delete the selection. |
 | **Ctrl+Tab** / **Ctrl+Shift+Tab** | Cycle editor tabs. |
+| **Alt+↑** / **Alt+↓** | Maximize the editor, or restore it when maximized / minimize it. The editor has no frame, so Windows does not take `Win+↑` / `Win+↓` there. |
 | **Esc** | Commit or cancel inline text; dismiss the current overlay state. |
 | **Space** | Temporary pan while held. Configurable in Settings. |
 | **F1–F12**, **1–4** | Move, Eraser, Text, Arrow, Line, Freehand, Curved arrow, Circle, Rectangle, Highlight, Step, Magnifier, Blur, Emoji, Crop and Cut Out. Configurable in Settings. |
