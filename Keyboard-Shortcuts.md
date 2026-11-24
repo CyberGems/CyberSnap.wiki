@@ -44,9 +44,10 @@ CyberSnap combines global hotkeys with contextual keys in the capture overlay, a
 | **Ctrl+D** / **Delete** | Duplicate / delete the selection. |
 | **Ctrl+Tab** / **Ctrl+Shift+Tab** | Cycle editor tabs. |
 | **Alt+↑** / **Alt+↓** | Maximize the editor, or restore it when maximized / minimize it. The editor has no frame, so Windows does not take `Win+↑` / `Win+↓` there. |
+| **F1** | Open About from the editor title bar, like every other window in the suite. The Move (Pick) tool now starts on **V**. |
 | **Esc** | Commit or cancel inline text; dismiss the current overlay state. |
 | **Space** | Temporary pan while held. Configurable in Settings. |
-| **F1–F12**, **1–4** | Move, Eraser, Text, Arrow, Line, Freehand, Curved arrow, Circle, Rectangle, Highlight, Step, Magnifier, Blur, Emoji, Crop and Cut Out. Configurable in Settings. |
+| **V**, **F2–F12**, **1–4** | Move, Eraser, Text, Arrow, Line, Freehand, Curved arrow, Circle, Rectangle, Highlight, Step, Magnifier, Blur, Emoji, Crop and Cut Out. Configurable in Settings. |
 | **8** / **7** / **0** / **9** | Zoom in, zoom out, reset zoom and fit to view. Configurable in Settings. |
 
 - Editor zoom uses bare digits. The **Ctrl+=** / **Ctrl+-** / **Ctrl+0** / **Ctrl+1** combinations belong to the preview dialog, not the editor.
