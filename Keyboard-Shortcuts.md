@@ -43,12 +43,13 @@ CyberSnap combines global hotkeys with contextual keys in the capture overlay, a
 | **Ctrl+Z** / **Ctrl+Y** / **Ctrl+Shift+Z** | Undo / redo. |
 | **Ctrl+D** / **Delete** | Duplicate / delete the selection. |
 | **Ctrl+Tab** / **Ctrl+Shift+Tab** | Cycle editor tabs. |
-| **Alt+↑** / **Alt+↓** | Maximize the editor, or restore it when maximized / minimize it. The editor has no frame, so Windows does not take `Win+↑` / `Win+↓` there. |
+| **Alt+↑** / **Alt+↓** | Maximize or restore the editor / minimize it. Both gestures work in either window state, so the Minimize button keeps its hint. The editor has no frame, so Windows does not take `Win+↑` / `Win+↓` there. |
 | **Ctrl+F1** | Open About from the editor title bar. Unlike the other suite windows, the editor keeps bare **F1**: here the whole F-row belongs to its tools. Settings does not accept this combination for an editor tool or view shortcut, because About always runs first. |
 | **Esc** | Commit or cancel inline text; dismiss the current overlay state. |
 | **Space** | Temporary pan while held. Configurable in Settings. |
 | **F1–F12**, **1–4** | Move, Eraser, Text, Arrow, Line, Freehand, Curved arrow, Circle, Rectangle, Highlight, Step, Magnifier, Blur, Emoji, Crop and Cut Out. Configurable in Settings. |
 | **8** / **7** / **0** / **9** | Zoom in, zoom out, reset zoom and fit to view. Configurable in Settings. |
+| **Ctrl+R** / **Ctrl+Shift+R** / **Ctrl+Shift+H** / **Ctrl+Shift+V** | Rotate 90° clockwise, rotate 90° counter-clockwise, flip horizontal and flip vertical. Configurable in Settings. |
 
 - Editor zoom uses bare digits. The **Ctrl+=** / **Ctrl+-** / **Ctrl+0** / **Ctrl+1** combinations belong to the preview dialog, not the editor.
 
