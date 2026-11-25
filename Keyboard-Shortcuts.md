@@ -49,9 +49,10 @@ CyberSnap combines global hotkeys with contextual keys in the capture overlay, a
 | **Space** | Temporary pan while held. Configurable in Settings. |
 | **F1–F12**, **1–4** | Move, Eraser, Text, Arrow, Line, Freehand, Curved arrow, Circle, Rectangle, Highlight, Step, Magnifier, Blur, Emoji, Crop and Cut Out. Configurable in Settings. |
 | **8** / **7** / **0** / **9** | Zoom in, zoom out, reset zoom and fit to view. Configurable in Settings. |
-| **Ctrl+R** / **Ctrl+Shift+R** / **Ctrl+Shift+H** / **Ctrl+Shift+V** | Rotate 90° clockwise, rotate 90° counter-clockwise, flip horizontal and flip vertical. Configurable in Settings. |
+| **Ctrl+R** / **Ctrl+L** / **Alt+H** / **Alt+V** | Rotate 90° clockwise, rotate 90° counter-clockwise, flip horizontal and flip vertical. Configurable in Settings. |
 
 - Editor zoom uses bare digits. The **Ctrl+=** / **Ctrl+-** / **Ctrl+0** / **Ctrl+1** combinations belong to the preview dialog, not the editor.
+- Window-scoped shortcuts use a single modifier. Two-modifier combinations are reserved for global hotkeys.
 
 ## Preview and gallery
 

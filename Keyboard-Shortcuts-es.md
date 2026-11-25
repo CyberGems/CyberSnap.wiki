@@ -49,9 +49,10 @@ CyberSnap combina atajos globales con teclas contextuales en la superposición d
 | **Espacio** | Desplazamiento temporal mientras se mantiene pulsado. Configurable en Configuración. |
 | **F1–F12**, **1–4** | Mover, Borrador, Texto, Flecha, Línea, Trazo libre, Flecha curva, Círculo, Rectángulo, Resaltar, Paso, Lupa, Difuminar, Emoji, Recortar y Cortar franja. Configurables en Configuración. |
 | **8** / **7** / **0** / **9** | Acercar, alejar, restablecer el zoom y ajustar a la vista. Configurables en Configuración. |
-| **Ctrl+R** / **Ctrl+Mayús+R** / **Ctrl+Mayús+H** / **Ctrl+Mayús+V** | Girar 90° a la derecha, girar 90° a la izquierda, voltear horizontal y voltear vertical. Configurables en Configuración. |
+| **Ctrl+R** / **Ctrl+L** / **Alt+H** / **Alt+V** | Girar 90° a la derecha, girar 90° a la izquierda, voltear horizontal y voltear vertical. Configurables en Configuración. |
 
 - El zoom del editor usa dígitos sueltos. Las combinaciones **Ctrl+=** / **Ctrl+-** / **Ctrl+0** / **Ctrl+1** pertenecen a la vista previa, no al editor.
+- Los atajos de ventana usan un solo modificador. Las combinaciones de dos modificadores quedan reservadas para los atajos globales.
 
 ## Vista previa y galería
 
