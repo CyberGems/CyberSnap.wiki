@@ -44,7 +44,7 @@ CyberSnap combina atajos globales con teclas contextuales en la superposición d
 | **Ctrl+D** / **Supr** | Duplicar / eliminar la selección. |
 | **Ctrl+Tab** / **Ctrl+Mayús+Tab** | Alternar pestañas del editor. |
 | **Alt+↑** / **Alt+↓** | Maximizar el editor, o restaurarlo cuando está maximizado / minimizarlo. El editor no tiene marco, así que Windows no toma `Win+↑` / `Win+↓` ahí. |
-| **Ctrl+F1** | Abre Acerca de desde la barra de título del editor. A diferencia del resto de ventanas del suite, el editor conserva **F1** suelta: aquí toda la fila F pertenece a sus herramientas. |
+| **Ctrl+F1** | Abre Acerca de desde la barra de título del editor. A diferencia del resto de ventanas del suite, el editor conserva **F1** suelta: aquí toda la fila F pertenece a sus herramientas. Configuración no acepta esta combinación para una herramienta o vista del editor, porque Acerca de se ejecuta siempre primero. |
 | **Esc** | Confirmar o cancelar el texto en línea; descartar el estado actual de la superposición. |
 | **Espacio** | Desplazamiento temporal mientras se mantiene pulsado. Configurable en Configuración. |
 | **F1–F12**, **1–4** | Mover, Borrador, Texto, Flecha, Línea, Trazo libre, Flecha curva, Círculo, Rectángulo, Resaltar, Paso, Lupa, Difuminar, Emoji, Recortar y Cortar franja. Configurables en Configuración. |
