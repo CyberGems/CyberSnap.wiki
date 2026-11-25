@@ -44,10 +44,10 @@ CyberSnap combina atajos globales con teclas contextuales en la superposición d
 | **Ctrl+D** / **Supr** | Duplicar / eliminar la selección. |
 | **Ctrl+Tab** / **Ctrl+Mayús+Tab** | Alternar pestañas del editor. |
 | **Alt+↑** / **Alt+↓** | Maximizar el editor, o restaurarlo cuando está maximizado / minimizarlo. El editor no tiene marco, así que Windows no toma `Win+↑` / `Win+↓` ahí. |
-| **F1** | Abre Acerca de desde la barra de título del editor, como en el resto de ventanas del suite. La herramienta Mover (Seleccionar) pasa a empezar en **V**. |
+| **Ctrl+F1** | Abre Acerca de desde la barra de título del editor. A diferencia del resto de ventanas del suite, el editor conserva **F1** suelta: aquí toda la fila F pertenece a sus herramientas. |
 | **Esc** | Confirmar o cancelar el texto en línea; descartar el estado actual de la superposición. |
 | **Espacio** | Desplazamiento temporal mientras se mantiene pulsado. Configurable en Configuración. |
-| **V**, **F2–F12**, **1–4** | Mover, Borrador, Texto, Flecha, Línea, Trazo libre, Flecha curva, Círculo, Rectángulo, Resaltar, Paso, Lupa, Difuminar, Emoji, Recortar y Cortar franja. Configurables en Configuración. |
+| **F1–F12**, **1–4** | Mover, Borrador, Texto, Flecha, Línea, Trazo libre, Flecha curva, Círculo, Rectángulo, Resaltar, Paso, Lupa, Difuminar, Emoji, Recortar y Cortar franja. Configurables en Configuración. |
 | **8** / **7** / **0** / **9** | Acercar, alejar, restablecer el zoom y ajustar a la vista. Configurables en Configuración. |
 
 - El zoom del editor usa dígitos sueltos. Las combinaciones **Ctrl+=** / **Ctrl+-** / **Ctrl+0** / **Ctrl+1** pertenecen a la vista previa, no al editor.
