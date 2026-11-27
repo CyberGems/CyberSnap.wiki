@@ -53,6 +53,7 @@ CyberSnap combines global hotkeys with contextual keys in the capture overlay, a
 
 - Editor zoom uses bare digits. The **Ctrl+=** / **Ctrl+-** / **Ctrl+0** / **Ctrl+1** combinations belong to the preview dialog, not the editor.
 - Window-scoped shortcuts use a single modifier. Two-modifier combinations are reserved for global hotkeys.
+- The rule covers shortcuts the app introduces or exposes in Settings. Chords that Windows or a platform-wide convention fixes for that exact action keep their form and are exempt: **Ctrl+Shift+S** (Save As), **Ctrl+Shift+Z** (Redo), **Ctrl+Shift+C** (copy file), **Ctrl+Shift+Tab** / **Ctrl+Shift+T** (cycle and reopen tabs) and **Ctrl+Shift+I** (DevTools). No configurable action is given such a chord.
 
 ## Preview and gallery
 

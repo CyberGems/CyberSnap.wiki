@@ -53,6 +53,7 @@ CyberSnap combina atajos globales con teclas contextuales en la superposición d
 
 - El zoom del editor usa dígitos sueltos. Las combinaciones **Ctrl+=** / **Ctrl+-** / **Ctrl+0** / **Ctrl+1** pertenecen a la vista previa, no al editor.
 - Los atajos de ventana usan un solo modificador. Las combinaciones de dos modificadores quedan reservadas para los atajos globales.
+- La regla cubre los atajos que la app incorpora o expone en Configuración. Las combinaciones que Windows o una convención de plataforma fija para esa acción exacta conservan su forma y quedan exentas: **Ctrl+Mayús+S** (Guardar como), **Ctrl+Mayús+Z** (Rehacer), **Ctrl+Mayús+C** (copiar archivo), **Ctrl+Mayús+Tab** / **Ctrl+Mayús+T** (recorrer y reabrir pestañas) y **Ctrl+Mayús+I** (DevTools). Ninguna acción configurable recibe una combinación así.
 
 ## Vista previa y galería
 
