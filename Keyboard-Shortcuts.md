@@ -37,7 +37,7 @@ CyberSnap combines global hotkeys with contextual keys in the capture overlay, a
 | --- | --- |
 | **Ctrl+N** / **Ctrl+O** | New canvas / open an image. |
 | **Ctrl+S** / **Ctrl+Shift+S** | Save / save as. |
-| **Ctrl+Shift+U** / **Ctrl+W** | Share / close the current document. |
+| **Ctrl+U** / **Ctrl+W** | Share / close the current document. |
 | **Ctrl+C** / **Ctrl+Shift+C** / **Ctrl+V** | Copy selection, copy file, paste. |
 | **Ctrl+A** | Select all annotations. |
 | **Ctrl+Z** / **Ctrl+Y** / **Ctrl+Shift+Z** | Undo / redo. |

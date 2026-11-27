@@ -37,7 +37,7 @@ CyberSnap combina atajos globales con teclas contextuales en la superposición d
 | --- | --- |
 | **Ctrl+N** / **Ctrl+O** | Nuevo lienzo / abrir una imagen. |
 | **Ctrl+S** / **Ctrl+Mayús+S** | Guardar / guardar como. |
-| **Ctrl+Mayús+U** / **Ctrl+W** | Compartir / cerrar el documento actual. |
+| **Ctrl+U** / **Ctrl+W** | Compartir / cerrar el documento actual. |
 | **Ctrl+C** / **Ctrl+Mayús+C** / **Ctrl+V** | Copiar selección, copiar archivo, pegar. |
 | **Ctrl+A** | Seleccionar todas las anotaciones. |
 | **Ctrl+Z** / **Ctrl+Y** / **Ctrl+Mayús+Z** | Deshacer / rehacer. |
