@@ -13,17 +13,26 @@ Todos los menús **Más** de la barra de título incluyen también un submenú *
 
 Configuración se abre centrada en el monitor desde el que la solicitaste. Haz clic en el título de la ventana para abrir Acerca de.
 
+## Búsqueda
+
+El buscador está arriba en la barra lateral y recibe el foco al abrir Configuración. Escribe para encontrar ajustes de cualquier página.
+
+- Pulsa `Ctrl+F` para volver al buscador y `Esc` para borrar la búsqueda activa.
+- Haz clic derecho en el campo para abrir los comandos del tema Deshacer, Rehacer, Cortar, Copiar, Pegar, Seleccionar todo y Eliminar. Los comandos no disponibles se desactivan.
+
 ## General
 
 ### Interfaz
 | Ajuste | Opciones / Predeterminado |
 |---|---|
-| **Idioma de la interfaz** | Automático (idioma del sistema) + traducciones instaladas; predeterminado `auto` |
+| **Idioma de la interfaz** | Automático (idioma del sistema), inglés, español, alemán, francés, italiano y portugués (Brasil); predeterminado `auto` |
 | **Tema de la aplicación** | CyberSnap (predeterminado), Gris, Claro, Sistema (sigue a Windows) |
 | **Escala de la interfaz** | 90% (1.0), 100% (1.1, predeterminado), 110% (1.2), 120% (1.3), 130% (1.4) |
 | **Mostrar banners de instrucciones** | Activado por defecto |
 | **Habilitar efectos animados** | Activado por defecto |
 | **Confirmar antes de salir** | Activado por defecto |
+
+El alemán, francés, italiano y portugués tienen cobertura completa de claves; su redacción sigue pendiente de revisión nativa. Los idiomas de interfaz que antes eran parciales ya no se ofrecen.
 
 ### Guardado
 | Ajuste | Descripción |

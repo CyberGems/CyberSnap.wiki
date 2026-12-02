@@ -61,7 +61,9 @@ El diálogo de vista previa tiene un diseño de dos columnas que se adapta al an
 - Botones de acción manual en columnas alineadas, con etiquetas más grandes
 - Botón principal de cerrar/continuar con anillo de cuenta regresiva
 
-En ventanas estrechas, el panel de acciones pasa debajo de la vista previa y usa cuatro columnas. La barra inferior se ajusta al ancho. Maximizar y restaurar mantiene la captura centrada y conserva el zoom manual. La siguiente ventana de Vista previa recuerda si la dejaste maximizada.
+En ventanas estrechas, el panel de acciones permanece a la derecha y la captura se adapta al espacio restante. La barra inferior se distribuye en varias líneas y Ajustar contiene incluso capturas muy anchas o altas.
+
+Maximizar y restaurar mantiene la captura centrada y conserva el zoom manual. La siguiente ventana de Vista previa recuerda si la dejaste maximizada.
 
 ---
 

@@ -13,17 +13,26 @@ Every title-bar **More** menu also carries a **Help** submenu with the contextua
 
 Settings opens centered on the monitor where you requested it. Click the window title to open About.
 
+## Search
+
+Search is at the top of the sidebar and receives focus when Settings opens. Type to find settings across pages.
+
+- Press `Ctrl+F` to return to search and `Esc` to clear the active search.
+- Right-click the field for themed Undo, Redo, Cut, Copy, Paste, Select all and Delete commands. Unavailable commands are disabled.
+
 ## General
 
 ### Interface
 | Setting | Options / Default |
 |---|---|
-| **Interface language** | Auto (system language) + installed translations; default `auto` |
+| **Interface language** | Auto (system language), English, Spanish, German, French, Italian and Portuguese (Brazil); default `auto` |
 | **App theme** | CyberSnap (default), Gray, Light, System (follows Windows) |
 | **UI scale** | 90% (1.0), 100% (1.1, default), 110% (1.2), 120% (1.3), 130% (1.4) |
 | **Show instruction banners** | On by default |
 | **Enable animated effects** | On by default |
 | **Confirm before exit** | On by default |
+
+German, French, Italian and Portuguese have complete catalog coverage; their wording still awaits native-speaker review. Previously partial interface languages are no longer offered.
 
 ### Saving
 | Setting | Description |

@@ -73,7 +73,7 @@ Volver a ejecutar el asistente nunca borra los ajustes hechos fuera de él.
 
 ## Actualizaciones
 
-CyberSnap puede buscar versiones nuevas poco después de iniciarse. El interruptor **Avisos de actualización** está en Configuración y viene activado por defecto. El aviso flotante muestra un vistazo a las novedades en cada paso.
+CyberSnap puede buscar versiones nuevas poco después de iniciarse. El interruptor **Avisos de actualización** está en Configuración y viene activado por defecto. El aviso flotante muestra un vistazo a las novedades en cada paso e identifica la versión instalada junto a la actualización disponible.
 
 1. Pulsa **Ver en GitHub**, elige **Omitir versión** o **Más tarde**, o inicia la descarga con **Actualizar ahora**.
 2. El aviso muestra el progreso. Elige **Cancelar descarga** o **Descargar en segundo plano**. El indicador del menú de la bandeja o del widget vuelve a abrir el aviso.

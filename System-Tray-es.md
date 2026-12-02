@@ -35,6 +35,7 @@ Windows oculta los iconos nuevos de la bandeja tras el desbordamiento (`^`), as�
 
 - Título: **"Mantén CyberSnap visible en la bandeja"**
 - El cuerpo explica cómo arrastrar el icono a la barra de tareas o fijarlo en Configuración de Windows
+- Una animación muestra cómo arrastrar el icono desde el área de iconos ocultos a la barra de tareas; si las animaciones de Windows están desactivadas, aparece una guía estática
 - El botón **Abrir Configuración de Windows** abre `ms-settings:taskbar` y abre automáticamente la lista anidada *"Seleccionar qué iconos aparecen en la barra de tareas"* (funciona en inglés y español; evita el applet heredado del Panel de control alojado en explorer.exe)
 - **No mostrar más** está marcado por defecto; `Esc` o **Entendido** lo cierra y recuerda `HasSeenTrayPinTip`
 

@@ -73,7 +73,7 @@ Re-running the wizard never wipes settings made outside of it.
 
 ## Updates
 
-CyberSnap can check for new releases shortly after startup. The **Update notifications** switch is in Settings and is on by default. The floating notice shows release highlights in each step.
+CyberSnap can check for new releases shortly after startup. The **Update notifications** switch is in Settings and is on by default. The floating notice shows release highlights in each step and identifies the installed version alongside the available update.
 
 1. Open **View on GitHub**, choose **Skip version** or **Later**, or start the download with **Update now**.
 2. The notice shows download progress. Choose **Cancel download** or **Download in background**. The update indicator in the tray menu or widget reopens the notice.

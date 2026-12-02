@@ -61,7 +61,9 @@ The preview dialog has a two-column layout that adapts to window width:
 - Manual action buttons in aligned columns, with larger labels
 - Primary close/continue button with countdown ring
 
-On narrow windows, the actions panel moves below the preview and uses four columns. The bottom toolbar wraps to fit. Maximizing and restoring keeps the capture centered while preserving manual zoom. The next Preview window remembers whether you left it maximized.
+In narrow windows, the action panel stays on the right and the capture viewport adapts to the remaining space. The bottom toolbar wraps to fit, and Fit contains even very wide or tall captures.
+
+Maximizing and restoring keeps the capture centered while preserving manual zoom. The next Preview window remembers whether you left it maximized.
 
 ---
 
