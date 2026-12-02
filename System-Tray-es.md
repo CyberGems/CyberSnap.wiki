@@ -23,7 +23,7 @@ El menú se sitúa dentro del área de trabajo del monitor seleccionado, incluid
 | **En funcionamiento** | Icono normal |
 | **Grabando** | LED parpadeante: alterna entre un icono con punto rojo superpuesto y el icono normal cada ~500 ms |
 | **Grabación en pausa** | Icono fijo con punto rojo superpuesto (sin parpadeo) |
-| **Actualización disponible** | LED de actualización fijo superpuesto; el encabezado del menú muestra la versión con el LED (haz clic en el encabezado para abrir Acerca de) |
+| **Actualización disponible** | LED de actualización fijo superpuesto; el encabezado muestra la versión y un botón compacto de flecha hacia abajo que abre el aviso de actualización (haz clic en el encabezado para abrir Acerca de) |
 
 > Nota: la captura de imagen fija **no** muestra animación en la bandeja; el icono solo cambia de estado con la grabación de pantalla.
 
@@ -85,7 +85,7 @@ Haz clic derecho en el icono de la bandeja para acceder a todas las funciones:
 > Nota: el botón ⋯ junto al botón de cerrar abre las opciones del panel: los modos de captura, la grabación, las herramientas y las secciones de galería/editor pueden ocultarse por separado, y la elección se recuerda entre ejecuciones. Área, encabezado y pie permanecen fijos.
 
 ### Encabezado y panel rápido
-- El encabezado del menú muestra la versión de CyberSnap; al hacer clic en él se abre Acerca de (con el LED de actualización junto a él cuando hay una release pendiente)
+- El encabezado del menú muestra la versión de CyberSnap; al hacer clic en él se abre Acerca de (con un botón compacto de flecha hacia abajo junto a él cuando hay una release pendiente)
 - Solo Salir permanece en rojo; el corazón de donaciones se mantiene neutro y se sonroja en rosa al pasar el mouse
 
 ---

@@ -23,7 +23,7 @@ The menu is positioned within the selected monitor's working area, including sec
 | **Running** | Normal icon |
 | **Recording** | Blinking LED: alternates between a red-dot overlay icon and the normal icon every ~500 ms |
 | **Recording paused** | Steady red-dot overlay icon (no blinking) |
-| **Update available** | Steady update LED overlay; the menu header shows the version with the LED (click the header to open About) |
+| **Update available** | Steady update LED overlay; the menu header shows the version and a compact down-arrow button that opens the update notice (click the header to open About) |
 
 > Note: still-image capture shows **no** tray animation; the icon only changes state for screen recording.
 
@@ -85,7 +85,7 @@ Right-click the tray icon to access the full feature set:
 > Note: the ⋯ button beside the close button opens panel options: capture modes, recording, tools, and gallery/editor sections can each be hidden, and the choice is remembered between runs. Area, header, and footer stay put.
 
 ### Header and Quick Panel
-- The menu header shows the CyberSnap version; clicking it opens About (with the update LED beside it when a release is pending)
+- The menu header shows the CyberSnap version; clicking it opens About (with a compact down-arrow button beside it when a release is pending)
 - Only Exit stays red; the donate heart rests neutral and blushes rose on hover
 
 ---

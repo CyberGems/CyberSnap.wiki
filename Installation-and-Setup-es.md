@@ -73,10 +73,12 @@ Volver a ejecutar el asistente nunca borra los ajustes hechos fuera de él.
 
 ## Actualizaciones
 
-CyberSnap puede buscar versiones nuevas poco después de iniciarse. El interruptor **Avisos de actualización** está en Configuración y viene activado por defecto. El aviso flotante muestra un vistazo a las novedades en cada paso e identifica la versión instalada junto a la actualización disponible.
+CyberSnap puede buscar versiones nuevas poco después de iniciarse. El interruptor **Avisos de actualización** está en Configuración y viene activado por defecto.
+
+El aviso flotante identifica CyberSnap y muestra todas las novedades en un panel con barra vertical. Los botones de acción permanecen visibles bajo las notas y la versión instalada aparece junto a la actualización disponible.
 
 1. Pulsa **Ver en GitHub**, elige **Omitir versión** o **Más tarde**, o inicia la descarga con **Actualizar ahora**.
-2. El aviso muestra el progreso. Elige **Cancelar descarga** o **Descargar en segundo plano**. El indicador del menú de la bandeja o del widget vuelve a abrir el aviso.
+2. El aviso muestra el progreso. Elige **Cancelar descarga** o **Descargar en segundo plano**. El botón compacto de flecha hacia abajo del menú de la bandeja o del widget vuelve a abrir el aviso.
 3. En la edición instalada, elige **Más tarde** o **Reiniciar para actualizar**. En la edición portátil, elige **Más tarde** o **Abrir carpeta de descarga** para encontrar el ZIP y reemplazar tu copia portátil manualmente.
 
 ### Actualización manual
