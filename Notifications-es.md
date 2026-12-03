@@ -78,7 +78,7 @@ Las notificaciones muestran botones de acción contextuales según su tipo (noti
 
 ## Aviso de actualización
 
-CyberSnap muestra las actualizaciones disponibles en un aviso flotante con un vistazo a las novedades. Pulsa **Actualizar ahora** para iniciar la descarga. Puedes volver a abrir una actualización pendiente desde el menú de la bandeja o el widget de captura.
+CyberSnap muestra las actualizaciones disponibles en un aviso flotante con todas las novedades en un panel desplazable. Pulsa **Actualizar ahora** para iniciar la descarga. Los botones compactos de flecha hacia abajo del menú de la bandeja y del widget de captura vuelven a abrir un aviso pendiente.
 
 El aviso automático respeta el horario silencioso y el interruptor de notificaciones. Puedes buscar manualmente desde Acerca de, que muestra el resultado en su ventana. Consulta [Actualizaciones](Installation-and-Setup-es#actualizaciones) para ver los tres pasos.
 

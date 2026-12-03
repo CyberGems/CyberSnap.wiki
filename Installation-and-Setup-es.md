@@ -27,6 +27,8 @@ Esta guía cubre la instalación de CyberSnap, la configuración del primer uso 
    - Las entradas del Menú Inicio (CyberSnap + CyberSnap Editor) se crean siempre
 3. Inicia CyberSnap al terminar
 
+El asistente de instalación ofrece inglés, español, alemán, francés, italiano y portugués de Brasil, al igual que los idiomas de la interfaz.
+
 A partir de la versión 1.20.1, la instalación es por usuario. **Si tienes una instalación anterior para todos los usuarios en Program Files, desinstala esa copia antes de cambiar a este instalador.** Eliminar la instalación antigua de todo el equipo puede requerir aprobación de administrador; el nuevo instalador no la migra en su ubicación actual.
 
 ### Qué hace el instalador

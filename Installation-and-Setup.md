@@ -27,6 +27,8 @@ This guide covers installing CyberSnap, first-run configuration, and keeping it 
    - Start Menu entries (CyberSnap + CyberSnap Editor) are always created
 3. Launch CyberSnap when complete
 
+The setup wizard offers English, Spanish, German, French, Italian and Brazilian Portuguese, matching the interface languages.
+
 Starting with version 1.20.1, installation is per user. **If you have an older all-users installation in Program Files, uninstall that copy before switching to this installer.** Removing the old machine-wide installation may require administrator approval; the new installer does not migrate it in place.
 
 ### What the Installer Does

@@ -78,7 +78,7 @@ Toasts show contextual action buttons depending on their kind (capture toasts: S
 
 ## Update Notice
 
-CyberSnap shows available updates in a dedicated floating notice with release highlights. Select **Update now** to start the download. You can reopen a pending update from the tray menu or the capture widget.
+CyberSnap shows available updates in a floating notice with all release highlights in a scrollable panel. Select **Update now** to start the download. The compact down-arrow buttons in the tray menu and capture widget reopen a pending notice.
 
 The automatic notice respects quiet hours and the notifications switch. You can still run a manual check from About, which shows the result in its own window. See [Updates](Installation-and-Setup#updates) for all three steps.
 
