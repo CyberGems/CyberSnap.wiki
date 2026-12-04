@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberSnap?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Captura y edición**
 - [Captura](Capture-es)
@@ -39,6 +40,7 @@
 
 **Getting Started**
 - [How Do You Use CyberSnap?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Capture & Editing**
 - [Capture](Capture)
