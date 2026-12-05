@@ -178,7 +178,7 @@ Es esperado en los releases nuevos hasta que Windows construya suficiente reputa
 ## Privacidad y seguridad
 
 ### ¿CyberSnap recopila algún dato?
-No. CyberSnap no recopila, transmite ni almacena ningún dato personal en servidores externos. Todos los datos permanecen en tu máquina local.
+CyberSnap no tiene telemetría. Cuando capturas, editas o guardas una imagen localmente, se queda en tu PC. Si usas **CyberSnap Share**, la app sube la captura para generar un enlace. En el servicio oficial de CyberGems, el enlace caduca a las 48 horas. Hasta entonces, cualquiera que tenga el enlace puede ver la imagen.
 
 ### ¿Qué datos se almacenan localmente?
 - Imágenes de capturas y grabaciones
