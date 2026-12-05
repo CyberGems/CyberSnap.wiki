@@ -178,7 +178,7 @@ Expected for new releases until Windows builds enough reputation for the file; s
 ## Privacy & Security
 
 ### Does CyberSnap collect any data?
-No. CyberSnap does not collect, transmit, or store any personal data on external servers. All data remains on your local machine.
+CyberSnap has no telemetry. When you capture, edit, or save a screenshot locally, it stays on your PC. If you use **CyberSnap Share**, the app uploads the screenshot to create a link. On the official CyberGems service, the link expires after 48 hours. Until then, anyone with the link can view the image.
 
 ### What data is stored locally?
 - Capture images and recordings
