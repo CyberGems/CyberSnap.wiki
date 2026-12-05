@@ -1,29 +1,29 @@
-## CyberSnap Wiki
+# CyberSnap Wiki
 
 <details>
 <summary>Español — índice</summary>
 
-### [Inicio](Home-es)
+## [Inicio](Home-es)
 
-**Primeros pasos**
+# Primeros pasos
 - [¿Cómo se usa CyberSnap?](How-Do-You-Use-es)
 - [Idiomas y localización](Languages-and-Localization-es)
 
-**Captura y edición**
+# Captura y edición
 - [Captura](Capture-es)
 - [Widget de captura](Capture-Widget-es)
 - [Vista previa](Capture-Preview-es)
 - [Editor de anotaciones](Annotation-Editor-es)
 - [Grabación de pantalla](Screen-Recording-es)
 
-**Funciones**
+# Funciones
 - [OCR y traducción](OCR-and-Translation-es)
 - [Galería](Gallery-es)
 - [Logros](Achievements-es)
 - [Subida y compartición](Upload-and-Share-es)
 - [Herramientas](Standalone-Tools-es)
 
-**Configuración**
+# Configuración
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Copias de seguridad](Backup-es)
@@ -31,32 +31,32 @@
 - [Instalación y configuración](Installation-and-Setup-es)
 - [Archivos de configuración](Configuration-Files-es)
 
-**Referencia**
+# Referencia
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
-### [Home](Home)
+## [Home](Home)
 
-**Getting Started**
+# Getting Started
 - [How Do You Use CyberSnap?](How-Do-You-Use)
 - [Languages and localization](Languages-and-Localization)
 
-**Capture & Editing**
+# Capture & Editing
 - [Capture](Capture)
 - [Capture Widget](Capture-Widget)
 - [Capture Preview](Capture-Preview)
 - [Annotation Editor](Annotation-Editor)
 - [Screen Recording](Screen-Recording)
 
-**Features**
+# Features
 - [OCR & Translation](OCR-and-Translation)
 - [Gallery](Gallery)
 - [Achievements](Achievements)
 - [Upload & Share](Upload-and-Share)
 - [Tools](Standalone-Tools)
 
-**Configuration**
+# Configuration
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Backup](Backup)
@@ -64,7 +64,7 @@
 - [Installation & Setup](Installation-and-Setup)
 - [Configuration Files](Configuration-Files)
 
-**Reference**
+# Reference
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [FAQ](FAQ)
 
