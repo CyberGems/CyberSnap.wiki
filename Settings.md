@@ -263,7 +263,7 @@ The widget's **More** menu groups delivery preferences by mode, including indepe
 
 ---
 
-## Gallery (History Tab)
+## Gallery
 
 The tab itself is labeled **Gallery** in the UI.
 

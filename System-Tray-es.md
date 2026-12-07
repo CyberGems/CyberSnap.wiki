@@ -39,7 +39,7 @@ Windows oculta los iconos nuevos de la bandeja tras el desbordamiento (`^`), as�
 - El botón **Abrir Configuración de Windows** abre `ms-settings:taskbar` y abre automáticamente la lista anidada *"Seleccionar qué iconos aparecen en la barra de tareas"* (funciona en inglés y español; evita el applet heredado del Panel de control alojado en explorer.exe)
 - **No mostrar más** está marcado por defecto; `Esc` o **Entendido** lo cierra y recuerda `HasSeenTrayPinTip`
 
-Puedes volver a abrir la misma acción en cualquier momento desde **Configuración → General → Inicio → Mantén CyberSnap visible en la bandeja** (buscar `pintrayicon` en la búsqueda de Configuración salta a ella).
+Puedes volver a abrir la misma acción en cualquier momento desde **Configuración → General → Sistema → Mantén CyberSnap visible en la bandeja** (buscar `pintrayicon` en la búsqueda de Configuración salta a ella).
 
 ---
 
@@ -93,7 +93,7 @@ Haz clic derecho en el icono de la bandeja para acceder a todas las funciones:
 ## Inicio con Windows
 
 CyberSnap puede iniciarse automáticamente al iniciar sesión en Windows:
-1. Ve a Configuración → General → Inicio
+1. Ve a Configuración → General → Sistema
 2. Activa **Iniciar con Windows**
 3. CyberSnap se añade al inicio de Windows
 

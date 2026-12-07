@@ -263,7 +263,7 @@ El menú **Más** del widget agrupa las preferencias de entrega por modo, inclui
 
 ---
 
-## Galería (pestaña Historial)
+## Galería
 
 La pestaña en sí se llama **Galería** en la interfaz.
 

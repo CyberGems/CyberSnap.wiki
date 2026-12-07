@@ -154,7 +154,7 @@ Expected for new releases until Windows builds enough reputation for the file; s
 
 ### I don't see the tray icon
 - Windows hides new icons behind the overflow (`^`). Drag CyberSnap onto the taskbar, or use the first-run tip's **Open Windows Settings** button
-- Anytime: **Settings → General → Startup → Keep CyberSnap visible in the tray** opens Taskbar settings and auto-opens *"Select which icons appear on the taskbar"*
+- Anytime: **Settings → General → System → Keep CyberSnap visible in the tray** opens Taskbar settings and auto-opens *"Select which icons appear on the taskbar"*
 - Search `pintrayicon` in Settings search to jump straight to the row
 
 ### Why do new captures stack instead of replacing the preview?

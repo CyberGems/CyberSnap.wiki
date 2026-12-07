@@ -39,7 +39,7 @@ Windows hides new tray icons behind the overflow (`^`), so CyberSnap shows a one
 - **Open Windows Settings** button opens `ms-settings:taskbar` and auto-opens the nested *"Select which icons appear on the taskbar"* list (works in English and Spanish; avoids the legacy Control Panel applet hosted by explorer.exe)
 - **Don't show again** is checked by default; `Esc` or **Got it** dismisses and remembers `HasSeenTrayPinTip`
 
-You can reopen the same action anytime from **Settings → General → Startup → Keep CyberSnap visible in the tray** (search `pintrayicon` in Settings search jumps to it).
+You can reopen the same action anytime from **Settings → General → System → Keep CyberSnap visible in the tray** (search `pintrayicon` in Settings search jumps to it).
 
 ---
 
@@ -93,7 +93,7 @@ Right-click the tray icon to access the full feature set:
 ## Starting with Windows
 
 CyberSnap can automatically launch when you sign in to Windows:
-1. Go to Settings → General → Startup
+1. Go to Settings → General → System
 2. Enable **Start with Windows**
 3. CyberSnap adds itself to Windows startup
 

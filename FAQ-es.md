@@ -154,7 +154,7 @@ Es esperado en los releases nuevos hasta que Windows construya suficiente reputa
 
 ### No veo el icono de la bandeja
 - Windows oculta los iconos nuevos detrás del desbordamiento (`^`). Arrastra CyberSnap a la barra de tareas o usa el botón **Abrir Configuración de Windows** del consejo de primer uso
-- En cualquier momento: **Configuración → General → Inicio → Mantén CyberSnap visible en la bandeja** abre la configuración de la barra de tareas y abre automáticamente *«Seleccionar qué iconos aparecen en la barra de tareas»*
+- En cualquier momento: **Configuración → General → Sistema → Mantén CyberSnap visible en la bandeja** abre la configuración de la barra de tareas y abre automáticamente *«Seleccionar qué iconos aparecen en la barra de tareas»*
 - Busca `pintrayicon` en la búsqueda de Configuración para ir directo a la fila
 
 ### ¿Por qué las capturas nuevas se apilan en lugar de reemplazar la vista previa?
