@@ -188,7 +188,7 @@ CyberSnap has no telemetry. When you capture, edit, or save a screenshot locally
 - History database
 
 ### Can I use CyberSnap offline?
-Yes. CyberSnap works fully offline. Only upload and translation features require internet access.
+Yes. CyberSnap works fully offline for capture, editing and OCR. Only the automatic update check (on by default, can be disabled in Settings), uploads and translation use the internet.
 
 ### Privacy policy
 

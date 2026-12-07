@@ -188,7 +188,7 @@ CyberSnap no tiene telemetría. Cuando capturas, editas o guardas una imagen loc
 - Base de datos del historial
 
 ### ¿Puedo usar CyberSnap sin conexión?
-Sí. CyberSnap funciona totalmente sin conexión. Solo las funciones de subida y traducción requieren acceso a internet.
+Sí. CyberSnap funciona totalmente sin conexión para capturar, editar y hacer OCR. Solo la comprobación automática de actualizaciones (activada por defecto y desactivable en Configuración), las subidas y la traducción usan internet.
 
 ### Política de privacidad
 
