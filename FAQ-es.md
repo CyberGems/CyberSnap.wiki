@@ -12,7 +12,7 @@ Preguntas generales sobre las funciones, la configuración y la solución de pro
 CyberSnap es una suite de captura y anotación de pantalla para Windows con herramientas vectoriales, OCR de alta velocidad, grabación de pantalla y un selector de color, pensada para usuarios ocasionales y avanzados (.NET 10 / WPF). Combina funciones profesionales de captura, edición y compartición en una sola aplicación gratuita y de código abierto.
 
 ### ¿CyberSnap es gratuito?
-Sí. CyberSnap es totalmente gratuito y de código abierto bajo la licencia GPLv3. No hay funciones de pago, anuncios ni rastreo. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberSnap#%EF%B8%8F-donate).
+Sí. CyberSnap es totalmente gratuito y de código abierto bajo la licencia GPL-3.0-only. No hay funciones de pago, anuncios ni rastreo. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberSnap#%EF%B8%8F-donate).
 
 ### ¿Qué versiones de Windows son compatibles?
 Windows 10 (compilación 19041) o posterior, incluido Windows 11. El instalador y el ZIP portable publicados son x64; x86 y ARM64 solo se declaran como destinos de compilación.
