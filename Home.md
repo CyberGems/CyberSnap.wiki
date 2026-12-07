@@ -28,7 +28,7 @@ Here you can learn about the functions and detailed usage of CyberSnap.
 | **Backups** | Scheduled settings and achievement backups with configurable retention, integrity checks, and recovery copies |
 | **Upload** | 7 destinations: FTP, SFTP, S3, ImgBB, Imgur, Webhook, CyberSnap Share |
 | **Tools** | OCR, Color Picker, Ruler, Barcode/QR Scanner, frozen-screen Zoom, and floating image references with Pin |
-| **Integration** | Tray pin tip, contextual Help submenus in every window, six interface languages plus Auto, 4 themes, hotkeys, system tray |
+| **Integration** | Tray pin tip, contextual Help submenus in every window, six interface languages plus Auto, 3 themes plus System, hotkeys, system tray |
 
 ---
 

@@ -28,7 +28,7 @@ Aquí puedes aprender las funciones y el uso detallado de CyberSnap.
 | **Copias de seguridad** | Copias de seguridad programadas de la configuración y los logros con retención configurable, comprobaciones de integridad y copias de recuperación |
 | **Subida** | 7 destinos: FTP, SFTP, S3, ImgBB, Imgur, Webhook, CyberSnap Share |
 | **Herramientas** | OCR, Selector de color, Regla, Escáner de códigos de barras / QR, Zoom de pantalla congelada y referencias de imagen flotantes con Fijar en pantalla (Pin) |
-| **Integración** | Consejo para fijar el icono en la bandeja, submenús de Ayuda contextuales en cada ventana, seis idiomas de interfaz y Automático, 4 temas, atajos y bandeja del sistema |
+| **Integración** | Consejo para fijar el icono en la bandeja, submenús de Ayuda contextuales en cada ventana, seis idiomas de interfaz y Automático, 3 temas más Sistema, atajos y bandeja del sistema |
 
 ---
 
