@@ -49,15 +49,15 @@ Scroll capture requires the target window to respond to scroll wheel events. Som
 ## Editing
 
 ### Can I edit captures from other applications?
-Yes. Open any image file with CyberSnap:
-- Right-click an image → **Open with CyberSnap**
+Yes, in any of these ways:
 - Drag and drop an image onto the CyberSnap editor
 - Command line: `CyberSnap.exe --editor "path\to\image.png"`
+- Open the editor and use **Open**, **Paste** or **New canvas**
 
 ### What file formats can I export to?
 - **PNG** — Lossless, best quality
 - **JPEG** — Smaller file size with adjustable quality
-- **BMP** — Uncompressed bitmap
+- **PDF** — Single-page document export with page options
 
 ### How do I blur sensitive information?
 1. Open the capture in the editor

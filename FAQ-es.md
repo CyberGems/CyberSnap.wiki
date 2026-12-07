@@ -49,15 +49,15 @@ La captura con desplazamiento requiere que la ventana de destino responda a los 
 ## Edición
 
 ### ¿Puedo editar capturas de otras aplicaciones?
-Sí. Abre cualquier archivo de imagen con CyberSnap:
-- Clic derecho en una imagen → **Abrir con CyberSnap**
+Sí, de cualquiera de estas formas:
 - Arrastra y suelta una imagen en el editor de CyberSnap
 - Línea de comandos: `CyberSnap.exe --editor "path\to\image.png"`
+- Abre el editor y usa **Abrir**, **Pegar** o **Nuevo lienzo**
 
 ### ¿A qué formatos de archivo puedo exportar?
 - **PNG** — Sin pérdida, mejor calidad
 - **JPEG** — Archivos más pequeños con calidad ajustable
-- **BMP** — Mapa de bits sin comprimir
+- **PDF** — Exportación a documento de una página con opciones de página
 
 ### ¿Cómo desenfoco información sensible?
 1. Abre la captura en el editor
