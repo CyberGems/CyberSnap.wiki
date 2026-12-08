@@ -10,6 +10,10 @@ The Annotation Editor is a full-featured image editor that opens after each capt
 
 The editor is a borderless window with custom chrome, hosting a canvas control with a left-side toolbar and bottom status bar.
 
+![CyberSnap annotation editor with a toolbar on the left and a canvas showing a box, an arrow, a highlight, and numbered steps.](https://cybergems.org/screenshots/cybersnap/editor-en.webp)
+
+*Example showing how to combine shapes, highlights, and numbered steps on one capture (CyberSnap 1.25.1).*
+
 **Opening the editor:**
 - Automatically after capture (configurable)
 - Via hotkey (configurable)
