@@ -10,6 +10,10 @@ El Editor de anotaciones es un editor de imágenes completo que se abre después
 
 El editor es una ventana sin bordes con marco personalizado que aloja un control de lienzo con una barra de herramientas a la izquierda y una barra de estado en la parte inferior.
 
+![Editor de anotaciones de CyberSnap con una barra de herramientas a la izquierda y un lienzo con un cuadro, una flecha, un resaltado y pasos numerados.](https://cybergems.org/screenshots/cybersnap/editor-es.webp)
+
+*Ejemplo de cómo combinar figuras, resaltados y pasos numerados en una misma captura (CyberSnap 1.25.1).*
+
 **Apertura del editor:**
 - Automáticamente después de cada captura (configurable)
 - Mediante un atajo (configurable)
