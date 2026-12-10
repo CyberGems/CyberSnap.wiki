@@ -34,10 +34,12 @@ Aquí puedes aprender las funciones y el uso detallado de CyberSnap.
 
 ## Primeros pasos
 
-1. Descarga la [última versión](https://github.com/CyberGems/CyberSnap/releases/latest)
+1. Instala con **WinGet** mediante `winget install --id CyberGems.CyberSnap --exact --source winget`, o descarga la [última versión](https://github.com/CyberGems/CyberSnap/releases/latest)
 2. Ejecuta el instalador y sigue el asistente de configuración
 3. Usa el **Widget de captura** o los atajos para hacer tu primera captura
 4. Edita, anota, aplica OCR o comparte directamente desde el editor
+
+> WinGet puede ofrecer una versión anterior a la de GitHub mientras una versión espera la revisión de los moderadores. Usa la última versión si necesitas la compilación más reciente.
 
 ---
 

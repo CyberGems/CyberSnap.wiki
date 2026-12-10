@@ -31,6 +31,18 @@ The setup wizard offers English, Spanish, German, French, Italian and Brazilian 
 
 Starting with version 1.20.1, installation is per user. **If you have an older all-users installation in Program Files, uninstall that copy before switching to this installer.** Removing the old machine-wide installation may require administrator approval; the new installer does not migrate it in place.
 
+### WinGet (Windows Package Manager)
+
+Install from the official Windows package source:
+
+```powershell
+winget install --id CyberGems.CyberSnap --exact --source winget
+```
+
+WinGet runs the same per-user Inno Setup installer, so no administrator rights are needed. Use `winget upgrade --id CyberGems.CyberSnap --exact` to update, `winget show --id CyberGems.CyberSnap --exact` to inspect the published version, and `winget uninstall --id CyberGems.CyberSnap --exact` to remove it. For unattended installs, add `--silent --accept-package-agreements --accept-source-agreements`.
+
+Each version reaches WinGet only after moderator review. The published version can therefore lag behind [Releases](https://github.com/CyberGems/CyberSnap/releases/latest); install from the latest release when you need the newest build immediately.
+
 ### What the Installer Does
 - Copies program files to the installation directory
 - Registers the `.csnp` file association for the current user (`CyberSnap.Project` → `"<exe>" "%1"`, icon from the exe)
@@ -86,6 +98,7 @@ The floating notice identifies CyberSnap and shows all release highlights in a p
 ### Manual Update
 - Choose **Check Now** in About or use **Check for Updates...** in a Help submenu. About shows the result and opens the floating notice when a newer release is available.
 - You can also download the installer or ZIP from the [latest release](https://github.com/CyberGems/CyberSnap/releases/latest). A per-user installer can update an existing per-user installation. When switching from an older Program Files installation, uninstall that machine-wide copy first.
+- If you installed with WinGet, run `winget upgrade --id CyberGems.CyberSnap --exact`. WinGet only offers versions already published in the community source, so it may not offer the newest GitHub release yet.
 
 ---
 
@@ -121,6 +134,8 @@ Image files get no shell integration. To edit an outside image:
 1. Windows Settings → Apps → Installed Apps
 2. Find CyberSnap → **Uninstall**, or run `CyberSnap.exe --uninstall`. Both use the registered Inno Setup uninstaller for the current user.
 3. If CyberSnap is still running, choose **Exit** from the tray icon menu, then click **Retry**. The uninstaller waits for the app to close before removing files.
+
+If you installed with WinGet, `winget uninstall --id CyberGems.CyberSnap --exact` uses the same registered uninstaller. Settings, gallery data, and captures are kept.
 
 ### What Gets Removed
 - Installed program files and installation directory

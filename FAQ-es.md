@@ -123,6 +123,20 @@ CyberSnap puede buscar una versión nueva poco después de iniciarse. Un aviso f
 ### ¿Puedo omitir una versión de actualización?
 Sí. Elige **Omitir versión** en el aviso flotante para ocultar el aviso y los indicadores de esa versión. Una búsqueda manual desde Acerca de puede volver a mostrar la misma versión.
 
+### ¿Puedo instalar o actualizar CyberSnap con WinGet?
+Sí. El identificador del paquete es `CyberGems.CyberSnap`:
+
+- Instalar: `winget install --id CyberGems.CyberSnap --exact --source winget`
+- Actualizar: `winget upgrade --id CyberGems.CyberSnap --exact`
+- Desinstalar: `winget uninstall --id CyberGems.CyberSnap --exact`
+
+WinGet ejecuta el mismo instalador por usuario. Para instalaciones por script, añade `--silent --accept-package-agreements --accept-source-agreements`.
+
+### ¿Por qué WinGet muestra una versión anterior a la de GitHub?
+Cada versión pasa por la revisión de moderadores voluntarios antes de aparecer en la fuente comunitaria. Mientras una solicitud espera en la cola de revisión, las versiones nuevas mantienen la versión en cola en lugar de reemplazarla, porque un commit nuevo reiniciaría la revisión.
+
+Por eso el catálogo puede ir por detrás de [Releases](https://github.com/CyberGems/CyberSnap/releases/latest). Consulta la versión publicada con `winget show --id CyberGems.CyberSnap --exact` o usa la última versión si necesitas la compilación más reciente.
+
 ---
 
 ## Solución de problemas

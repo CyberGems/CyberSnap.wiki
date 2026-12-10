@@ -123,6 +123,20 @@ CyberSnap can check for a new release shortly after startup. A floating notice s
 ### Can I skip an update version?
 Yes. Choose **Skip version** in the floating notice to hide the notice and update indicators for that release. A manual check in About can show the same version again.
 
+### Can I install or update CyberSnap with WinGet?
+Yes. The package identifier is `CyberGems.CyberSnap`:
+
+- Install: `winget install --id CyberGems.CyberSnap --exact --source winget`
+- Update: `winget upgrade --id CyberGems.CyberSnap --exact`
+- Uninstall: `winget uninstall --id CyberGems.CyberSnap --exact`
+
+WinGet runs the same per-user installer. For scripted installs, add `--silent --accept-package-agreements --accept-source-agreements`.
+
+### Why does WinGet show an older version than GitHub?
+Each version is reviewed by volunteer moderators before it appears in the community source. While a submission waits in the review queue, newer releases keep the queued version instead of replacing it, because a new commit would restart the review.
+
+The feed can therefore lag behind [Releases](https://github.com/CyberGems/CyberSnap/releases/latest). Check the published version with `winget show --id CyberGems.CyberSnap --exact`, or use the latest release when you need the newest build.
+
 ---
 
 ## Troubleshooting
