@@ -10,12 +10,13 @@ This guide covers installing CyberSnap, first-run configuration, and keeping it 
 
 | Requirement | Minimum |
 |---|---|
-| **OS** | Windows 10 (build 19041) or later, including Windows 11 |
-| **Architecture** | x64 for the published installer and portable ZIP |
-| **Runtime** | .NET 10 Desktop Runtime included; no separate installation required |
-| **Disk space** | Space for the extracted app, bundled runtime and FFmpeg, plus your captures |
-
----
+| **Operating system** | Windows 10 version 2004 (build 19041) or later |
+| **Architecture** | x64 |
+| **Processor** | Dual-core 2 GHz or equivalent |
+| **Memory** | 4 GB |
+| **Disk space** | ~500 MB plus space for captures |
+| **Runtime** | .NET 10 Desktop Runtime included |
+| **Privileges** | Standard user |
 
 ## Installation Methods
 
