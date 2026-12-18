@@ -12,7 +12,7 @@ The suite target is English, Spanish, German, French, Italian and Portuguese (Br
 
 1. Open **Settings** in CyberSnap.
 2. Select **Interface language** and choose the language you want.
-3. Apply the change. If the app asks for a restart, accept it.
+3. Apply the change. Open windows refresh with the new language; if the app still asks for a restart, accept it.
 
 The chosen language is stored in the app settings and stays active after the app closes.
 

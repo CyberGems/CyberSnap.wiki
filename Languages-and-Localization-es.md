@@ -12,7 +12,7 @@ La meta de la suite es inglés, español, alemán, francés, italiano y portugu�
 
 1. Abre **Configuración** en CyberSnap.
 2. Selecciona **Idioma de la interfaz** y elige el idioma que quieras.
-3. Aplica el cambio. Si la app pide reiniciarse, acéptalo.
+3. Aplica el cambio. Las ventanas abiertas se actualizan al nuevo idioma; si la app aún pide reiniciarse, acéptalo.
 
 El idioma elegido se guarda en la configuración de la app y sigue activo después de cerrarla.
 
