@@ -72,17 +72,17 @@ Para continuar:
 
 ---
 
-## Asistente de configuración
+## Guía de bienvenida
 
-En el primer inicio (o en cualquier momento desde Configuración → General → Sistema → Asistente de configuración), un asistente de 5 pasos te guía por:
+En el primer inicio, o en cualquier momento desde **Configuración → General → Sistema → Guía de bienvenida** con **Mostrar guía de bienvenida**, una guía de 3 pasos te acompaña por:
 
-1. **Apariencia** — Idioma y tema visual
-2. **Captura** — Comportamiento y superposiciones
-3. **Guardado** — Pasos posteriores a la captura y archivos
-4. **Atajos** — Tus atajos (solo Selección de área viene asignado por defecto)
-5. **Listo** — Revisa y termina
+1. **Bienvenida**: idioma, tema y tinte de acento
+2. **Captura y guardado**: atajo principal, preset posterior a la captura e interruptor de guardar en archivo
+3. **Listo**: consejos rápidos y una opción para abrir Configuración
 
-Volver a ejecutar el asistente nunca borra los ajustes hechos fuera de él.
+Usa **Omitir**, el botón de cerrar, `Esc` o `Alt+F4` para salir antes. Cualquier salida guarda tus elecciones y marca la configuración como completada la primera vez. El comportamiento de captura, las superposiciones, el sonido, la carpeta de guardado y el resto de atajos siguen en Configuración.
+
+Al volver a abrir la guía se muestran tus valores actuales y nunca se borran ajustes ni datos hechos fuera de ella.
 
 ---
 

@@ -72,17 +72,17 @@ To continue:
 
 ---
 
-## Setup Wizard
+## Welcome guide
 
-On first launch (or anytime via Settings → General → System → Setup wizard), a 5-step stepper walks you through:
+On first launch, or anytime via **Settings → General → System → Welcome guide** with **Show welcome guide**, a 3-step guide walks you through:
 
-1. **Appearance** — Language and visual theme
-2. **Capture** — Behavior and overlays
-3. **Saving** — After-capture steps and files
-4. **Hotkeys** — Your shortcuts (only Area Capture is pre-bound)
-5. **Ready** — Review and finish
+1. **Welcome**: Language, theme, and accent tint
+2. **Capture and saving**: Main shortcut, after-capture preset, and the save-to-file toggle
+3. **Ready**: Quick tips and an option to open Settings
 
-Re-running the wizard never wipes settings made outside of it.
+Use **Skip**, the close button, `Esc`, or `Alt+F4` to leave early. Every exit saves your choices and marks setup complete the first time. Detailed capture behavior, overlays, sound, the save folder, and other shortcuts stay in Settings.
+
+Reopening the guide shows your current values and never wipes settings or data made outside of it.
 
 ---
 

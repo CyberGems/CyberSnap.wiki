@@ -47,7 +47,7 @@ El alemán, francés, italiano y portugués tienen cobertura completa de claves;
 |---|---|
 | **Iniciar con Windows** | Activado en los valores por defecto de una instalación nueva; se respeta la elección del instalador en el primer inicio (HKCU `...\Run`) |
 | **Mantener CyberSnap visible en la bandeja** | Botón de acción: abre la configuración de la barra de tareas de Windows y abre automáticamente *«Seleccionar qué iconos aparecen en la barra de tareas»* (busca `pintrayicon` para ir aquí) |
-| **Asistente de configuración** | Vuelve a ejecutar el recorrido del primer inicio |
+| **Guía de bienvenida** | Botón de acción: abre la guía de bienvenida de 3 pasos del primer inicio (`welcomeguide` en la búsqueda) |
 
 ---
 
@@ -81,7 +81,7 @@ Los atajos de anotación de la confirmación de captura y del Editor tienen sus 
 
 La entrega al portapapeles se configura por separado para capturas normales, capturas con desplazamiento, OCR, QR/códigos de barras, MP4, GIF y colores. Cambiar un tipo no cambia ningún otro. Las capturas normales y con desplazamiento tienen también preferencias de vista previa independientes; los presets de imágenes conservan las preferencias de las capturas con desplazamiento.
 
-- **Capturas normales:** el paso **Portapapeles** en **Al terminar**, o **Autocopia de capturas** en Comportamiento de captura. Los presets de imágenes y el asistente de configuración afectan solo a la entrega de las capturas normales.
+- **Capturas normales:** el paso **Portapapeles** en **Al terminar**, o **Autocopia de capturas** en Comportamiento de captura. Los presets de imágenes y la guía de bienvenida afectan solo a la entrega de las capturas normales.
 - **Capturas con desplazamiento:** sus propias opciones **Autocopia** y **Mostrar vista previa tras la captura** en el menú **Más** del widget.
 - **OCR:** **Autocopiar texto de OCR** en Configuración u **Autocopia** en la ventana/superposición de resultados de OCR.
 - **QR/códigos de barras:** **Autocopiar resultados de QR/códigos de barras** en Configuración u **Autocopia** en la ventana de resultados del escáner.
