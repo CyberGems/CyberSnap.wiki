@@ -4,6 +4,15 @@
 
 CyberSnap combina atajos globales con teclas contextuales en la superposición de captura, el editor de anotaciones, la vista previa y el recortador. Solo **Alt+Mayús+A** (captura de área) tiene un valor de fábrica; las demás acciones globales empiezan sin asignar y se graban en [Configuración](Settings-es). Los modos de captura se describen en [Captura](Capture-es) y [Grabación de pantalla](Screen-Recording-es).
 
+## Hoja de atajos de teclado
+
+Pulsa **Ctrl+/** en el editor de anotaciones o en cualquier ventana estándar con la barra de título compartida para abrir la hoja de atajos de teclado. La superposición de captura, sus opciones de confirmación y el widget flotante abren la misma hoja desde sus menús **Más** o **Ayuda**. La hoja reúne los atajos globales, las teclas de captura y grabación, las herramientas del editor, las acciones de vista previa y galería, y los controles del recortador en una sola vista con búsqueda.
+
+- El campo de búsqueda filtra las filas mientras escribes, ignora mayúsculas y acentos, y coincide por tokens en títulos de grupo, acciones y combinaciones. Por ejemplo, `ctrl shift s` encuentra Guardar como.
+- El menú **Más** de la superposición de captura y su menú **Ayuda** de confirmación incluyen **Atajos de teclado**. Los menús **Ayuda** de la bandeja, el widget y el editor de anotaciones muestran la misma entrada.
+- **Esc** limpia la búsqueda primero y cierra la hoja cuando el campo está vacío. Hacer clic en el área oscurecida fuera de la tarjeta o usar el botón Cerrar también la descarta.
+- Los atajos de ventana usan un modificador más una tecla. Las combinaciones de dos modificadores quedan reservadas para los atajos globales y solo aparecen en el grupo global.
+
 ## Atajos globales
 
 | Atajo | Acción |
@@ -45,6 +54,7 @@ CyberSnap combina atajos globales con teclas contextuales en la superposición d
 | **Ctrl+Tab** / **Ctrl+Mayús+Tab** | Alternar pestañas del editor. |
 | **Alt+↑** / **Alt+↓** | Maximizar o restaurar el editor / minimizarlo. Ambos gestos funcionan en cualquier estado de la ventana, así que el botón Minimizar conserva su pista. El editor no tiene marco, así que Windows no toma `Win+↑` / `Win+↓` ahí. |
 | **Ctrl+F1** | Abre Acerca de desde la barra de título del editor. A diferencia del resto de ventanas del suite, el editor conserva **F1** suelta: aquí toda la fila F pertenece a sus herramientas. Configuración no acepta esta combinación para una herramienta o vista del editor, porque Acerca de se ejecuta siempre primero. |
+| **Ctrl+/** | Abrir la hoja de atajos de teclado. |
 | **Esc** | Confirmar o cancelar el texto en línea; descartar el estado actual de la superposición. |
 | **Espacio** | Desplazamiento temporal mientras se mantiene pulsado. Configurable en Configuración. |
 | **F1–F12**, **1–4** | Mover, Borrador, Texto, Flecha, Línea, Trazo libre, Flecha curva, Círculo, Rectángulo, Resaltar, Paso, Lupa, Difuminar, Emoji, Recortar y Cortar franja. Configurables en Configuración. |

@@ -4,6 +4,15 @@
 
 CyberSnap combines global hotkeys with contextual keys in the capture overlay, annotation editor, preview and trimmer. Only **Alt+Shift+A** (area capture) has a factory value; the other global actions start unset and are recorded in [Settings](Settings). Capture modes are described in [Capture](Capture) and [Screen Recording](Screen-Recording).
 
+## Keyboard shortcuts sheet
+
+Press **Ctrl+/** in the annotation editor or in any standard window with the shared title bar to open the keyboard shortcuts sheet. The capture overlay, its confirmation options and the floating widget open the same sheet from their **More** or **Help** menus. The sheet gathers global hotkeys, capture and recording keys, editor tools, preview and gallery actions, and trimmer controls in one searchable view.
+
+- The search field filters rows as you type, ignores case and accents, and matches tokens across group titles, actions and shortcut keys. For example, `ctrl shift s` finds Save As.
+- The capture overlay **More** menu and its confirmation **Help** menu include **Keyboard shortcuts**. The tray, widget and annotation editor **Help** menus expose the same entry.
+- **Esc** clears the search first and closes the sheet when the field is empty. Clicking the dimmed area outside the card or using the Close button also dismisses it.
+- Window shortcuts use one modifier plus a key. Two-modifier combinations are reserved for global hotkeys and appear only in the global group.
+
 ## Global shortcuts
 
 | Shortcut | Action |
@@ -45,6 +54,7 @@ CyberSnap combines global hotkeys with contextual keys in the capture overlay, a
 | **Ctrl+Tab** / **Ctrl+Shift+Tab** | Cycle editor tabs. |
 | **Alt+↑** / **Alt+↓** | Maximize or restore the editor / minimize it. Both gestures work in either window state, so the Minimize button keeps its hint. The editor has no frame, so Windows does not take `Win+↑` / `Win+↓` there. |
 | **Ctrl+F1** | Open About from the editor title bar. Unlike the other suite windows, the editor keeps bare **F1**: here the whole F-row belongs to its tools. Settings does not accept this combination for an editor tool or view shortcut, because About always runs first. |
+| **Ctrl+/** | Open the keyboard shortcuts sheet. |
 | **Esc** | Commit or cancel inline text; dismiss the current overlay state. |
 | **Space** | Temporary pan while held. Configurable in Settings. |
 | **F1–F12**, **1–4** | Move, Eraser, Text, Arrow, Line, Freehand, Curved arrow, Circle, Rectangle, Highlight, Step, Magnifier, Blur, Emoji, Crop and Cut Out. Configurable in Settings. |
