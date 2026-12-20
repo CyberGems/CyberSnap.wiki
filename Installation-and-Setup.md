@@ -24,7 +24,7 @@ This guide covers installing CyberSnap, first-run configuration, and keeping it 
 1. Download `CyberSnap-Setup-{version}.exe` from [Releases](https://github.com/CyberGems/CyberSnap/releases/latest)
 2. Run it as your normal Windows user (**no administrator rights or UAC elevation required**) and follow the wizard:
    - Choose the installation directory (`%LocalAppData%\Programs\CyberSnap` by default)
-   - Optional tasks: **Run at startup**, desktop shortcut, **CyberSnap Editor** desktop shortcut (`--editor`)
+   - Optional tasks: **Run at startup** (unchecked by default), desktop shortcut, **CyberSnap Editor** desktop shortcut (`--editor`)
    - Start Menu entries (CyberSnap + CyberSnap Editor) are always created
 3. Launch CyberSnap when complete
 
@@ -49,7 +49,7 @@ Each version reaches WinGet only after moderator review. The published version c
 - Registers the `.csnp` file association for the current user (`CyberSnap.Project` → `"<exe>" "%1"`, icon from the exe)
 - Creates current-user Start Menu shortcuts (CyberSnap, CyberSnap Editor)
 - Creates desktop shortcuts (only if tasked)
-- Uses the same `HKCU\...\Run` startup value as the in-app toggle. The selected or unchecked installer task is applied on first launch; later in-app changes remain effective.
+- Writes the same `HKCU\...\Run` startup value as the in-app toggle. The startup task is unchecked on fresh installs; selecting it turns startup on, and leaving it unchecked keeps startup off. Updates never remove or recreate the registration, so a change made later in Settings stays in effect.
 - Registers one current-user Inno Setup uninstall entry. `CyberSnap.exe --uninstall` delegates to that uninstaller.
 
 ### Portable ZIP (No Installer)
@@ -57,7 +57,7 @@ Releases also ship a portable ZIP:
 1. Download and extract it anywhere
 2. Run `CyberSnap.exe` directly
 
-> The ZIP is installation-free, but settings, gallery data, and logs still live in `%APPDATA%\CyberSnap`. Extracting it creates no installer-managed shortcuts or file associations. The app can still register startup for the current user according to its Launch on startup setting.
+> The ZIP is installation-free, but settings, gallery data, and logs still live in `%APPDATA%\CyberSnap`. Extracting it creates no installer-managed shortcuts or file associations. Startup is off by default for portable builds; the **Launch on startup** toggle in Settings is the only way to register it.
 
 ### Windows SmartScreen
 
@@ -106,15 +106,15 @@ The floating notice identifies CyberSnap and shows all release highlights in a p
 ## Auto-Start Configuration
 
 ### Enable/Disable
-- **Settings → General → System → Launch on startup** (on by default for fresh app settings; an explicit installer choice takes precedence on first launch)
+- **Settings → General → System → Launch on startup** (off by default on fresh profiles and in portable or development builds; the installer offers the initial opt-in for installed builds)
 - Or: Windows Settings → Apps → Startup → Toggle CyberSnap
 
 ### How It Works
-The in-app toggle writes:
+The in-app toggle writes and removes this value:
 ```
 HKCU\Software\Microsoft\Windows\CurrentVersion\Run  →  "CyberSnap" = "<exe path>"
 ```
-The installer and the app use this same value, so there is no duplicate Startup-folder shortcut. Windows launches the app at sign-in without elevation. Uninstalling removes the value even if startup was enabled later in the app.
+The installer writes and removes the same value, so there is no duplicate Startup-folder shortcut. Windows launches CyberSnap at sign-in without elevation. The registry value is the source of truth: on startup and when Settings opens, the app updates its saved preference to match what Windows has registered. Uninstalling removes the value even if startup was enabled later in the app.
 
 ---
 

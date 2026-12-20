@@ -45,7 +45,7 @@ El alemán, francés, italiano y portugués tienen cobertura completa de claves;
 ### Sistema
 | Ajuste | Descripción |
 |---|---|
-| **Iniciar con Windows** | Activado en los valores por defecto de una instalación nueva; se respeta la elección del instalador en el primer inicio (HKCU `...\Run`) |
+| **Iniciar con Windows** | Desactivado por defecto en perfiles nuevos y versiones portátiles; el instalador ofrece la elección inicial para instalaciones. El valor guardado sigue el registro real de HKCU `...\Run` (se actualiza al iniciarse y al abrir Configuración) |
 | **Mantener CyberSnap visible en la bandeja** | Botón de acción: abre la configuración de la barra de tareas de Windows y abre automáticamente *«Seleccionar qué iconos aparecen en la barra de tareas»* (busca `pintrayicon` para ir aquí) |
 | **Guía de bienvenida** | Botón de acción: abre la guía de bienvenida de 3 pasos del primer inicio (`welcomeguide` en la búsqueda) |
 

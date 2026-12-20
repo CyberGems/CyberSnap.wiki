@@ -45,7 +45,7 @@ German, French, Italian and Portuguese have complete catalog coverage; their wor
 ### System
 | Setting | Description |
 |---|---|
-| **Launch on startup** | On for fresh app defaults; the installer choice is honored on first launch (HKCU `...\Run`) |
+| **Launch on startup** | Off by default on fresh profiles and portable builds; the installer offers the initial opt-in for installed builds. The saved value follows the real HKCU `...\Run` registration (updated on startup and when Settings opens) |
 | **Keep CyberSnap visible in the tray** | Action button: opens Windows Taskbar settings and auto-opens *"Select which icons appear on the taskbar"* (search `pintrayicon` to jump here) |
 | **Welcome guide** | Action button: opens the 3-step first-launch guide (`welcomeguide` in search) |
 

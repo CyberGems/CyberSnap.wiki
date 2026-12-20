@@ -24,7 +24,7 @@ Esta guía cubre la instalación de CyberSnap, la configuración del primer uso 
 1. Descarga `CyberSnap-Setup-{version}.exe` desde [Releases](https://github.com/CyberGems/CyberSnap/releases/latest)
 2. Ejecútalo como tu usuario normal de Windows (**no se requieren permisos de administrador ni elevación de UAC**) y sigue el asistente:
    - Elige el directorio de instalación (`%LocalAppData%\Programs\CyberSnap` por defecto)
-   - Tareas opcionales: **Iniciar con Windows**, acceso directo en el escritorio, acceso directo **CyberSnap Editor** en el escritorio (`--editor`)
+   - Tareas opcionales: **Iniciar con Windows** (desmarcada por defecto), acceso directo en el escritorio, acceso directo **CyberSnap Editor** en el escritorio (`--editor`)
    - Las entradas del Menú Inicio (CyberSnap + CyberSnap Editor) se crean siempre
 3. Inicia CyberSnap al terminar
 
@@ -49,7 +49,7 @@ Cada versión llega a WinGet solo después de la revisión de los moderadores. P
 - Registra la asociación de archivos `.csnp` para el usuario actual (`CyberSnap.Project` → `"<exe>" "%1"`, icono tomado del exe)
 - Crea accesos directos en el Menú Inicio para el usuario actual (CyberSnap, CyberSnap Editor)
 - Crea accesos directos en el escritorio (solo si se eligen las tareas)
-- Usa el mismo valor de inicio `HKCU\...\Run` que el interruptor de la app. La tarea del instalador marcada o desmarcada se aplica al primer inicio; los cambios posteriores hechos en la app siguen vigentes.
+- Escribe el mismo valor de inicio `HKCU\...\Run` que el interruptor de la app. La tarea de inicio está desmarcada en instalaciones nuevas; marcarla activa el inicio automático y dejarla desmarcada lo mantiene desactivado. Las actualizaciones nunca eliminan ni recrean el registro, así que un cambio hecho después en Configuración sigue vigente.
 - Registra una entrada de desinstalación de Inno Setup para el usuario actual. `CyberSnap.exe --uninstall` delega en ese desinstalador.
 
 ### ZIP portable (sin instalador)
@@ -57,7 +57,7 @@ Releases también incluye un ZIP portable:
 1. Descárgalo y extráelo en cualquier carpeta
 2. Ejecuta `CyberSnap.exe` directamente
 
-> El ZIP no requiere instalación, pero la configuración, los datos de la galería y los registros siguen estando en `%APPDATA%\CyberSnap`. Al extraerlo no se crean accesos directos ni asociaciones de archivos gestionados por el instalador. La app todavía puede registrar el inicio automático para el usuario actual según su ajuste Iniciar con Windows.
+> El ZIP no requiere instalación, pero la configuración, los datos de la galería y los registros siguen estando en `%APPDATA%\CyberSnap`. Al extraerlo no se crean accesos directos ni asociaciones de archivos gestionados por el instalador. El inicio automático está desactivado por defecto en las versiones portátiles; el interruptor **Iniciar con Windows** en Configuración es la única forma de registrarlo.
 
 ### Windows SmartScreen
 
@@ -106,15 +106,15 @@ El aviso flotante identifica CyberSnap y muestra todas las novedades en un panel
 ## Configuración del inicio automático
 
 ### Activar/desactivar
-- **Configuración → General → Sistema → Iniciar con Windows** (activado por defecto con ajustes nuevos de la app; una elección explícita del instalador tiene prioridad en el primer inicio)
+- **Configuración → General → Sistema → Iniciar con Windows** (desactivado por defecto en perfiles nuevos y en versiones portátiles o de desarrollo; el instalador ofrece la elección inicial para instalaciones)
 - O bien: Configuración de Windows → Aplicaciones → Inicio → activa o desactiva CyberSnap
 
 ### Cómo funciona
-El interruptor de la app escribe:
+El interruptor de la app escribe y elimina este valor:
 ```
 HKCU\Software\Microsoft\Windows\CurrentVersion\Run  →  "CyberSnap" = "<exe path>"
 ```
-El instalador y la app usan este mismo valor, así que no hay un acceso directo duplicado en la carpeta Inicio. Windows inicia la app al iniciar sesión sin elevación. Al desinstalar se elimina el valor incluso si el inicio automático se activó después desde la app.
+El instalador escribe y elimina el mismo valor, así que no hay un acceso directo duplicado en la carpeta Inicio. Windows inicia CyberSnap al iniciar sesión sin elevación. El valor del registro es la fuente de verdad: al iniciarse y al abrir Configuración, la app actualiza su preferencia guardada para coincidir con lo registrado en Windows. Al desinstalar se elimina el valor incluso si el inicio automático se activó después desde la app.
 
 ---
 
