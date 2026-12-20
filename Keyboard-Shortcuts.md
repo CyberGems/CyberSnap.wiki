@@ -6,11 +6,12 @@ CyberSnap combines global hotkeys with contextual keys in the capture overlay, a
 
 ## Keyboard shortcuts window
 
-Press **Ctrl+/** in the annotation editor or in any standard window with the shared title bar, or choose **Keyboard shortcuts** from any **Help** menu, including **Settings**, to open the independent **CyberSnap keyboard shortcuts** window.
+Press **Ctrl+/** in the annotation editor or in any standard window with the shared title bar, or choose **Keyboard shortcuts** from any **Help** menu, including **Settings**, to open the independent **CyberSnap keyboard shortcuts guide** window.
 
 The capture overlay, its confirmation options, the tray, the floating widget and the annotation editor open the same window from their **More** or **Help** menus. The window stays open alongside other CyberSnap windows and gathers global hotkeys, capture and recording keys, editor tools, preview and gallery actions, and trimmer controls in one searchable view.
 
 - The search field filters rows as you type, ignores case and accents, and matches tokens across group titles, actions and shortcut keys. For example, `ctrl shift s` finds Save As.
+- The footer **Keyboard settings** button opens [Settings](Settings) directly on the **Hotkeys** tab.
 - The capture overlay **More** menu and its confirmation **Help** menu include **Keyboard shortcuts**. The tray, widget, annotation editor and shared title-bar **Help** menus, including Settings, expose the same entry; the shared title-bar menu also shows **Ctrl+/**.
 - **Esc** clears the search first and closes the window when the field is empty. Use the Close button or **Alt+F4** as well. The window is modeless and unowned, so you can move it, resize it, or keep working in other CyberSnap windows.
 - Window shortcuts use one modifier plus a key. Two-modifier combinations are reserved for global hotkeys and appear only in the global group.
