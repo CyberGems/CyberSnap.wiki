@@ -17,7 +17,7 @@ El editor es una ventana sin bordes con marco personalizado que aloja un control
 **Apertura del editor:**
 - Automáticamente después de cada captura (configurable)
 - Mediante un atajo (configurable)
-- Desde la Galería (doble clic en cualquier captura)
+- Desde la Galería (elige **Abrir en el editor** como acción al hacer clic en la miniatura, o haz clic derecho en una captura y elige **Abrir en el editor**)
 - Desde la Vista previa (haz clic en Editar)
 - Línea de comandos: `CyberSnap.exe --editor`
 

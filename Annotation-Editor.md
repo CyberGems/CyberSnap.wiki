@@ -17,7 +17,7 @@ The editor is a borderless window with custom chrome, hosting a canvas control w
 **Opening the editor:**
 - Automatically after capture (configurable)
 - Via hotkey (configurable)
-- From the Gallery (double-click any capture)
+- From the Gallery (set **Open in editor** as the thumbnail click action, or right-click a capture and choose **Open in editor**)
 - From the Capture Preview (click Edit)
 - Command line: `CyberSnap.exe --editor`
 
