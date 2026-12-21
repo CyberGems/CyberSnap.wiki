@@ -72,9 +72,9 @@ To continue:
 
 ---
 
-## Welcome guide
+## First run
 
-On first launch, or anytime via **Settings → General → System → Welcome guide** with **Show welcome guide**, a 3-step guide walks you through:
+On the first launch, CyberSnap opens a three-step welcome guide. You can reopen it anytime via **Settings → General → System → Welcome guide** with **Show welcome guide**:
 
 1. **Welcome**: Language, theme, and accent tint
 2. **Capture and saving**: Main shortcut, after-capture preset, and the save-to-file toggle

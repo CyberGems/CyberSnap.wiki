@@ -72,9 +72,9 @@ Para continuar:
 
 ---
 
-## Guía de bienvenida
+## Primer arranque
 
-En el primer inicio, o en cualquier momento desde **Configuración → General → Sistema → Guía de bienvenida** con **Mostrar guía de bienvenida**, una guía de 3 pasos te acompaña por:
+En el primer inicio, CyberSnap abre una guía de bienvenida de tres pasos. Puedes volver a abrirla en cualquier momento desde **Configuración → General → Sistema → Guía de bienvenida** con **Mostrar guía de bienvenida**:
 
 1. **Bienvenida**: idioma, tema y tinte de acento
 2. **Captura y guardado**: atajo principal, preset posterior a la captura e interruptor de guardar en archivo
