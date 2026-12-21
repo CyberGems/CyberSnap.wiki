@@ -46,7 +46,7 @@ A CyberPaste-style tab strip switches between views (each tab shows a count pill
 Recordings are first-class citizens in the Gallery; the old page simply forgot them.
 
 - Empty state reads *"No videos or GIFs yet — Recordings and GIF captures will appear here."*
-- **Default click** on a video/GIF opens it in the **Video & GIF Trimmer** (configurable via the same click-action setting as images)
+- With the **Open in editor** click action, clicking a video/GIF opens it in the **Video & GIF Trimmer**; by default, clicking a card copies it to the clipboard
 - Card menu extras for recordings:
   - **Video & GIF Trimmer** — reopen the trimmer for that file
   - **Copy** — *"Video copied to clipboard" / "GIF copied to clipboard"*
@@ -78,16 +78,13 @@ Retention (1 day / 7 days / 30 days / 3 months) and capture-count limits are con
 ## Actions on Captures
 
 ### Click Action
-Configure what happens when you click a capture in the Gallery (Settings → Gallery):
+Configure what happens when you click a capture in the Gallery (Settings → Gallery, **Thumbnail click action**):
 
 | Action | Description |
 |---|---|
-| **Open in editor** | Launch the annotation editor (images) / trimmer (videos & GIFs) |
-| **Copy to clipboard** | Copy the image, video, or GIF to clipboard. An image can also be pasted as a file in File Explorer |
+| **Open in editor** | Launch the annotation editor (images) or Video & GIF Trimmer (videos & GIFs) |
+| **Copy to clipboard** (default) | Copy the image, video, or GIF to clipboard. An image can also be pasted as a file in File Explorer |
 | **Open in default viewer** | Open with your image viewer / video player |
-| **Open containing folder** | Show the file in Explorer |
-| **Upload** | Share via configured provider |
-| **Delete** | Remove from history and disk |
 
 ### Card Context Menu (Selection)
 Beyond the click action, right-click offers: **Open**, **Open in editor** (images), **Share to…** (upload providers), **Open with…** (Word / PowerPoint / Excel when installed, plus a system picker), **Extract text** (run OCR on an image), **View extracted text** (OCR cards), **Copy**, **Show in folder**, **Delete**.

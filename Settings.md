@@ -279,7 +279,7 @@ The tab itself is labeled **Gallery** in the UI.
 ### Interaction
 | Setting | Options |
 |---|---|
-| **Thumbnail click action** | Open in editor (default) / Copy to clipboard / Open in default viewer (videos open the trimmer) |
+| **Thumbnail click action** | Open in editor / Copy to clipboard (default) / Open in default viewer; videos and GIFs open the trimmer with Open in editor |
 
 ### Search
 | Setting | Description |

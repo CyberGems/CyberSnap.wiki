@@ -46,7 +46,7 @@ Una barra de pestañas estilo CyberPaste cambia entre vistas (cada pestaña mues
 Las grabaciones son ciudadanos de primera clase en la Galería; la página antigua simplemente se olvidó de ellas.
 
 - El estado vacío dice *«Todavía no hay vídeos ni GIFs — las grabaciones y las capturas GIF aparecerán aquí.»*
-- El **clic por defecto** en un vídeo/GIF lo abre en el **Recortador de vídeo y GIF** (configurable mediante el mismo ajuste de acción al hacer clic que las imágenes)
+- Con la acción **Abrir en el editor**, un clic en un vídeo/GIF lo abre en el **Recortador de vídeo y GIF**; de forma predeterminada, un clic en una tarjeta la copia al portapapeles
 - Extras del menú de la tarjeta para grabaciones:
   - **Recortador de vídeo y GIF** — volver a abrir el Recortador para ese archivo
   - **Copiar** — *«Vídeo copiado al portapapeles» / «GIF copiado al portapapeles»*
@@ -78,16 +78,13 @@ La retención (1 día / 7 días / 30 días / 3 meses) y los límites de número 
 ## Acciones sobre las capturas
 
 ### Acción al hacer clic
-Configura qué ocurre cuando haces clic en una captura de la Galería (Configuración → Galería):
+Configura qué ocurre cuando haces clic en una captura de la Galería (Configuración → Galería, **Acción al hacer clic en la miniatura**):
 
 | Acción | Descripción |
 |---|---|
-| **Abrir en el editor** | Abrir el editor de anotaciones (imágenes) / el Recortador (vídeos y GIFs) |
-| **Copiar al portapapeles** | Copiar la imagen, el vídeo o el GIF. Una imagen también se puede pegar como archivo en el Explorador |
+| **Abrir en el editor** | Abrir el editor de anotaciones (imágenes) o el Recortador de vídeo y GIF (vídeos y GIFs) |
+| **Copiar al portapapeles** (predeterminado) | Copiar la imagen, el vídeo o el GIF. Una imagen también se puede pegar como archivo en el Explorador |
 | **Abrir en el visor predeterminado** | Abrir con tu visor de imágenes / reproductor de vídeo |
-| **Abrir la carpeta contenedora** | Mostrar el archivo en el Explorador |
-| **Subir** | Compartir mediante el proveedor configurado |
-| **Eliminar** | Quitar del historial y del disco |
 
 ### Menú contextual de la tarjeta (selección)
 Además de la acción al hacer clic, el clic derecho ofrece: **Abrir**, **Abrir en el editor** (imágenes), **Compartir con…** (proveedores de subida), **Abrir con…** (Word / PowerPoint / Excel cuando están instalados, más un selector del sistema), **Extraer texto** (ejecutar OCR sobre una imagen), **Ver texto extraído** (tarjetas de OCR), **Copiar**, **Mostrar en la carpeta**, **Eliminar**.

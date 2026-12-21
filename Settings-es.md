@@ -279,7 +279,7 @@ La pestaña en sí se llama **Galería** en la interfaz.
 ### Interacción
 | Ajuste | Opciones |
 |---|---|
-| **Acción al hacer clic en la miniatura** | Abrir en el editor (predeterminado) / Copiar al portapapeles / Abrir en el visor predeterminado (los vídeos abren el Recortador) |
+| **Acción al hacer clic en la miniatura** | Abrir en el editor / Copiar al portapapeles (predeterminado) / Abrir en el visor predeterminado; los vídeos y GIFs abren el Recortador con Abrir en el editor |
 
 ### Búsqueda
 | Ajuste | Descripción |
