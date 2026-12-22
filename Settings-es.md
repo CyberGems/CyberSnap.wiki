@@ -26,7 +26,8 @@ El buscador está arriba en la barra lateral y recibe el foco al abrir Configura
 | Ajuste | Opciones / Predeterminado |
 |---|---|
 | **Idioma de la interfaz** | Automático (idioma del sistema), inglés, español, alemán, francés, italiano y portugués (Brasil); predeterminado `auto` |
-| **Tema de la aplicación** | CyberSnap (predeterminado), Gris, Claro, Sistema (sigue a Windows) |
+| **Tema de la interfaz** | CyberSnap (predeterminado), Gris, Claro, Sistema (sigue a Windows); tema y tinte de acento comparten una tarjeta con vistas previas en vivo |
+| **Color de acento del tema** | Cian (predeterminado), Azul, Violeta, Fucsia, Rosa, Rojo, Coral, Ámbar, Verde, Plata; seleccionable en todos los temas |
 | **Escala de la interfaz** | 90% (1.0), 100% (1.1, predeterminado), 110% (1.2), 120% (1.3), 130% (1.4) |
 | **Mostrar banners de instrucciones** | Activado por defecto |
 | **Habilitar efectos animados** | Activado por defecto |

@@ -26,7 +26,8 @@ Search is at the top of the sidebar and receives focus when Settings opens. Type
 | Setting | Options / Default |
 |---|---|
 | **Interface language** | Auto (system language), English, Spanish, German, French, Italian and Portuguese (Brazil); default `auto` |
-| **App theme** | CyberSnap (default), Gray, Light, System (follows Windows) |
+| **Interface Theme** | CyberSnap (default), Gray, Light, System (follows Windows); theme and accent tint share one card with live previews |
+| **Theme accent color** | Cyan (default), Blue, Violet, Pink, Rose, Red, Coral, Amber, Green, Silver; selectable in every theme |
 | **UI scale** | 90% (1.0), 100% (1.1, default), 110% (1.2), 120% (1.3), 130% (1.4) |
 | **Show instruction banners** | On by default |
 | **Enable animated effects** | On by default |
