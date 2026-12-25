@@ -74,7 +74,7 @@ To continue:
 
 ## First run
 
-On the first launch, CyberSnap opens a three-step welcome guide. You can reopen it anytime via **Settings → General → System → Welcome guide** with **Show welcome guide**:
+On the first launch, CyberSnap opens the three-step quick setup. You can reopen it anytime via **Settings → General → System → Quick setup** with **Show quick setup**:
 
 1. **Welcome**: Language, theme, and accent tint
 2. **Capture and saving**: Main shortcut, after-capture preset, and the save-to-file toggle
@@ -82,7 +82,7 @@ On the first launch, CyberSnap opens a three-step welcome guide. You can reopen 
 
 Use **Skip**, the close button, `Esc`, or `Alt+F4` to leave early. Every exit saves your choices and marks setup complete the first time. Detailed capture behavior, overlays, sound, the save folder, and other shortcuts stay in Settings.
 
-Reopening the guide shows your current values and never wipes settings or data made outside of it.
+Reopening the quick setup shows your current values and never wipes settings or data made outside of it.
 
 ---
 

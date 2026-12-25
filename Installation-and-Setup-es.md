@@ -74,7 +74,7 @@ Para continuar:
 
 ## Primer arranque
 
-En el primer inicio, CyberSnap abre una guía de bienvenida de tres pasos. Puedes volver a abrirla en cualquier momento desde **Configuración → General → Sistema → Guía de bienvenida** con **Mostrar guía de bienvenida**:
+En el primer inicio, CyberSnap abre la configuración rápida de tres pasos. Puedes volver a abrirla en cualquier momento desde **Configuración → General → Sistema → Configuración rápida** con **Mostrar configuración rápida**:
 
 1. **Bienvenida**: idioma, tema y tinte de acento
 2. **Captura y guardado**: atajo principal, preset posterior a la captura e interruptor de guardar en archivo
@@ -82,7 +82,7 @@ En el primer inicio, CyberSnap abre una guía de bienvenida de tres pasos. Puede
 
 Usa **Omitir**, el botón de cerrar, `Esc` o `Alt+F4` para salir antes. Cualquier salida guarda tus elecciones y marca la configuración como completada la primera vez. El comportamiento de captura, las superposiciones, el sonido, la carpeta de guardado y el resto de atajos siguen en Configuración.
 
-Al volver a abrir la guía se muestran tus valores actuales y nunca se borran ajustes ni datos hechos fuera de ella.
+Al volver a abrir la configuración rápida se muestran tus valores actuales y nunca se borran ajustes ni datos hechos fuera de ella.
 
 ---
 

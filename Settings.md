@@ -48,7 +48,7 @@ German, French, Italian and Portuguese have complete catalog coverage; their wor
 |---|---|
 | **Launch on startup** | Off by default on fresh profiles and portable builds; the installer offers the initial opt-in for installed builds. The saved value follows the real HKCU `...\Run` registration (updated on startup and when Settings opens) |
 | **Keep CyberSnap visible in the tray** | Action button: opens Windows Taskbar settings and auto-opens *"Select which icons appear on the taskbar"* (search `pintrayicon` to jump here) |
-| **Welcome guide** | Action button: opens the 3-step first-launch guide (`welcomeguide` in search) |
+| **Quick setup** | Action button: opens the 3-step first-launch quick setup (`quick setup` in search) |
 
 ---
 
@@ -82,7 +82,7 @@ Annotation shortcuts in the capture confirmation and Editor have their own group
 
 Clipboard delivery is configured separately for screenshots, scrolling captures, OCR, QR/barcodes, MP4, GIF, and colors. Changing one type does not change any other type. Ordinary and scrolling captures also have separate preview preferences; image presets preserve the scrolling preferences.
 
-- **Screenshots:** the **Clipboard** step under **When finished**, or **Auto-copy screenshots** under Capture Behavior. Image presets and the welcome guide affect screenshot delivery only.
+- **Screenshots:** the **Clipboard** step under **When finished**, or **Auto-copy screenshots** under Capture Behavior. Image presets and the quick setup affect screenshot delivery only.
 - **Scrolling captures:** their own **Auto-copy** and **Show preview after capture** options in the widget's **More** menu.
 - **OCR:** **Auto-copy OCR text** in Settings or **Auto-copy** in the OCR result window/overlay.
 - **QR/barcodes:** **Auto-copy QR/barcode results** in Settings or **Auto-copy** in the scanner result window.
